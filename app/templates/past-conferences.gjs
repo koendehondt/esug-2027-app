@@ -90,7 +90,7 @@ const LogoTileContent = <template>
       The slides of the presentations at past ESUG conferences are available in the
       <a href="https://archive.esug.org" class="talk-link" target="_blank" rel="noopener noreferrer">ESUG Archive</a>.
       Tap a conference below to see its program, talks, slides and videos. Conferences with a dashed border don't have a
-      page in this app.
+      page in this app. There were no ESUG conferences in 2020 and 2021 due to the COVID-19 pandemic.
     </p>
 
     <div class="conference-logo-grid">
