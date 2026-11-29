@@ -89,7 +89,8 @@ const LogoTileContent = <template>
     <p>
       The slides of the presentations at past ESUG conferences are available in the
       <a href="https://archive.esug.org" class="talk-link" target="_blank" rel="noopener noreferrer">ESUG Archive</a>.
-      Conferences that have an archive in this app are linked below.
+      Tap a conference below to see its program, talks, slides and videos. Conferences with a dashed border don't have a
+      page in this app.
     </p>
 
     <div class="conference-logo-grid">
@@ -100,14 +101,14 @@ const LogoTileContent = <template>
               <LogoTileContent @entry={{entry}} />
             </LinkTo>
           {{else}}
-            <div class="conference-logo-tile"><LogoTileContent @entry={{entry}} /></div>
+            <div class="conference-logo-tile conference-tile-no-page"><LogoTileContent @entry={{entry}} /></div>
           {{/if}}
         {{else if entry.archived}}
           <LinkTo @route="archive" @model={{entry.year}} class="conference-year-tile">
             <YearTileContent @entry={{entry}} />
           </LinkTo>
         {{else}}
-          <div class="conference-year-tile"><YearTileContent @entry={{entry}} /></div>
+          <div class="conference-year-tile conference-tile-no-page"><YearTileContent @entry={{entry}} /></div>
         {{/if}}
       {{/each}}
     </div>

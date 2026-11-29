@@ -789,6 +789,12 @@ a.conference-year-tile:focus-visible {
   transform: translateY(-2px);
 }
 
+/* Conferences without a page in this app: a dashed border instead of the
+   solid one, so the tiles that open a conference page stand out. */
+.conference-tile-no-page {
+  border: 1.5px dashed #7b8794;
+}
+
 .conference-tile-frame {
   position: absolute;
   inset: 0;
