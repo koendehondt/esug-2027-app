@@ -9,6 +9,7 @@
 
 import { archiveYears } from './archive';
 import currentEdition from './current-edition';
+import registrationPhase from '../utils/registration-phase';
 
 // Tiles for the upcoming conference edition (app/data/current-edition.js).
 // Only the year/city/venue substitutions below are mechanical; `date` and
@@ -66,11 +67,24 @@ export default [
     id: 'registration',
     title: 'Conference Registration',
     summary: `Register to attend ESUG ${currentEdition.year}.`,
-    date: `Early registration deadline: 1 April ${currentEdition.year}`,
-    active: false,
-    badge: `March ${currentEdition.year}`,
+    date: `Early registration opens on 1 March ${currentEdition.year}`,
+    // Always active, so people can read the prices before registration
+    // opens. The date line says which registration phase it is.
+    active: true,
     routeName: 'registration',
     image: '/images/tiles/registration.jpg',
+    schedule(today) {
+      switch (registrationPhase(today)) {
+        case 'early':
+          return { date: `Early registration is open until 1 April ${currentEdition.year}` };
+        case 'late':
+          return { date: 'Late registration is open' };
+        case 'closed':
+          return { date: 'Registration is closed' };
+        default:
+          return {};
+      }
+    },
   },
   {
     id: 'iwst',

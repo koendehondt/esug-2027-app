@@ -29,6 +29,15 @@ const TAP_RESET_MS = 1500;
 
 export default class HomeTile extends Component {
   @service router;
+  @service clock;
+
+  // A tile with a `schedule(today)` function (see app/data/home-tiles.js)
+  // changes on given dates: what it returns for today overrides the tile's
+  // own fields, such as `active` and `date`.
+  get tile() {
+    const tile = this.args.tile;
+    return tile.schedule ? { ...tile, ...tile.schedule(this.clock.now()) } : tile;
+  }
 
   tapCount = 0;
   lastTapTime = 0;
@@ -41,12 +50,12 @@ export default class HomeTile extends Component {
   // so it carries a `routeModels` array (e.g. `[2026]`) alongside its
   // `routeName`. Default to no models for every other tile.
   get routeModels() {
-    return this.args.tile.routeModels ?? [];
+    return this.tile.routeModels ?? [];
   }
 
   @action
   handleInactiveClick(event) {
-    const routeName = this.args.tile.routeName;
+    const routeName = this.tile.routeName;
     if (!routeName) {
       return;
     }
@@ -72,14 +81,14 @@ export default class HomeTile extends Component {
   }
 
   <template>
-    {{#if @tile.active}}
+    {{#if this.tile.active}}
       <LinkTo
-        @route={{@tile.routeName}}
+        @route={{this.tile.routeName}}
         @models={{this.routeModels}}
         class="home-tile home-tile-active"
-        {{setBackgroundImage @tile.image @tile.imagePosition}}
+        {{setBackgroundImage this.tile.image this.tile.imagePosition}}
       >
-        <TileBody @tile={{@tile}} />
+        <TileBody @tile={{this.tile}} />
       </LinkTo>
     {{else}}
       {{! template-lint-disable no-invalid-interactive }}
@@ -89,10 +98,10 @@ export default class HomeTile extends Component {
         everyone. }}
       <div
         class="home-tile home-tile-inactive"
-        {{setBackgroundImage @tile.image @tile.imagePosition}}
+        {{setBackgroundImage this.tile.image this.tile.imagePosition}}
         {{on "click" this.handleInactiveClick}}
       >
-        <TileBody @tile={{@tile}} />
+        <TileBody @tile={{this.tile}} />
       </div>
     {{/if}}
   </template>

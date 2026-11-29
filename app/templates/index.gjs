@@ -9,9 +9,10 @@ import headerTitle from 'esug-2027-app/utils/header-title';
 
 export default class IndexTemplate extends Component {
   @service chapters;
+  @service clock;
 
   get headerTitle() {
-    return headerTitle(new Date());
+    return headerTitle(this.clock.now());
   }
 
   <template>

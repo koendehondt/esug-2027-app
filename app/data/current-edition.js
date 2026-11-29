@@ -20,5 +20,10 @@ export default {
   // (app/utils/header-title.js).
   startDate: '2027-07-06',
   endDate: '2027-07-09',
+  // Registration phases (app/utils/registration-phase.js): early registration
+  // opens on registrationOpens, late registration starts on
+  // lateRegistrationStarts, and registration closes after endDate.
+  registrationOpens: '2027-03-01',
+  lateRegistrationStarts: '2027-04-02',
   venueName: 'the Vrije Universiteit Brussel (VUB)',
 };
