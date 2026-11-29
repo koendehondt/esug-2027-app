@@ -93,7 +93,7 @@ import { LinkTo } from '@ember/routing';
 
     <h2 class="page-section-heading">By road</h2>
     <p>
-      Brussels is encircled by the ring road (R0), which connects to the E40 (from Cologne/Aachen or Ghent/Ostend), E19
+      Brussels is encircled by the ring road (R0), which connects to the E40 (from Cologne/Aachen or Gent/Ostend), E19
       (from Antwerp/the Netherlands or Mons/Paris), E411 (from Luxembourg/Namur) and E429 (from Tournai/Lille)
       motorways. Belgian motorways are toll-free for passenger cars, but from 1 May 2027 a digital road vignette is
       expected to become mandatory for all cars and vans, for both Belgian and foreign drivers; this should be checked

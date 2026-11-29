@@ -101,7 +101,7 @@ export const archiveYears = [
   },
   {
     year: 2012,
-    city: 'Ghent',
+    city: 'Gent',
     country: 'Belgium',
     heroImage: '/images/tiles/esug2012.jpg',
     logoImage: '/images/conference-logos/esug-2012.png',
@@ -169,7 +169,7 @@ export const archiveYears = [
   },
   {
     year: 1999,
-    city: 'Ghent',
+    city: 'Gent',
     country: 'Belgium',
     heroImage: '/images/tiles/esug1999.jpg',
   },

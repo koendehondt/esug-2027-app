@@ -9,7 +9,7 @@ import { archiveYears } from '../data/archive';
 const OLDER_YEARS = [
   { year: 2014, city: 'Cambridge', country: 'England', logo: true },
   { year: 2013, city: 'Annecy', country: 'France', logo: true },
-  { year: 2012, city: 'Ghent', country: 'Belgium', logo: true },
+  { year: 2012, city: 'Gent', country: 'Belgium', logo: true },
   { year: 2011, city: 'Edinburgh', country: 'UK', logo: true },
   { year: 2010, city: 'Barcelona', country: 'Spain', logo: true },
   { year: 2009, city: 'Brest', country: 'France', logo: true },
@@ -22,7 +22,7 @@ const OLDER_YEARS = [
   { year: 2002, city: 'Douai', country: 'France' },
   { year: 2001, city: 'Essen', country: 'Germany' },
   { year: 2000, city: 'Southampton', country: 'UK' },
-  { year: 1999, city: 'Ghent', country: 'Belgium' },
+  { year: 1999, city: 'Gent', country: 'Belgium' },
   { year: 1998, city: 'Brescia', country: 'Italy' },
   { year: 1997, city: 'Sophia Antipolis', country: 'France' },
   { year: 1996, city: 'Lausanne', country: 'Switzerland' },
