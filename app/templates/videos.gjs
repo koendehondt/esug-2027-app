@@ -8,6 +8,9 @@ import { LinkTo } from '@ember/routing';
 const sections = [
   {
     heading: 'ESUG Conferences',
+    // "ESUG 2024 • Show Us Your Project" rather than "ESUG 2024: ...", since
+    // the links here are related playlists, not parts of the video.
+    linkSeparator: ' •',
     videos: [
       {
         title: 'ESUG 2026',
@@ -330,7 +333,7 @@ const unavailable = (video) => !video.url && video.links.length === 0;
                 target="_blank"
                 rel="noopener noreferrer"
               >{{video.title}}</a>{{else}}{{video.title}}{{/if}}{{#if video.speaker}}
-              ({{video.speaker}}){{/if}}{{#if video.links.length}}:
+              ({{video.speaker}}){{/if}}{{#if video.links.length}}{{if section.linkSeparator section.linkSeparator ":"}}
               {{#each video.links as |link index|}}{{#if index}},
                 {{/if}}<a
                   href={{link.url}}
