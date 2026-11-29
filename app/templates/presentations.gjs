@@ -26,7 +26,7 @@ import PresentationSearch from '../components/presentation-search';
     <h1>Presentation Archive</h1>
     <p>
       Search every ESUG presentation from 1993 to today by title, speaker, or year. The years 2001 to 2003 are not in
-      the archive yet. More conferences will be added here as they happen.
+      the archive. More conferences will be added here as they happen.
     </p>
 
     <PresentationSearch @presentations={{@model}} />
