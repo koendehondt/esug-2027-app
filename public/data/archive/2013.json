@@ -33,52 +33,77 @@
       "label": "Mon 9",
       "sessions": [
         {
-          "time": "",
-          "subject": "Welcome & ESUG Presentation",
-          "talkId": "101-duca-welcome-esug-presentation-2013",
-          "speaker": "Stéphane Ducasse, Hervé Verjus"
+          "time": "8:00 – 9:00",
+          "subject": "Registration"
         },
         {
-          "time": "",
+          "time": "9:00 – 9:30",
+          "subject": "Welcome & ESUG Presentation",
+          "talkId": "101-duca-welcome-esug-presentation-2013",
+          "speaker": "Stéphane Ducasse, Hervé Verjus, Laurent Laffont"
+        },
+        {
+          "time": "9:30 – 10:15",
           "subject": "VA Smalltalk Product Update and Roadmap",
           "talkId": "102-okee-va-smalltalk-product-update-roadmap",
           "speaker": "John O'Keefe"
         },
         {
-          "time": "",
-          "subject": "MVC Revival on the Web",
+          "time": "10:15 – 10:45",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:45 – 11:15",
+          "subject": "MVC Revival on the Web (Track A)",
           "talkId": "103-mivs-mvc-revival-web",
           "speaker": "Janko Mivšek"
         },
         {
-          "time": "",
-          "subject": "Beach Parasol: Don't Get Burned at the Seaside",
+          "time": "10:45 – 12:15",
+          "subject": "Welcome to Smalltalk (tutorial) (Track B)",
+          "talkId": "104-duca-welcome-smalltalk",
+          "speaker": "Stéphane Ducasse"
+        },
+        {
+          "time": "11:30 – 12:00",
+          "subject": "Beach Parasol: Don't Get Burned at the Seaside (Track A)",
           "talkId": "104-gybe-beach-parasol-don-t-get",
           "speaker": "Kris Gybels"
         },
         {
-          "time": "",
+          "time": "12:15 – 14:00",
+          "subject": "Lunch break"
+        },
+        {
+          "time": "14:00 – 14:45",
           "subject": "Dry-ing Magritte",
-          "url": "https://archive.esug.org/ESUG2013/1-Mon/05-Dry-ing%20Magritte.pdf"
+          "talkId": "106-lont-dry-ing-magritte",
+          "speaker": "Diego Lont, Stephan Eggermont"
         },
         {
-          "time": "",
-          "subject": "A 21st Century VM",
-          "url": "https://archive.esug.org/ESUG2013/1-Mon/06-21stCenturyVM.pdf"
+          "time": "14:45 – 15:30",
+          "subject": "Towards a Smalltalk VM for the 21st Century",
+          "talkId": "107-shin-towards-smalltalk-vm-21st-century",
+          "speaker": "Boris Shingarov"
         },
         {
-          "time": "",
-          "subject": "Agile & Lean @ MediaGeniX",
+          "time": "15:30 – 16:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "16:00 – 16:45",
+          "subject": "Agile & Lean @ MediaGeniX (Track A)",
           "talkId": "105-vand-agile-lean-mediagenix",
           "speaker": "Maïkel Vandorpe, Marija Janovska"
         },
         {
-          "time": "",
-          "subject": "Petit Humane Assessment, with Delphi (tutorial)",
-          "url": "https://archive.esug.org/ESUG2013/1-Mon/08-petitHumaneAssessment.pdf"
+          "time": "16:00 – 16:45",
+          "subject": "Petit Humane Assessment, with Delphi (tutorial) (Track B)",
+          "talkId": "109-egge-petit-humane-assessment-delphi",
+          "speaker": "Stephan Eggermont, Diego Lont"
         },
         {
-          "time": "",
+          "time": "16:45 – 20:30",
           "subject": "Innovation Technology Awards",
           "url": "https://www.youtube.com/watch?v=UMewJuay-i4"
         }
@@ -89,34 +114,72 @@
       "label": "Tue 10",
       "sessions": [
         {
-          "time": "",
+          "time": "9:00 – 9:30",
           "subject": "GemStone/S Product Roadmap",
           "talkId": "201-gree-gemstone-s-product-roadmap",
           "speaker": "Norm Green"
         },
         {
-          "time": "",
-          "subject": "NativeBoost tutorial",
+          "time": "9:30 – 10:00",
+          "subject": "Introducing GemTalk Systems",
+          "talkId": "202-ware-introducing-gemtalk-systems",
+          "speaker": "Dan Ware"
+        },
+        {
+          "time": "10:00 – 10:15",
+          "subject": "Teaching Pearls",
+          "speaker": "Stéphane Ducasse"
+        },
+        {
+          "time": "10:15 – 10:45",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:45 – 11:15",
+          "subject": "Scintillating! A Modernized Text Editor for VA Smalltalk (Track A)",
+          "talkId": "203-okee-scintillating-modernized-text-editor-va",
+          "speaker": "John O'Keefe"
+        },
+        {
+          "time": "10:45 – 12:15",
+          "subject": "NativeBoost tutorial (Track B)",
           "url": "https://archive.esug.org/ESUG2013/2-Tue/03-NativeBoost.pdf"
         },
         {
-          "time": "",
-          "subject": "Modernized Text Editor",
-          "url": "https://archive.esug.org/ESUG2013/2-Tue/04-Modernized%20Text%20Editor.pdf"
+          "time": "11:30 – 12:00",
+          "subject": "Smalltalk in the Cloud (Track A)",
+          "talkId": "204-fost-smalltalk-cloud",
+          "speaker": "James Foster"
         },
         {
-          "time": "",
-          "subject": "Smalltalk in the Cloud",
-          "url": "https://archive.esug.org/ESUG2013/2-Tue/05-Smalltalk%20in%20the%20Cloud.pdf"
+          "time": "12:15 – 14:00",
+          "subject": "Lunch break"
         },
         {
-          "time": "",
-          "subject": "Cincom Smalltalk UI",
-          "url": "https://archive.esug.org/ESUG2013/2-Tue/06-CincomSmalltalkUI2.pdf"
+          "time": "14:00 – 14:30",
+          "subject": "UI Unlimited: Things You Can Do With the New Cincom Smalltalk UI (Track A)",
+          "talkId": "205-verl-ui-unlimited-things-you-can",
+          "speaker": "Dirk Verleysen"
         },
         {
-          "time": "",
+          "time": "14:00 – 15:15",
+          "subject": "IWST 2013 workshop (Track B)"
+        },
+        {
+          "time": "15:15 – 15:45",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "15:45 – 16:40",
           "subject": "IWST 2013 workshop"
+        },
+        {
+          "time": "16:40 – 17:55",
+          "subject": "Show us your projects"
+        },
+        {
+          "time": "18:00 – 19:30",
+          "subject": "Show us your business"
         }
       ]
     },
@@ -125,34 +188,64 @@
       "label": "Wed 11",
       "sessions": [
         {
-          "time": "",
-          "subject": "Pharo",
-          "url": "https://archive.esug.org/ESUG2013/3-Wed/01-ESUG-Pharo.pdf"
+          "time": "9:00 – 9:45",
+          "subject": "Pharo 3.0",
+          "talkId": "301-duca-pharo-3-0",
+          "speaker": "Stéphane Ducasse"
         },
         {
-          "time": "",
-          "subject": "Pursuing Performance in Store",
-          "url": "https://archive.esug.org/ESUG2013/3-Wed/02-PursuingPerformanceInStore-JJ.pdf"
+          "time": "9:45 – 10:15",
+          "subject": "Pursuing Performance in Store: Algorithms, Queries, Schemas",
+          "talkId": "302-robi-pursuing-performance-store-algorithms-queries",
+          "speaker": "Tom Robinson"
         },
         {
-          "time": "",
-          "subject": "How and Where in GLORP",
+          "time": "10:15 – 10:45",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:45 – 11:15",
+          "subject": "tODE: And Now for Something Completely Different (Track A)",
+          "talkId": "303-henr-tode-now-something-completely-different",
+          "speaker": "Dale Henrichs"
+        },
+        {
+          "time": "10:45 – 12:15",
+          "subject": "How and Where in GLORP (tutorial) (Track B)",
           "talkId": "301-ross-how-where-glorp",
           "speaker": "Niall Ross"
         },
         {
-          "time": "",
-          "subject": "tODE",
-          "url": "https://archive.esug.org/ESUG2013/3-Wed/04-tODE_ESUG_2013.pdf"
+          "time": "11:15 – 11:45",
+          "subject": "Bytecode Optimizations (Track A)",
+          "talkId": "305-amar-bytecode-optimizations",
+          "speaker": "Guillermo Amaral"
         },
         {
-          "time": "",
-          "subject": "Bytecode Optimizations",
-          "url": "https://archive.esug.org/ESUG2013/3-Wed/05-bytecode%20optimizations.pdf"
+          "time": "12:15 – 14:00",
+          "subject": "Lunch break"
         },
         {
-          "time": "",
+          "time": "14:00 – 14:30",
+          "subject": "Cincom Smalltalk New Native GUI Implementation Preview: a Technical Overview",
+          "talkId": "306-hilt-cincom-smalltalk-new-native-gui",
+          "speaker": "Andreas Hiltner"
+        },
+        {
+          "time": "14:45 – 15:00",
+          "subject": "Show us your teaching pearls"
+        },
+        {
+          "time": "15:15 – 15:45",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "15:45 – 21:30",
           "subject": "Social event"
+        },
+        {
+          "time": "19:00 – 19:30",
+          "subject": "Awards reception"
         }
       ]
     },
@@ -161,46 +254,72 @@
       "label": "Thu 12",
       "sessions": [
         {
-          "time": "",
+          "time": "9:00 – 9:45",
           "subject": "Cincom Smalltalk Roadmap",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/01-Cincom%20Smalltalk%20Roadmap%20ESUG%202013.pdf"
+          "talkId": "401-thom-cincom-smalltalk-roadmap",
+          "speaker": "Arden Thomas"
         },
         {
-          "time": "",
+          "time": "9:45 – 10:15",
           "subject": "Classes in the Mist",
           "talkId": "401-mccl-classes-mist",
           "speaker": "Martin McClure"
         },
         {
-          "time": "",
-          "subject": "MongoTalk & Voyage tutorial",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/03-ESUG2013%20-%20VoyageTutorial.pdf"
+          "time": "10:15 – 10:45",
+          "subject": "Coffee break"
         },
         {
-          "time": "",
-          "subject": "Shared Memory",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/04-SharedMemory.pdf"
+          "time": "10:45 – 11:15",
+          "subject": "Shared Memory Management for VisualWorks (Track A)",
+          "talkId": "403-guhl-shared-memory-management-visualworks",
+          "speaker": "Holger Guhl"
         },
         {
-          "time": "",
-          "subject": "In*Bug",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/05-inbug-esug2013.pdf"
+          "time": "10:45 – 12:15",
+          "subject": "MongoTalk & Voyage (tutorial) (Track B)",
+          "talkId": "404-pett-mongotalk-voyage",
+          "speaker": "Nicolas Petton, Esteban Lorenzano"
         },
         {
-          "time": "",
-          "subject": "Roassal: a year of hard work",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/06-2013-RoassalESUG.pdf"
+          "time": "11:30 – 12:00",
+          "subject": "In*Bug: Software Defect Analytics (Track A)",
+          "talkId": "405-sass-bug-software-defect-analytics",
+          "speaker": "Tommaso Dal Sasso"
         },
         {
-          "time": "",
-          "subject": "Eurydike",
-          "url": "https://archive.esug.org/ESUG2013/4-Thu/07-ESUG%202013%20Eurydike%20-%20V2.pdf"
+          "time": "12:15 – 14:00",
+          "subject": "Lunch break"
         },
         {
-          "time": "",
-          "subject": "User Variables",
+          "time": "14:00 – 14:30",
+          "subject": "Visualizing Data using Roassal (tutorial)",
+          "talkId": "406-berg-visualizing-data-using-roassal",
+          "speaker": "Alexandre Bergel"
+        },
+        {
+          "time": "14:30 – 15:00",
+          "subject": "Eurydike: a Schemaless System to Store Arbitrary Objects in a Relational Database",
+          "talkId": "407-wage-eurydike-schemaless-system-store-arbitrary",
+          "speaker": "Roland Wagener"
+        },
+        {
+          "time": "15:00 – 15:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "15:30 – 16:00",
+          "subject": "Making the Most of User Variables",
           "talkId": "402-cani-user-variables",
           "speaker": "Leandro Caniglia"
+        },
+        {
+          "time": "16:00 – 17:30",
+          "subject": "Show us your business"
+        },
+        {
+          "time": "17:30 – 19:00",
+          "subject": "Show us your projects"
         }
       ]
     },
@@ -209,20 +328,30 @@
       "label": "Fri 13",
       "sessions": [
         {
-          "time": "",
-          "subject": "Amber"
+          "time": "9:00 – 10:00",
+          "subject": "Amber 1.0 and its Stack",
+          "talkId": "501-pett-amber-1-0-its-stack",
+          "speaker": "Nicolas Petton"
         },
         {
-          "time": "",
-          "subject": "DFlow",
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "DFlow: a Platform to Profile Developers",
           "talkId": "501-mine-dflow",
           "speaker": "Roberto Minelli"
         },
         {
-          "time": "",
-          "subject": "Talk by Georg Heeg",
+          "time": "11:30 – 12:15",
+          "subject": "Multimedia Presentations at Adventure World German Language",
           "talkId": "502-heeg-talk-georg-heeg",
           "speaker": "Georg Heeg"
+        },
+        {
+          "time": "12:15 – 14:00",
+          "subject": "Lunch break"
         }
       ]
     }
@@ -242,7 +371,12 @@
       "bioParagraphs": [
         [
           {
-            "text": "Stéphane Ducasse is the president of the European Smalltalk User Group and research director at INRIA Lille leading the RMoD Team. Johan Brichau is the main local organizer of this 20th ESUG conference in Gent, Belgium, and head of the yesplan development team."
+            "text": "Stéphane Ducasse is the president of the European Smalltalk User Group and research director at INRIA Lille leading the RMoD Team."
+          }
+        ],
+        [
+          {
+            "text": "Johan Brichau is the main local organizer of this 20th ESUG conference in Gent, Belgium, and head of the yesplan development team."
           }
         ]
       ]
@@ -259,7 +393,7 @@
         ],
         [
           {
-            "text": "I will have some exciting new capabilities to show together with the \"Roadmap to the Future\" for VA Smalltalk."
+            "text": "I will have some exciting new capabilities to show together with the “Roadmap to the Future” for VA Smalltalk."
           }
         ]
       ],
@@ -295,6 +429,10 @@
         ]
       ]
     },
+    "104-duca-welcome-smalltalk": {
+      "title": "Welcome to Smalltalk",
+      "videoId": "5L-tuw6L0XE"
+    },
     "104-gybe-beach-parasol-don-t-get": {
       "title": "Beach Parasol: Don't Get Burned at the Seaside",
       "videoId": "CoJ-Wnno6TY",
@@ -314,6 +452,67 @@
         ]
       ]
     },
+    "106-lont-dry-ing-magritte": {
+      "title": "Dry-ing Magritte",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/1-Mon/05-Dry-ing%20Magritte.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Magritte is a very flexible framework. It has lots of places where behavior can be overridden. Finding out where to make changes is not always easy. We'll show a number of practical issues and how to solve them."
+          }
+        ],
+        [
+          {
+            "text": "We would like to show you an add-on for Magritte Diego developed for Q-Software, and is now available as open source (Smalltalkhub). This add-on is a toolbox with several components that use AJAX and focusses on showing a report and a dynamic form."
+          }
+        ],
+        [
+          {
+            "text": "The report allows for searching, modifying the layout, persisting these changes for each user and making queries. The form extension, uses groups to collapse and expand, and to change its appearance based on the values filled out by the user. To let it run smoothly these components use AJAX in the background."
+          }
+        ],
+        [
+          {
+            "text": "During the development there were quite some times that we ended up with a lot of duplication in the domain code. This meant that we had to look for a place in Magritte where we could provide the functionality needed, so we could remove the duplication in the domain descriptions."
+          }
+        ],
+        [
+          {
+            "text": "During this presentation we will walk you through the extensions, showing the “naive” solution in Magritte, and then showing how to eliminate the duplication in the domain descriptions."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Stephan Eggermont is an independent consultant and software developer. He is always interested in ways to make software development better and (even) more fun. He likes to help teams in becoming more able and add value to their organization. After 15 years of programming, he discovered Seaside and Smalltalk and found out that there was a reasonable way to develop web applications after all. He also does Technology Roadmapping to help organizations realize and visualize their future(s)."
+          }
+        ],
+        [
+          {
+            "text": "Diego Lont is an independent consultant and software developer since 2009. He started his business working with Smalltalk and coöperates a lot with Stephan Eggermont. His strength lies in building algorithms and process management. In his business he focusses on two products: Web applications based on Seaside and software analysis using Moose. Under the name of Sensus we are members of the Pharo consortium."
+          }
+        ]
+      ]
+    },
+    "107-shin-towards-smalltalk-vm-21st-century": {
+      "title": "Towards a Smalltalk VM for the 21st Century",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/1-Mon/06-21stCenturyVM.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "I will be talking about the modern challenges that 21st century applications place on a VM. I will demonstrate some experiments with deeply observable VMs; running on simulated processor and integration between the VM debugger and the simulator; how to run on today's targets and to optimize for today's metrics."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Boris has a Master's degree in Theoretical Physics from MSU \"M.V.Lomonosov\". He has worked at The Object People and OTI. He has also done independent consultancy for numerous clients. Boris is the co-author of the VisualAge for Smalltalk Handbook published by IBM, and is one of the Founding Committers of Eclipse. He is currently with Cincom working on the VisualWorks VM."
+          }
+        ]
+      ]
+    },
     "105-vand-agile-lean-mediagenix": {
       "title": "Agile & Lean @ MediaGeniX",
       "videoId": "mLLwuVLEJqc",
@@ -321,7 +520,7 @@
       "abstractParagraphs": [
         [
           {
-            "text": "As a company, MediaGeniX has been growing ever since it was founded in 2002. In 10 years time, we expanded from a company of 5 people to a company of over one hundred people. We believe in being agile and delivering added value to the customer as soon as possible. To do this, we apply agile principles to our software development process. We started with practices from Extreme Programming. Later on, we experimented with SCRUM and Kanban. Nowadays, we are moving towards Lean. This talk will give you an insight at what worked for us and what didn't and more importantly why it did."
+            "text": "As a company, MediaGeniX has been growing ever since it was founded in 2002. In 10 years time, we expanded from a company of 5 people to a company of over one hundred people. We believe in being agile and delivering added value to the customer as soon as possible. To do this, we apply agile principles to our software development process. We started with practices from Extreme Programming. Later on, we experimented with SCRUM and Kanban. Nowadays, we are moving towards Lean. This talk will give you an insight at what worked for us and what didn’t and more importantly why it did."
           }
         ]
       ],
@@ -333,12 +532,36 @@
         ],
         [
           {
-            "text": "Bio(2): Marija is a software developer and technical lead at MediaGeniX. She has six years software development experience and has worked on various projects within Microsoft development environments. Since 2011 Marija is using SmallTalk professionally. She has a special interest in the development of mobile applications. She has experience with the whole software lifecycle, using SCRUM and extreme programming."
+            "text": "Marija is a software developer and technical lead at MediaGeniX. She has six years software development experience and has worked on various projects within Microsoft development environments. Since 2011 Marija is using SmallTalk professionally. She has a special interest in the development of mobile applications. She has experience with the whole software lifecycle, using SCRUM and extreme programming."
+          }
+        ]
+      ]
+    },
+    "109-egge-petit-humane-assessment-delphi": {
+      "title": "Petit Humane Assessment, with Delphi",
+      "videoId": "noeCaWwOEZk",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/1-Mon/08-petitHumaneAssessment.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "We show you how to start improving (or migrating) a Delphi program. Delphi programs often suffer from technical debt. Humane assessment can help with technical debt. The idea behind humane assessment is to tailor the tool to your context (programming language, organization, etc.)."
           }
         ],
         [
           {
-            "text": "Special remarks: We would like to have 45 minutes to present. Special remarks(2): At STIC we gave a similar presentation. It might be that a video is already available somewhere."
+            "text": "We will bring some Delphi to analyze and guide you through the (accelerated) process of finding a problem and analyzing it. We show how to tailor your tool (Delphi panel, Moose based) to avoid reoccurrence."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Stephan Eggermont is an independent consultant and software developer. He is always interested in ways to make software development better and (even) more fun. He likes to help teams in becoming more able and add value to their organization. After 15 years of programming, he discovered Seaside and Smalltalk and found out that there was a reasonable way to develop web applications after all. He also does Technology Roadmapping to help organizations realize and visualize their future(s)."
+          }
+        ],
+        [
+          {
+            "text": "Diego Lont is an independent consultant and software developer since 2009. He started his business working with Smalltalk and coöperates a lot with Stephan Eggermont. His strength lies in building algorithms and process management. In his business he focusses on two products: Web applications based on Seaside and software analysis using Moose. Under the name of Sensus we are members of the Pharo consortium."
           }
         ]
       ]
@@ -346,18 +569,154 @@
     "201-gree-gemstone-s-product-roadmap": {
       "title": "GemStone/S Product Roadmap",
       "videoId": "Z0l3aCh-sqs",
-      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/01-norm-esug-2013.pdf"
+      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/01-norm-esug-2013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "The Product Roadmap for GemStone/S products will be presented."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Norm Green started his career in 1989 at IBM in Toronto, Canada as a quality assurance engineer. In 1993, he moved to the DACS (Data Acquisition and Control System) team where he helped design and build site-wide data collection system in VisualWorks and GemStone/S. In 1996, he joined GemStone Systems as a Senior Consultant and traveled the world helping GemStone/S customers be more successful. Within GemStone Systems, Norm held several positions including Director of Professional Services and Director of Engineering."
+          }
+        ]
+      ]
+    },
+    "202-ware-introducing-gemtalk-systems": {
+      "title": "Introducing GemTalk Systems",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/02-dan-esug-2013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In May, 2013, VMware Inc. sold its GemStone Smalltalk products to GemTalk Systems Inc. This talk will describe the details of this transaction and what it means for users of GemStone/S."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Dan joined GemStone Systems in 1994 as Senior Vice President of worldwide operations. He has held several senior executive positions prior to becoming President and CEO, including general manager, where he was responsible for overseeing sales, product development, customer support, professional services and business development. He has been responsible for expanding GemStone Systems’s presence in both domestic and overseas markets. Dan has more than 25 years in the computer industry, including an impressive track record at Unisys, where he rapidly advanced in sales and management assignments over a nine-year period. In 1989, he joined Mentor Graphics Corporation, a leader in electronic design automation, eventually serving as Director of Major Accounts with over $100 million in revenue responsibility. Before that, Dan was Vice President of Worldwide Sales for Logic Modeling, a provider of hardware and software simulation models for electronic design. Dan earned a Bachelor of Arts degree in International Relations from Lewis and Clark College, Portland, Oregon."
+          }
+        ]
+      ]
+    },
+    "203-okee-scintillating-modernized-text-editor-va": {
+      "title": "Scintillating! A Modernized Text Editor for VA Smalltalk",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/04-Modernized%20Text%20Editor.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Modern development environments are expected to provide feature rich text editors that increase developer productivity through helpful visual cues and workflow integration with the IDE. To this end, the VA Smalltalk team is proud to introduce and demonstrate the capabilities of our completely revamped text editor component. This presentation will begin with an overview of what features our new editor will offer to both our core VA Smalltalk product, as well as our customers who wish to leverage the editor in their own applications. This overview will be followed up by an extensive live demo as we take the new text editor out for a spin."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "I have been in software development for over 45 years. I joined the original IBM Smalltalk prototype team in 1990 and was a founding member of the IBM VisualAge Smalltalk development team. I was Team Lead and Chief Architect of IBM VisualAge Smalltalk from 1997 to 2007. In February 2007, I joined Instantiations to lead the VA Smalltalk development team. My current focus is on future product architecture and development. I live in Durham, NC and work in Raleigh, NC."
+          }
+        ]
+      ]
+    },
+    "204-fost-smalltalk-cloud": {
+      "title": "Smalltalk in the Cloud",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/05-Smalltalk%20in%20the%20Cloud.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk we describe a Platform as a Service (PaaS) for Smalltalk and show how a Smalltalk application can be deployed easily to Amazon's EC2 using a provided AMI with Cloud Foundry built-in. We look forward to getting feedback on how this can be made more useful to the community"
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "As a junior-high student in 1971, James discovered the local university’s computer center and a life-long obsession with computers began. He was introduced to Smalltalk/V for the Mac in the mid-90s, and became a Smalltalk bigot. James is on the GemStone Smalltalk Engineering team, and is a passionate advocate for GemStone and all things Smalltalk."
+          }
+        ]
+      ]
+    },
+    "205-verl-ui-unlimited-things-you-can": {
+      "title": "UI Unlimited: Things You Can Do With the New Cincom Smalltalk UI",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/2-Tue/06-CincomSmalltalkUI2.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk, Dirk will show how the user interface looks in the current environment and some code on how it was created. He will also show some tests with the drawpad and shapes Cincom did to see how they could be used for upgrading the Modeling Tool, a tool that allows the business architect to design and generate the framework for a software system using a powerful UML-based tool."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Dirk Verleysen has 24 years of experience working for various industrial and consulting companies and doing projects in different Smalltalks (Cincom® ObjectStudio®, Cincom® VisualWorks®, Smalltalk/V and VA Smalltalk). Dirk has consulted for many companies including Fabelta Ninove, Infosoft, Sanpareil, Roots, KBC Asset Management, Argo and ADP. Dirk joined Cincom Systems, Inc. in 2008 as lead developer for the Modeling and Mapping Tools in ObjectStudio. The Modeling Tool allows a business architect to design and generate the framework for a software system using a powerful UML based tool. The Mapping Tool connects your Smalltalk objects to relational databases easily, using object-relational mapping technology."
+          }
+        ]
+      ]
+    },
+    "301-duca-pharo-3-0": {
+      "title": "Pharo 3.0",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/01-ESUG-Pharo.pdf"
+    },
+    "302-robi-pursuing-performance-store-algorithms-queries": {
+      "title": "Pursuing Performance in Store: Algorithms, Queries, Schemas",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/02-PursuingPerformanceInStore-JJ.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Production Smalltalk systems tend to be large. Smalltalk's adaptability means that they have long lives. An effect of this size and longevity is lots of large bodies of code...and lots of versions of that code. Many of Cincom's customers manage codebases substantially larger than the ObjectStudio or VisualWorks products, even with their bundled class libraries. For Store to adequately manage these large bodies of code, performance must not deteriorate, even in the face of very large modules with lots of versions."
+          }
+        ],
+        [
+          {
+            "text": "In the past two years, significant work has been done to eliminate Store bottlenecks discovered by customers and Cincom engineers. Tom will talk about improvements that have already been made to Store algorithms, query improvements that let the database do more of the work and exploration of schema changes to allow further performance improvements. In addition, he will talk about using Store while changing it, the experience of being Cincom's most performance-sensitive Glorp user, changes made for testing and performance benchmarking, and the additional complexity and side effects involved in working to improve Store (and Glorp) performance on multiple different databases at the same time."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Tom Robinson started learning Smalltalk/V in 1987. His first Smalltalk job was working on a factory floor application in 1991. He has worked on manufacturing, insurance, banking and investment applications since then. For the past five years he has been working at Cincom as a Senior Software Engineer on the Cincom Smalltalk build process, weekly post build testing and Store. His office features a wood stove and has a view of 3,865 meter Hawk Peak in the Snowmass-Maroon Bells Wilderness of Colorado. Visitors to his deck this spring included 5 elk, a bear, and a fox."
+          }
+        ]
+      ]
+    },
+    "303-henr-tode-now-something-completely-different": {
+      "title": "tODE: And Now for Something Completely Different",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/04-tODE_ESUG_2013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "tODE (the Object-centric Development Environment) has been under development by Dale for several years. Originally written to run in a web-browser, the current version of tODE runs in Pharo2.0."
+          }
+        ],
+        [
+          {
+            "text": "The new version of tODE features a completely different take on the standard Class Browser, Inspector, and Debugger. tODE also features an Object Shell tool that provides a true scripting environment for Smalltalk."
+          }
+        ],
+        [
+          {
+            "text": "Dale will describe the new features of tODE in greater detail and provide a demonstration of tODE in action."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Dale has been working in Smalltalk since 1985 when he developed an internal application on the Tektronix 4404. The internal application was used at Tektronix for at least 25 years and may still be in use today! Since 1985 he has been lucky enough to work in Smalltalk nearly full-time, spending the last 15 years at GemStone give or take a couple of years."
+          }
+        ]
+      ]
     },
     "301-ross-how-where-glorp": {
       "title": "How and Where in GLORP",
       "videoId": "odpZI5qnUsg",
       "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/03-Glorp-ESUG2013-1.3-slidesOnly.pdf",
       "abstractParagraphs": [
-        [
-          {
-            "text": "(This can be classified as Tutorial or Talk, as it has aspects of both. As well or instead, it can be presented in the OpenForum. The title is a working title.)"
-          }
-        ],
         [
           {
             "text": "Tutorial aspect: I will present examples of how to code some less-obvious queries in GLORP, and invite attendees to bring their own examples of things they want advice on how best to code in Glorp. As well as functional tasks, I will look at performance: how to code queries performantly and/or refactor Glorp-using applications for performance. I will also look at coding errors to avoid."
@@ -397,20 +756,247 @@
         ]
       ]
     },
+    "305-amar-bytecode-optimizations": {
+      "title": "Bytecode Optimizations",
+      "videoId": "lgGM4dMfBHU",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/05-bytecode%20optimizations.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk I will present the work we have been doing on the optimization of bytecode generation process. By starting with the reification of the entire set of bytecodes and the implementation of a bytecode parser (using Petit Parser), we have analyzed particular cases that are feasible to be optimized, either dynamically during the bytecode emission or after the compilation process."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "I live in Buenos Aires, Argentina. I have been devoted to Smalltalk for more than 10 years. I have learned, used and enjoyed it throughout my entire professional career. I am currently working at Caesar Systems, an international company of software development for the upstream oil & gas industry. I have a Ms. Cs. in Computer Science at the University of Buenos Aires."
+          }
+        ]
+      ]
+    },
+    "306-hilt-cincom-smalltalk-new-native-gui": {
+      "title": "Cincom Smalltalk New Native GUI Implementation Preview: a Technical Overview",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/3-Wed/06-ESUG2013andreas.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk, Andreas will compare the existing architecture of Cincom ObjectStudio to the new framework and demonstrate some of the new widgets and features. He will also be showing some code on how to use them. In addition, you will see how the user interface looks in the current environment, how it was created and how it will look with the new framework."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Andreas Hiltner is currently the Lead VM Engineer for Cincom® ObjectStudio®, in addition to having a hand in most aspects of base image and database development. He works from home near Nuremberg, Germany, where he just recently returned after spending five years with his family in the US at Cincom’s headquarters in Cincinnati, Ohio."
+          }
+        ],
+        [
+          {
+            "text": "Along with many contributions to ObjectStudio over the years, he was the project lead in Cincom’s development of the current 8.x versions of ObjectStudio, based on Cincom® VisualWorks®. Andreas is a seasoned architect who has specialized in ObjectStudio for more than 15 years. In his years of working with Cincom he has had the opportunity to assist key Cincom Smalltalk™ users worldwide including one of the world’s Top Five financial institutions, and several government agencies. Recently, Andreas accepted the responsibility of being the Lead Engineer for the GUI Project of ObjectStudio."
+          }
+        ]
+      ]
+    },
+    "401-thom-cincom-smalltalk-roadmap": {
+      "title": "Cincom Smalltalk Roadmap",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/01-Cincom%20Smalltalk%20Roadmap%20ESUG%202013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this presentation, Arden Thomas, the Product Manager for Cincom Smalltalk will discuss recent, current, and future product changes and developments."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Arden Thomas started using Smalltalk in 1986, when he was researching and exploring better ways to do software development. He found it! Smalltalk and object-oriented were such a profoundly improved approach to software development, that he made a full commitment to using Smalltalk. Arden used Smalltalk in his post-graduate work thesis and projects, as well as building applications for factory floor control for IBM. Arden has worked for Parcplace Systems, ParcPlace-Digitalk, and ObjectShare in a number of capacities including; developer, trainer, architect,consultant, and sales SE. Arden worked for a hedge fund, which ran hundreds of applications in VisualWorks 24/7 to provide traders with decision making information and tools. Arden Thomas is currently the product manager of Cincom Smalltalk. Arden has a blog titled “Less is More” which is an interesting principle, as well as a reference to an attractive design philosophy of Smalltalk."
+          }
+        ]
+      ]
+    },
     "401-mccl-classes-mist": {
       "title": "Classes in the Mist",
-      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/02-MartinMcClure-ClassesInTheMist.pdf"
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/02-MartinMcClure-ClassesInTheMist.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "The open-source Mist Project aims to produce a non-traditional implementation of a Smalltalk variant. Mist executes with no virtual machine, values simplicity, and can completely compile itself with no support from another language such as C. This talk summarizes the project's goals and strategy, and explores Mist's way of creating classes and objects, which differs from traditional Smalltalk implementations at several key points."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Martin has been interested in Smalltalk since he first heard about it in 1975. After a frustrating ten-year wait he finally got his hands on a running Smalltalk system and hasn't stopped since."
+          }
+        ],
+        [
+          {
+            "text": "As a senior engineer working on GemStone Smalltalk products at GemTalk Systems, he leads a team that designs and implements a distributed object system that acts as a bridge between a Smalltalk client and a GemStone Smalltalk server. Other career highlights include developing embedded and robotic systems in FORTH and assembly language, data modeling and architecting a telecommunications order processing system, designing and prototyping embedded hardware, and touring with a high-tech juggling troupe. When he's not in front of a computer, he can often be found contra dancing or blowing glass."
+          }
+        ]
+      ]
+    },
+    "403-guhl-shared-memory-management-visualworks": {
+      "title": "Shared Memory Management for VisualWorks",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/04-SharedMemory.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Using Shared Memory is a means of optimizing data interchange between applications. The idea is to avoid any communication and transfer overhead for sending and receiving data. Instead, data are placed in a memory area where associated applications have direct read and write access. The purpose of this project is to revive the discussion about this approach, with emphasis on multi-core computing, and explore the benefits it may provide for VisualWorks applications."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Holger Guhl is with Georg Heeg e.K. since 1993. He is Senior Consultant and Certified Scrum Master, and has been on development and consulting projects since 1995. He made his first studies about multi-core processing with Polycephaly in 2009, after experiencing heavy time consumption in a challenging project."
+          }
+        ]
+      ]
+    },
+    "404-pett-mongotalk-voyage": {
+      "title": "MongoTalk & Voyage",
+      "videoId": "ieTKvwAR84Y",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/03-ESUG2013%20-%20VoyageTutorial.pdf"
+    },
+    "405-sass-bug-software-defect-analytics": {
+      "title": "In*Bug: Software Defect Analytics",
+      "videoId": "okzuR5afonk",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/05-inbug-esug2013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "We present in*Bug, a web application built on top of Seaside and the Javascript d3.js library to visualise and analyse the bugs reported through FogBugz, the bug tracking system used for Pharo. The user can examine a visual representation of the tickets contained in the bug tracker, and navigate and inspect the information relative to each issue."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Tommaso Dal Sasso is a first year PhD student at the University of Lugano in the research group REVEAL of Prof. Dr. Michele Lanza."
+          }
+        ]
+      ]
+    },
+    "406-berg-visualizing-data-using-roassal": {
+      "title": "Visualizing Data using Roassal",
+      "videoId": "l7ni1oogp1g",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/06-2013-RoassalESUG.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Roassal is an agile visualization engine. Roassal graphically renders objects using short and expressive Smalltalk expressions. A large set of interaction facilities are provided for a better user experience. Painting, brushing, interconnecting, zooming, drag and dropping will just make you more intimate with any arbitrary object model. Roassal is available for Pharo, VisualWorks, and VisualAge Smalltalk. A port on Amber is undergoing."
+          }
+        ],
+        [
+          {
+            "text": "This tutorial will review the most important aspects of Roassal. If you have a particular set of data you wish to visualize, then we can work on it."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Alexandre Bergel obtained his PhD in 2005 from the University of Berne, Switzerland. His PhD has been awarded by the prestigious Ernst-Denert prize in 2006. After his PhD, he completed a first postdoc at Lero & Trinity College Dublin, Ireland, and a second at the Hasso-Plattner Institute, Germany. Alexandre Bergel and his collaborators carry out research in software engineering and software quality, more specifically on code profiling, testing and data visualization."
+          }
+        ],
+        [
+          {
+            "text": "Alexandre Bergel has authored over 60 articles, published in international and peer reviewed scientific forums, including the most competitive conferences and journals in the field of software engineering. Alexandre has participated to over 50 program committees of international events. Alexandre has also a strong interest in applying his research results to industry. Several of his research prototypes have been turned into products."
+          }
+        ]
+      ]
+    },
+    "407-wage-eurydike-schemaless-system-store-arbitrary": {
+      "title": "Eurydike: a Schemaless System to Store Arbitrary Objects in a Relational Database",
+      "videoId": "RqHjFRYGFFU",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/4-Thu/07-ESUG%202013%20Eurydike%20-%20V2.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "For many years we have had the theoretical thought that is should be possible to store arbitrary objects in a relation database without any schema mappings. With the object relational mapping Orpheus Component Studio comes with a technology where the same database can be used for all object schemata. Orpheus requires to have a schema definition in Smalltalk, though."
+          }
+        ],
+        [
+          {
+            "text": "Smalltalkers do not love to think about schema or of static typing at all. Thus the final desire of a Smalltalker goes beyond Orpheus. In Greek mythology Eurydike was the ultimate love of Orpheus. Thus we named the schema less system to store arbitrary objects in a relational database after her."
+          }
+        ]
+      ]
     },
     "402-cani-user-variables": {
-      "title": "User Variables"
+      "title": "Making the Most of User Variables",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Dynamic simulation systems have two phases. In the first one the user specifies a model that represents real-world phenomena under analysis. In the second. a virtual world is populated with the objects specified in phase one. This technique naturally identifies hundreds of parameters that impact the behavior of virtual objects, their interactions and the information they finally produce. As a consequence, user variables become fundamental features required to represent input parameters. In this talk I will elaborate on these surprisingly fruitful objects, and provide some insights on how to model them in Smalltalk."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Chief Technologist @ Caesar Systems, President of FAST"
+          }
+        ]
+      ]
+    },
+    "501-pett-amber-1-0-its-stack": {
+      "title": "Amber 1.0 and its Stack",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/5-Fri/01-Amber/",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This presentation will show Amber, a Smalltalk implementation that compiles incrementally to JavaScript."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Nicolas is the author of Amber, and one of its core developers. He is the co-founder of Objectfusion, a company dedicated into building custom applications in Smalltalk. He is currently working at Inria as a research engineer in the RMoD team."
+          }
+        ]
+      ]
     },
     "501-mine-dflow": {
-      "title": "DFlow",
-      "presentationUrl": "https://archive.esug.org/ESUG2013/5-Fri/02-DFlow-ESUG2013.pdf"
+      "title": "DFlow: a Platform to Profile Developers",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/5-Fri/02-DFlow-ESUG2013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk we present DFlow, a novel platform for the profiling of the activities of developers within the Pharo IDE, by recording when and how developers use certain user interfaces to perform specific actions. The mid-term goal of our work is to identify potential development workflow bottlenecks in terms of IDE usage. DFlow records in a non-intrusive way all IDE interactions while the developer is programming, such as the addition of a class, the inspection of senders/implementors of a method, or the steps in a debugger. DFlow enables retrospective analyses through a web-based software visualization platform. We plan to use the data collected by DFlow also in a run-time context to enhance the current IDE."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Roberto Minelli is a PhD student at the University of Lugano, Switzerland in the REVEAL research group, under the supervision of Prof. Dr. Michele Lanza."
+          }
+        ]
+      ]
     },
     "502-heeg-talk-georg-heeg": {
-      "title": "Talk by Georg Heeg",
-      "presentationUrl": "https://archive.esug.org/ESUG2013/5-Fri/03-Georg%20Heeg%20ESUG%202013.pdf"
+      "title": "Multimedia Presentations at Adventure World German Language",
+      "presentationUrl": "https://archive.esug.org/ESUG2013/5-Fri/03-Georg%20Heeg%20ESUG%202013.pdf",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "April 27, 2013 Adventure World German Language opened at Köthen Castle as part of Köthen History Museum (http://www.erlebniswelt-deutsche-sprache.de/). Besides traditional displays there are three self-service 42” touch monitors where visitors can interact with information systems providing different kind of information. These monitors are controlled by VisualWorks applications. One of the applications is award winning Scrabble in Seaside by Thorsten Seitz. The only tasks the developers needed to fulfill are: 1. Easy to use by everybody without any explanation. 2. Show information in good looking ways. Additionally there is a cinema where short movies are shown in a predefined schedule. Also the controls of the cinema is implemented in VisualWorks including showing the schedule of the rest of the day and dimming the light before each show. The presentation will shine light behind the scenes and explains why and how this was done in VisualWorks and which additional Smalltalk components were helpful including Active-X and seaBreeze."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Georg Heeg learned Smalltalk in 1983 at Dortmund University. In 1987 he founded the first Smalltalk software house in Europe which he has been running since then doing close to 100% Smalltalk. Georg is Executive Director of STIC - Smalltalk Industry Council, a volunteer organization to promote Smalltalk."
+          }
+        ]
+      ]
     }
   },
   "awards": {

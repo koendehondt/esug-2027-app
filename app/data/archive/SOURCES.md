@@ -709,11 +709,14 @@ session, no per-paper times), with videos from the IWST 2014 playlist.
 
 ## 2013
 
-The schedule was a Google Calendar embedded in the Pier page; it is gone and no copy was found (not in the Wayback
-Machine either). What remains: the slides on https://archive.esug.org/ESUG2013/, one folder per day with files numbered
-in the order of the talks, and 19 videos in the ESUG 2013 YouTube playlist (six with an abstract and bio in the
-description). So each day lists its talks in that order, without times, with a speaker only where a video title or file
-name names one. Awards: /Conferences/2013/Innovation-Technology-Awards and its Submissions page.
+Program: the conference's Google Calendar, embedded in the Pier page /Conferences/2013/Conference-Schedule. Its .ics
+feed returns 404, but the calendar's public embed view still shows every event; it was read on 2026-11-29. Times,
+titles, speakers, abstracts and bios come from the calendar events. Submission-form labels (First Name, Title, Type,
+Special remarks) are left out. The Eurydike entry carries Georg Heeg's bio under Roland Wagener's name, so that bio is
+left out; NativeBoost tutorial has no speaker in the calendar ("???"). Slides: https://archive.esug.org/ESUG2013/, one
+folder per day. Videos: the ESUG 2013 YouTube playlist, plus the Eurydike video linked from its calendar entry. Talk
+ids from the first, calendar-less build are kept. Awards: /Conferences/2013/Innovation-Technology-Awards and its
+Submissions page.
 
 ## 2012
 
