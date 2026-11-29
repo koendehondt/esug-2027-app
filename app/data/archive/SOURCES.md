@@ -694,7 +694,7 @@ All years before 2015 were built from the esug.org Pier export (`esug-pier-expor
 - Parallel sessions get "(Track A)" / "(Track B)" after the subject. Breaks and talks without a known speaker are listed
   without a talk page.
 - Talk ids are unique across all years; a clash gets the year appended (e.g. `101-duca-welcome-esug-presentation-2013`).
-- Conferences without their own hero image use the Past Conferences page image (`/images/tiles/past-conferences.jpg`).
+- Each year has its own AI-generated hero image, `/images/tiles/esugYYYY.jpg` (credited in CREDITS.md).
 - 2001, 2002 and 2003 have no archive: the Pier export has no program for them.
 
 ## 2014

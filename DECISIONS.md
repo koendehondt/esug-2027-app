@@ -12,11 +12,10 @@ every year.
 **Decision:** Archive pages for conferences before 2015 are built from that export, in the same `<year>.json` format as
 2015 onward, with archive.esug.org, Niall Ross's reports and the ESUG YouTube video descriptions filling gaps (see
 app/data/archive/SOURCES.md). Every year from 1993 to 2014 has an archive except 2001 to 2003, for which the export has no
-program. Their logos (or year tiles) on the Past Conferences page link to them. Only the conferences from 2015 onward
-get a tile in the home page's Conference Archives section; the older ones are reached from Past Conferences. Except for
-2011, the older conferences use the Past Conferences image as their hero image until they get their own.
+program. Their logos (or year tiles) on the Past Conferences page link to them, and every archived conference has a tile in the
+home page's Conference Archives section. Every archived conference has its own AI-generated hero image (see CREDITS.md).
 
-**Reason:** The export is the most complete source for these years. Thirty tiles would swamp the home page.
+**Reason:** The export is the most complete source for these years.
 
 ## 2026-11-21: No general SlideShare link on conference pages
 

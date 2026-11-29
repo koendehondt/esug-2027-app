@@ -2,7 +2,7 @@
   "year": 1999,
   "city": "Ghent",
   "country": "Belgium",
-  "heroImage": "/images/tiles/past-conferences.jpg",
+  "heroImage": "/images/tiles/esug1999.jpg",
   "dayDates": ["1999-08-30", "1999-08-31", "1999-09-01", "1999-09-02", "1999-09-03"],
   "program": [
     {

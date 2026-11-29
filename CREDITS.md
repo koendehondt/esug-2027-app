@@ -31,7 +31,25 @@ doesn't need network access to display them). Original sources:
 | ESUG 2017 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2016 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2015 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
-| ESUG 2011 Archive       | Cropped from the ESUG 2011 poster (archive.esug.org/ESUG2011/Poster)       |
+| ESUG 2014 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2013 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2012 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2011 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2010 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2009 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2008 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2007 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2006 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2005 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2004 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2000 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1999 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1998 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1997 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1996 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1995 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1994 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 1993 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2026 Program       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2025 Program       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2024 Program       | AI-generated (ChatGPT), provided by Koen                                   |
