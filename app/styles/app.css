@@ -1392,7 +1392,7 @@ a.conference-year-tile:focus-visible {
   text-align: center;
 }
 
-/* Same look as the home page's "Get ready for" title. */
+/* Same look as the home page's "Get ready for" / "Welcome to" / "Thanks for joining" title. */
 .chapter-title {
   margin: 0;
   font-family: "Baloo 2", cursive;

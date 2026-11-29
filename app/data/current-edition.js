@@ -14,5 +14,11 @@ export default {
   city: 'Brussels',
   country: 'Belgium',
   dates: '6-9 July 2027',
+  // First and last day of the conference, in local time. The home page
+  // title says "Get ready for" before startDate, "Welcome to" from startDate
+  // through endDate, and "Thanks for joining" from the day after endDate
+  // (app/utils/header-title.js).
+  startDate: '2027-07-06',
+  endDate: '2027-07-09',
   venueName: 'the Vrije Universiteit Brussel (VUB)',
 };

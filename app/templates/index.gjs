@@ -5,15 +5,20 @@ import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import tiles, { appTiles, archiveTiles, esugTiles, generalArchiveTiles } from 'esug-2027-app/data/home-tiles';
 import currentEdition from 'esug-2027-app/data/current-edition';
+import headerTitle from 'esug-2027-app/utils/header-title';
 
 export default class IndexTemplate extends Component {
   @service chapters;
+
+  get headerTitle() {
+    return headerTitle(new Date());
+  }
 
   <template>
     {{pageTitle (concat "ESUG " currentEdition.year)}}
 
     <header class="site-header">
-      <span class="site-header-tagline-main">Get ready for</span>
+      <span class="site-header-tagline-main">{{this.headerTitle}}</span>
       <img
         src="/images/esug-{{currentEdition.year}}-logo.png"
         alt="ESUG {{currentEdition.year}} - European Smalltalk User Group,
