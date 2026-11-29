@@ -35,8 +35,8 @@ import currentEdition from '../data/current-edition';
     <p class="program-preview-intro">
       While the
       {{currentEdition.year}}
-      lineup is being decided, here's the shape of a typical ESUG day &mdash; breaks, lunch, and events. Pick a day to
-      see it.
+      lineup is being decided, here's the shape of a typical ESUG day &mdash; talk slots, breaks, lunch, and events.
+      Pick a day to see it.
     </p>
     <ProgramSchedule @days={{program2027Preview}} />
   </article>

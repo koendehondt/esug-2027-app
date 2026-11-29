@@ -877,3 +877,18 @@ How the links were matched (November 2026), per year from 2026 down to 2015:
 - Decks for IWST talks, Show Us Your Project and welcome sessions without a talk page were not linked.
 - ESUG 2026's "Modularity by Construction" (Guillermo Polito) got a talk page (`modularitybyconstruction`, abstract and
   bio from `2026-Conference/talks/2026-modularStories.md`) so its deck could be linked.
+
+## App Store submission prep: support page and "To be announced" slots
+
+- **`public/support.html`** (new): the App Store support URL,
+  `https://d1rvuwcoi81v4t.cloudfront.net/support.html`. Same plain layout as
+  `privacy-policy.html`: what the app is, the contact address
+  (info@all-objects-all-the-time.st) and a short FAQ (no account, offline
+  use, registration, supported devices, privacy). Apple requires a support
+  URL with real contact details.
+- **2027 programme preview**: the bare `{ time }` talk slots in
+  `program-2027-preview.js` used to render as an empty row, which App Review
+  can flag as placeholder content (guideline 2.1). `ProgramSchedule` now
+  shows "To be announced" for a session without a `subject` (styled like a
+  break). No archive year has such sessions, so only the preview changes. The
+  preview intro now mentions the talk slots.

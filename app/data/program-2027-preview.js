@@ -7,8 +7,8 @@
 // every ESUG conference (Coffee Break, Lunch, the Awards competition, Show
 // Us Your Project, and the Social event); the slots that will eventually
 // hold real talks are bare `{ time }` objects with no `subject`, `speaker`,
-// or `talkId`, so program-schedule.gjs renders them as empty slots rather
-// than announcing content that hasn't been decided yet.
+// or `talkId`, so program-schedule.gjs shows them as "To be announced"
+// rather than announcing content that hasn't been decided yet.
 //
 // To plug in the real 2027 schedule once it's confirmed, replace a bare
 // `{ time }` slot with the full session, e.g.:

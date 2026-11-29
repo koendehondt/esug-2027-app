@@ -67,8 +67,12 @@ export default class ProgramSchedule extends Component {
                 target="_blank"
                 rel="noopener noreferrer"
               >{{session.subject}}</a>
-            {{else}}
+            {{else if session.subject}}
               <span class="program-session-subject">{{session.subject}}</span>
+            {{else}}
+              {{! A bare time slot (the 2027 preview's not-yet-filled talk
+                slots) says so, rather than looking like an unfinished page. }}
+              <span class="program-session-subject">To be announced</span>
             {{/if}}
             {{#if session.speaker}}
               <span class="program-session-speaker">{{session.speaker}}</span>
