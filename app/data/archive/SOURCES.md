@@ -713,7 +713,8 @@ Program: the conference's Google Calendar, embedded in the Pier page /Conference
 feed returns 404, but the calendar's public embed view still shows every event; it was read on 2026-11-29. Times,
 titles, speakers, abstracts and bios come from the calendar events. Submission-form labels (First Name, Title, Type,
 Special remarks) are left out. The Eurydike entry carries Georg Heeg's bio under Roland Wagener's name, so that bio is
-left out; NativeBoost tutorial has no speaker in the calendar ("???"). Slides: https://archive.esug.org/ESUG2013/, one
+left out. The welcome talk's entry also has a bio of Johan Brichau as local organiser of "this 20th ESUG conference in
+Ghent", copied from 2012; it is left out too. NativeBoost tutorial has no speaker in the calendar ("???"). Slides: https://archive.esug.org/ESUG2013/, one
 folder per day. Videos: the ESUG 2013 YouTube playlist, plus the Eurydike video linked from its calendar entry. Talk
 ids from the first, calendar-less build are kept. Awards: /Conferences/2013/Innovation-Technology-Awards and its
 Submissions page.
