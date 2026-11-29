@@ -1,25 +1,13 @@
 import { module, test } from 'qunit';
-import { findAll, visit } from '@ember/test-helpers';
-import Service from '@ember/service';
+import { visit } from '@ember/test-helpers';
 import { setupApplicationTest } from 'esug-2027-app/tests/helpers';
+import { homeTile, setToday } from 'esug-2027-app/tests/helpers/clock';
 
 const EARLY_TIER = '.registration-tier:nth-child(1)';
 const LATE_TIER = '.registration-tier:nth-child(2)';
 
-// Makes the app believe it is `date`.
-function setToday(owner, date) {
-  owner.register(
-    'service:clock',
-    class FakeClock extends Service {
-      now() {
-        return date;
-      }
-    },
-  );
-}
-
 function registrationTile() {
-  return findAll('.home-tile').find((tile) => tile.textContent.includes('Conference Registration'));
+  return homeTile('Conference Registration');
 }
 
 module('Acceptance | registration', function (hooks) {

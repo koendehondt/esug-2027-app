@@ -20,6 +20,10 @@ export default {
   // (app/utils/header-title.js).
   startDate: '2027-07-06',
   endDate: '2027-07-09',
+  // Call for Presentations (app/utils/call-for-presentations-phase.js): the
+  // call opens on callOpens and closes after submissionDeadline.
+  callOpens: '2027-02-01',
+  submissionDeadline: '2027-05-01',
   // Registration phases (app/utils/registration-phase.js): early registration
   // opens on registrationOpens, late registration starts on
   // lateRegistrationStarts, and registration closes after endDate.

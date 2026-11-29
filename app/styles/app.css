@@ -671,6 +671,15 @@ body {
   color: #7a5b00;
 }
 
+/* A notice with several paragraphs keeps its own padding at the edges. */
+.page-notice > :first-child {
+  margin-top: 0;
+}
+
+.page-notice > :last-child {
+  margin-bottom: 0;
+}
+
 /* Sponsors page */
 
 .sponsor-logo-grid {

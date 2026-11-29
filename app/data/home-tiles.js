@@ -9,6 +9,7 @@
 
 import { archiveYears } from './archive';
 import currentEdition from './current-edition';
+import callForPresentationsPhase from '../utils/call-for-presentations-phase';
 import registrationPhase from '../utils/registration-phase';
 
 // Tiles for the upcoming conference edition (app/data/current-edition.js).
@@ -57,11 +58,21 @@ export default [
     id: 'call-for-presentations',
     title: 'Call for Presentations',
     summary: `Submit your talk proposal for ESUG ${currentEdition.year}.`,
-    date: 'Places are limited. Submit on time.',
-    active: false,
-    badge: `February ${currentEdition.year}`,
+    date: `Call opens on 1 February ${currentEdition.year}`,
+    active: true,
     routeName: 'call-for-presentations',
     image: '/images/tiles/call-for-presentations.jpg',
+    // The date line says which phase the call is in.
+    schedule(today) {
+      switch (callForPresentationsPhase(today)) {
+        case 'open':
+          return { date: `Submission deadline: 1 May ${currentEdition.year}` };
+        case 'closed':
+          return { date: 'Submission is closed' };
+        default:
+          return {};
+      }
+    },
   },
   {
     id: 'registration',
