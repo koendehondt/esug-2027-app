@@ -9,6 +9,7 @@
 
 import { archiveYears } from './archive';
 import currentEdition from './current-edition';
+import awardPhase from '../utils/award-phase';
 import callForPresentationsPhase from '../utils/call-for-presentations-phase';
 import registrationPhase from '../utils/registration-phase';
 
@@ -122,10 +123,20 @@ export default [
     title: 'Technology Award Competition',
     summary: "Compete for ESUG's Innovation Technology Award.",
     date: `Submission deadline: 2 July ${currentEdition.year}`,
-    active: false,
-    badge: `June ${currentEdition.year}`,
+    active: true,
     routeName: 'award',
     image: '/images/tiles/award.jpg',
+    // The date line says which phase submission is in.
+    schedule(today) {
+      switch (awardPhase(today)) {
+        case 'not-open':
+          return { date: `Submission open on 1 June ${currentEdition.year}` };
+        case 'closed':
+          return { date: 'Submission is closed' };
+        default:
+          return {};
+      }
+    },
   },
   {
     id: 'showcase',

@@ -24,6 +24,10 @@ export default {
   // call opens on callOpens and closes after submissionDeadline.
   callOpens: '2027-02-01',
   submissionDeadline: '2027-05-01',
+  // Technology Award Competition (app/utils/award-phase.js): submission
+  // opens on awardSubmissionOpens and closes after awardSubmissionDeadline.
+  awardSubmissionOpens: '2027-06-01',
+  awardSubmissionDeadline: '2027-07-02',
   // Registration phases (app/utils/registration-phase.js): early registration
   // opens on registrationOpens, late registration starts on
   // lateRegistrationStarts, and registration closes after endDate.

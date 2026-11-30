@@ -10,3 +10,15 @@ export function startOfDayAfter(isoDate) {
   date.setDate(date.getDate() + 1);
   return date;
 }
+
+// Whether something that opens on `opensOn` and stays open through
+// `lastDay` (both 'YYYY-MM-DD') is 'not-open', 'open' or 'closed' on `today`.
+export function openingPhase(today, opensOn, lastDay) {
+  if (today < startOfDay(opensOn)) {
+    return 'not-open';
+  }
+  if (today < startOfDayAfter(lastDay)) {
+    return 'open';
+  }
+  return 'closed';
+}
