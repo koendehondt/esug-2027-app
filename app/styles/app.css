@@ -441,11 +441,6 @@ body {
 
 /* Program preview (schedule from a past conference) */
 
-.program-preview-heading {
-  margin-top: 2rem;
-  color: var(--esug-blue-dark);
-}
-
 .program-preview-intro {
   color: var(--esug-muted);
 }

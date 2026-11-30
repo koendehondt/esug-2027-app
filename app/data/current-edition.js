@@ -32,6 +32,10 @@ export default {
   // opens on showcaseOpens and closes after showcaseDeadline.
   showcaseOpens: '2027-06-01',
   showcaseDeadline: '2027-07-02',
+  // From this day on the Conference Program tile says the program is
+  // confirmed and the page drops its "not published yet" notice
+  // (app/utils/program-is-confirmed.js).
+  programConfirmed: '2027-06-01',
   // Registration phases (app/utils/registration-phase.js): early registration
   // opens on registrationOpens, late registration starts on
   // lateRegistrationStarts, and registration closes after endDate.

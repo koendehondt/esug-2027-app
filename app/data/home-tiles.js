@@ -13,6 +13,7 @@ import awardPhase from '../utils/award-phase';
 import callForPresentationsPhase from '../utils/call-for-presentations-phase';
 import registrationPhase from '../utils/registration-phase';
 import showcasePhase from '../utils/showcase-phase';
+import programIsConfirmed from '../utils/program-is-confirmed';
 
 // Tiles for the upcoming conference edition (app/data/current-edition.js).
 // Only the year/city/venue substitutions below are mechanical; `date` and
@@ -172,11 +173,13 @@ export default [
     id: 'program',
     title: 'Conference Program',
     summary: 'The conference at a glance.',
-    date: '',
-    active: false,
-    badge: `June ${currentEdition.year}`,
+    date: 'Available in June',
+    active: true,
     routeName: 'program',
     image: '/images/tiles/program.jpg',
+    schedule(today) {
+      return programIsConfirmed(today) ? { date: 'Program confirmed' } : {};
+    },
   },
   {
     id: 'practical-information',
