@@ -68,6 +68,17 @@ export default [
     ],
   },
   {
+    id: 'isloop-chair',
+    title: 'isLoop Chair',
+    names: [
+      {
+        name: 'Oleksandr Zaitsev',
+        organisation: 'CIRAD',
+        country: 'France',
+      },
+    ],
+  },
+  {
     id: 'administration-chair',
     title: 'Administration Chair',
     names: [
