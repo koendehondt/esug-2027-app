@@ -1163,7 +1163,7 @@ a.conference-year-tile:focus-visible {
   background: #1b5e20;
 }
 
-/* Before registration or award submission opens (registration.gjs, award.gjs). */
+/* Before registration or submission opens (registration.gjs, award.gjs, showcase.gjs). */
 .registration-button[aria-disabled="true"] {
   opacity: 0.45;
   cursor: not-allowed;

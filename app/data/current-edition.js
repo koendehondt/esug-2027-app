@@ -28,6 +28,10 @@ export default {
   // opens on awardSubmissionOpens and closes after awardSubmissionDeadline.
   awardSubmissionOpens: '2027-06-01',
   awardSubmissionDeadline: '2027-07-02',
+  // Show Us Your Project (app/utils/showcase-phase.js): demo registration
+  // opens on showcaseOpens and closes after showcaseDeadline.
+  showcaseOpens: '2027-06-01',
+  showcaseDeadline: '2027-07-02',
   // Registration phases (app/utils/registration-phase.js): early registration
   // opens on registrationOpens, late registration starts on
   // lateRegistrationStarts, and registration closes after endDate.

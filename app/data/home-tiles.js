@@ -12,6 +12,7 @@ import currentEdition from './current-edition';
 import awardPhase from '../utils/award-phase';
 import callForPresentationsPhase from '../utils/call-for-presentations-phase';
 import registrationPhase from '../utils/registration-phase';
+import showcasePhase from '../utils/showcase-phase';
 
 // Tiles for the upcoming conference edition (app/data/current-edition.js).
 // Only the year/city/venue substitutions below are mechanical; `date` and
@@ -143,10 +144,20 @@ export default [
     title: 'Show Us Your Project',
     summary: 'Present your Smalltalk project to the community.',
     date: `Submission deadline: 2 July ${currentEdition.year}`,
-    active: false,
-    badge: `June ${currentEdition.year}`,
+    active: true,
     routeName: 'showcase',
     image: '/images/tiles/showcase.jpg',
+    // The date line says which phase demo registration is in.
+    schedule(today) {
+      switch (showcasePhase(today)) {
+        case 'not-open':
+          return { date: `Submission open on 1 June ${currentEdition.year}` };
+        case 'closed':
+          return { date: 'Submission is closed' };
+        default:
+          return {};
+      }
+    },
   },
   {
     id: 'student-volunteers',
