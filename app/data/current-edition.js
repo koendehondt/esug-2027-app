@@ -36,6 +36,11 @@ export default {
   // confirmed and the page drops its "not published yet" notice
   // (app/utils/program-is-confirmed.js).
   programConfirmed: '2027-06-01',
+  // Call for Student Volunteers (app/utils/student-volunteers-phase.js):
+  // applications open on volunteerApplicationsOpen and close after
+  // volunteerApplicationDeadline.
+  volunteerApplicationsOpen: '2027-04-15',
+  volunteerApplicationDeadline: '2027-05-15',
   // Registration phases (app/utils/registration-phase.js): early registration
   // opens on registrationOpens, late registration starts on
   // lateRegistrationStarts, and registration closes after endDate.

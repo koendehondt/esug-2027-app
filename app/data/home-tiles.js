@@ -13,6 +13,7 @@ import awardPhase from '../utils/award-phase';
 import callForPresentationsPhase from '../utils/call-for-presentations-phase';
 import registrationPhase from '../utils/registration-phase';
 import showcasePhase from '../utils/showcase-phase';
+import studentVolunteersPhase from '../utils/student-volunteers-phase';
 import programIsConfirmed from '../utils/program-is-confirmed';
 
 // Tiles for the upcoming conference edition (app/data/current-edition.js).
@@ -165,9 +166,20 @@ export default [
     title: 'Call for Student Volunteers',
     summary: `Help run ESUG ${currentEdition.year} and join the community.`,
     date: `Application deadline: 15 May ${currentEdition.year}`,
-    active: false,
+    active: true,
     routeName: 'student-volunteers',
     image: '/images/tiles/student-volunteers.jpg',
+    // The date line says which phase applications are in.
+    schedule(today) {
+      switch (studentVolunteersPhase(today)) {
+        case 'not-open':
+          return { date: `Application opens on 15 April ${currentEdition.year}` };
+        case 'closed':
+          return { date: 'Applications are closed' };
+        default:
+          return {};
+      }
+    },
   },
   {
     id: 'program',
