@@ -1,11 +1,10 @@
 import UIKit
+import WebKit
 import Capacitor
 
-// Subclasses Capacitor's bridge view controller purely to turn on iOS's
-// native edge-swipe-to-go-back gesture on the WKWebView. This works because
-// the Ember app uses real history.pushState navigation (Router's
-// `location = 'history'`), so the webview builds up a genuine
-// back/forward list for the system gesture to walk through.
+// Subclasses Capacitor's bridge view controller to add the edge swipes to go
+// back and forward (see SwipeNavigationController.swift) and the launch
+// splash overlay.
 //
 // `capacitorDidLoad()` is Capacitor's documented extension point for this:
 // by the time it fires, `webView` and `bridge` are guaranteed to already be
@@ -14,9 +13,12 @@ import Capacitor
 class MainViewController: CAPBridgeViewController {
     private var splashOverlay: UIView?
     private var loadingObservation: NSKeyValueObservation?
+    private let swipeNavigation = SwipeNavigationController()
 
     override func capacitorDidLoad() {
-        webView?.allowsBackForwardNavigationGestures = true
+        if let webView = webView {
+            swipeNavigation.install(on: webView)
+        }
         showSplashOverlay()
     }
 

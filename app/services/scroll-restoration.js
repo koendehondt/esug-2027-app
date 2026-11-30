@@ -1,5 +1,6 @@
 import Service, { service } from '@ember/service';
 import { chapterRoute } from '../data/chapters';
+import { notifyNative } from '../utils/native-navigation';
 
 const STORAGE_KEY = 'esug-scroll-restoration';
 
@@ -60,6 +61,8 @@ export default class ScrollRestorationService extends Service {
     }
 
     this.rememberCurrentPosition();
+    // The page being left is still on screen.
+    notifyNative('willNavigate');
 
     if (entryKey() !== this.currentKey) {
       this.isTraversal = true;
@@ -90,7 +93,11 @@ export default class ScrollRestorationService extends Service {
     // Wait a frame so the new template has actually rendered/painted
     // before we scroll, otherwise the page may not be tall enough yet
     // for the target position to take effect.
-    requestAnimationFrame(() => window.scrollTo(0, target));
+    requestAnimationFrame(() => {
+      window.scrollTo(0, target);
+      // One frame later the page has been drawn at its position.
+      requestAnimationFrame(() => notifyNative('didNavigate'));
+    });
   }
 
   handleBackLinkClick(event) {
