@@ -69,7 +69,7 @@ export default [
   },
   {
     id: 'isloop-chair',
-    title: 'isLoop Chair',
+    title: 'isLoop 2027 Chair',
     names: [
       {
         name: 'Oleksandr Zaitsev',
