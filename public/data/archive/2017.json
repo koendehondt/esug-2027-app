@@ -163,6 +163,7 @@
         {
           "time": "9:00 – 9:30",
           "subject": "GemStone/64 company and business update",
+          "talkId": "300-ware-gemstone-64-company-and-business-update",
           "speaker": "Dan Ware"
         },
         {
@@ -656,6 +657,10 @@
           }
         ]
       ]
+    },
+    "300-ware-gemstone-64-company-and-business-update": {
+      "title": "GemStone/64 company and business update",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/03-Wednesday/gemstone64-company-and-business-update.pdf"
     },
     "301-gree-gemstone-64-update-and-roadmap": {
       "title": "GemStone/64 update and roadmap",

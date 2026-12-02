@@ -362,9 +362,11 @@ that `speaker`. 'GemStone/64
 company and business update' (Wed 6) shares its calendar DESCRIPTION
 with the following 'GemStone/64 update and roadmap' session (one
 entry names both Dan Ware's business update and Norm Green's product
-roadmap); Dan Ware is listed as its speaker without a `talkId`, and the
-shared abstract/bios and the one matching video live on the roadmap
-talk.
+roadmap); Dan Ware is listed as its speaker, and the shared
+abstract/bios and the one matching video live on the roadmap talk.
+Until December 2026 the business update had no `talkId`; it now has
+one (`300-ware-gemstone-64-company-and-business-update`) whose talk
+page only links Dan Ware's slides (see talks-2017.js's header comment).
 
 The ESUG 2017 YouTube playlist
 (youtube.com/playlist?list=PLJ5nSnWzQXi_THfKwhzxFwbXy00YTi0uv, 34
@@ -376,7 +378,7 @@ they are omitted here rather than guessing a slot.
 
 Until December 2026 https://archive.esug.org/ESUG2017/ only had the venue
 map. On 2 December 2026 someone uploaded the slides there, in day
-folders 01-Monday/ ... 05-Friday/ (32 PDFs, named after the matching
+folders 01-Monday/ ... 05-Friday/ (31 PDFs, named after the matching
 'esug' SlideShare deck slugs); see talks-2017.js's header comment for
 how they map to talks.
 ```
@@ -457,9 +459,13 @@ deck's title slide ("Pharo consortium: Getting pro to deliver more")
 names Clément Béra and Esteban Lorenzano, who are now that session's
 `speaker`; the welcome slides name no one, so Welcome has no `speaker`
 (and therefore, like 'Moose reloaded', no date/time on its talk page).
-The other 13 PDFs have no talk page here and are not linked: Dan Ware's
-'GemTalk Systems Overview' (the 'GemStone/64 company and business
-update' slot, which has no `talkId`), 'Iceberg' (not in the calendar,
+Dan Ware's 'GemTalk Systems Overview'
+(gemstone64-company-and-business-update.pdf; its title slide names Dan
+Ware, September 2017) is linked from a new talk page for the Wed 6
+'GemStone/64 company and business update' session
+(`300-ware-gemstone-64-company-and-business-update`), which keeps the
+calendar's session title and carries only a `presentationUrl`. The
+other 11 PDFs have no talk page here and are not linked: 'Iceberg' (not in the calendar,
 see program-2017.js), and ten IWST papers (IWST talks never get talk
 pages).
 
