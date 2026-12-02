@@ -907,3 +907,11 @@ company and business update" got a talk page too (`300-ware-gemstone-64-company-
 `trax-technical-highlights.pdf`, matched by its title slide and the talk's TRAX abstract. The other 10 PDFs (Iceberg
 and nine apparent IWST papers, only two of which say IWST on their title slide) have no talk page and are not linked.
 Details are in `app/data/archive/SOURCES.md` under 2017.
+
+The title slides also named the speakers of "Moose reloaded" (Pavel Krivanek) and "Understanding the Pharo Dev
+Process" (Guillermo Polito), which now have a `speaker`.
+
+`ProgramSchedule` now styles a session as a break (grey italic) only when it has neither a `speaker` nor a `talkId`.
+Before, every session without a speaker was italic, so talks with a talk page but no known speaker (ESUG 2017's
+Welcome, Bloc new hands-on, Dimensional Analysis; ESUG 2016's Pharo Update and Pillar talk) looked like half a break.
+A session linking to an external page instead (e.g. "Show Us Your Project") keeps the italic link style.

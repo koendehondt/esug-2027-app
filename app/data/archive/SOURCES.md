@@ -346,19 +346,23 @@ itself (Tue 5, Thu 7), and Camp Smalltalk (Sun 3 September, the day
 before the conference proper -- not one of the 4-8 September conference
 days).
 
-Sessions without a `speaker` are breaks/social slots, rendered
-differently in the UI (see app/components/program-schedule.gjs). Four
-real talks -- 'Moose reloaded' (Tue 5), 'Bloc new hands-on' (Thu 7),
-'Dimensional Analysis' (Fri 8) and 'Understanding the Pharo Dev
-Process' (Fri 8) -- have a confirmed video (see talks-2017.js) but no
-confirmed speaker in the calendar entry, the ESUG 2017 YouTube
-playlist, or a web search, so they keep their `talkId`/video but no
-`speaker`, rather than guessing. 'Cargo' (Thu 7) was in the same
-situation until December 2026, when its slides appeared on
-archive.esug.org: the title slide of
-https://archive.esug.org/ESUG2017/04-Thursday/cargo.pdf reads
-"Christophe Demarey, ESUG 2017, Maribor, Slovenia", so it now has
-that `speaker`. 'GemStone/64
+Sessions without a `speaker` or a `talkId` are breaks/social slots,
+rendered differently in the UI (see app/components/program-schedule.gjs;
+before December 2026 every session without a `speaker` was styled as a
+break, even one with a talk page). Two real talks -- 'Bloc new
+hands-on' (Thu 7) and 'Dimensional Analysis' (Fri 8) -- have a
+confirmed video (see talks-2017.js) but no confirmed speaker in the
+calendar entry, the ESUG 2017 YouTube playlist, or a web search, so
+they keep their `talkId`/video but no `speaker`, rather than guessing.
+Three more were in the same situation until December 2026, when their
+slides appeared on archive.esug.org and the title slides named the
+speaker: 'Cargo' (Thu 7; cargo.pdf, "Christophe Demarey, ESUG 2017,
+Maribor, Slovenia"), 'Moose reloaded' (Tue 5;
+moldable-metamodels-for-moose.pdf, "Pavel Krivanek, Inria Nord Europe,
+RMoD") and 'Understanding the Pharo Dev Process' (Fri 8;
+understanding-the-pharo-dev-process.pdf, "Guille Polito, CNRS &
+Inria", listed as Guillermo Polito, the app's usual spelling).
+'GemStone/64
 company and business update' (Wed 6) shares its calendar DESCRIPTION
 with the following 'GemStone/64 update and roadmap' session (one
 entry names both Dan Ware's business update and Norm Green's product

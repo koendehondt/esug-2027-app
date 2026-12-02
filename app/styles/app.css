@@ -538,8 +538,9 @@ body {
   text-decoration: underline;
 }
 
-/* A linked session without a speaker (e.g. "Show Us Your Project") is
-   bold and blue like a talk link, and italic like a session break. */
+/* A session linking to an external page rather than a talk page (e.g.
+   "Show Us Your Project") is bold and blue like a talk link, and italic like
+   a session break. */
 .program-session-break .program-session-subject-link {
   font-weight: 600;
   color: var(--esug-blue);

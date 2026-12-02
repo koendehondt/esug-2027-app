@@ -136,7 +136,8 @@
         {
           "time": "16:00 – 16:30",
           "subject": "Moose reloaded",
-          "talkId": "207-moose-reloaded"
+          "talkId": "207-moose-reloaded",
+          "speaker": "Pavel Krivanek"
         },
         {
           "time": "16:30 – 16:45",
@@ -299,7 +300,8 @@
         {
           "time": "11:00 – 11:15",
           "subject": "Understanding the Pharo Dev Process",
-          "talkId": "503-understanding-the-pharo-dev-process"
+          "talkId": "503-understanding-the-pharo-dev-process",
+          "speaker": "Guillermo Polito"
         },
         {
           "time": "11:30 – 12:00",

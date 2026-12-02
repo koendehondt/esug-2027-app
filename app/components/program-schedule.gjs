@@ -25,6 +25,11 @@ export default class ProgramSchedule extends Component {
 
   isSelected = (index) => index === this.selectedDayIndex;
 
+  // A session is styled as a break (lunch, coffee, social event) when it has
+  // neither a speaker nor a talk page. A talk whose speaker is unknown still
+  // has a talk page, so it looks like any other talk.
+  isBreak = (session) => !session.speaker && !session.talkId;
+
   @action
   selectDay(index) {
     if (this.args.localDayState) {
@@ -49,7 +54,7 @@ export default class ProgramSchedule extends Component {
 
     <ol class="program-session-list">
       {{#each this.selectedDay.sessions as |session|}}
-        <li class="program-session {{unless session.speaker 'program-session-break'}}">
+        <li class="program-session {{if (this.isBreak session) 'program-session-break'}}">
           <span class="program-session-time">{{session.time}}</span>
           <span class="program-session-body">
             {{#if session.talkId}}
