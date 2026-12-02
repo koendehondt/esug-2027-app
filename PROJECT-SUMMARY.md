@@ -903,6 +903,7 @@ slide names Christophe Demarey, so the Cargo session now has that `speaker`. The
 consortium V20" sessions got new talk pages (`100-welcome`, `108-bera-pharo-consortium-v20`) holding just their PDF;
 the consortium session now lists Clément Béra and Esteban Lorenzano (from its title slide). Dan Ware's Wed 6 "GemStone/64
 company and business update" got a talk page too (`300-ware-gemstone-64-company-and-business-update`), linking his
-"GemTalk Systems Overview" PDF. The other 11 PDFs (Iceberg and ten IWST papers) have no talk page and are
-not linked. Details are in
-`app/data/archive/SOURCES.md` under 2017.
+"GemTalk Systems Overview" PDF. Bob Nemec's "Seaside based custom ERP system" (Tue 5) links
+`trax-technical-highlights.pdf`, matched by its title slide and the talk's TRAX abstract. The other 10 PDFs (Iceberg
+and nine apparent IWST papers, only two of which say IWST on their title slide) have no talk page and are not linked.
+Details are in `app/data/archive/SOURCES.md` under 2017.

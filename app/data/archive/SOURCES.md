@@ -464,10 +464,25 @@ Dan Ware's 'GemTalk Systems Overview'
 Ware, September 2017) is linked from a new talk page for the Wed 6
 'GemStone/64 company and business update' session
 (`300-ware-gemstone-64-company-and-business-update`), which keeps the
-calendar's session title and carries only a `presentationUrl`. The
-other 11 PDFs have no talk page here and are not linked: 'Iceberg' (not in the calendar,
-see program-2017.js), and ten IWST papers (IWST talks never get talk
-pages).
+calendar's session title and carries only a `presentationUrl`.
+'Seaside based custom ERP system' (Bob Nemec, Tue 5) links
+trax-technical-highlights.pdf: its title slide reads "TRAX technical
+highlights, Bob Nemec", and the talk's abstract describes TRAX, HTS's
+Seaside ERP system. It has no SlideShare deck, so it wasn't found by
+slug matching.
+
+The other 10 PDFs have no talk page here and are not linked: 'Iceberg'
+(not in the calendar, see program-2017.js), and nine research talks in
+the Tue 5 and Thu 7 folders, the days IWST ran. Only two of their title
+slides say IWST ('Pragmatic Insights: Live UIs for Agent-based Modelling
+in Pharo' and 'Solidity Parsing Using SmaCC'); the other seven
+(debuggers, first-class undefined classes, Git Thermite, Renraku, usage
+of tests, MetaLinks visualizations, OpenPonk/Kendrick) are taken to be
+IWST papers because they are research papers outside the main-program
+calendar. The IWST 2017 program could not be checked:
+https://esug.org/2017-Conference/iwstProgram.html is empty, and dblp
+(https://dblp.org/db/conf/iwst/iwst2017.html) blocks automated access.
+IWST talks never get talk pages.
 
 Presenter names come from the schedule (app/data/program-2017.js) rather
 than being duplicated here.
