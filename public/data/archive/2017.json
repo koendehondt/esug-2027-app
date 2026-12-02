@@ -12,7 +12,8 @@
       "sessions": [
         {
           "time": "9:00 – 9:15",
-          "subject": "Welcome"
+          "subject": "Welcome",
+          "talkId": "100-welcome"
         },
         {
           "time": "9:15 – 10:00",
@@ -70,7 +71,9 @@
         },
         {
           "time": "16:30 – 17:15",
-          "subject": "Pharo consortium V20"
+          "subject": "Pharo consortium V20",
+          "talkId": "108-bera-pharo-consortium-v20",
+          "speaker": "Clément Béra, Esteban Lorenzano"
         },
         {
           "time": "17:15 – 19:45",
@@ -251,7 +254,8 @@
         {
           "time": "11:30 – 12:00",
           "subject": "Cargo",
-          "talkId": "404-cargo"
+          "talkId": "404-cargo",
+          "speaker": "Christophe Demarey"
         },
         {
           "time": "12:00 – 14:00",
@@ -306,6 +310,10 @@
     }
   ],
   "talks": {
+    "100-welcome": {
+      "title": "Welcome",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/2017-esug-welcome-maribor.pdf"
+    },
     "101-girb-approachable-software": {
       "title": "Approachable software",
       "videoId": "tbQVIrca6CA",
@@ -326,6 +334,7 @@
     },
     "102-fost-running-pharo-on-the-gemstone-vm": {
       "title": "Running Pharo on the GemStone VM",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/running-pharo-on-the-gemstone-vm.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/running-pharo-on-the-gemstone-vm/79475598",
       "videoId": "TkvjUXn3tGs",
       "abstractParagraphs": [
@@ -363,6 +372,7 @@
     },
     "104-tymc-pharo-quality-engine-the-last-strokes": {
       "title": "Pharo Quality Engine: The Last Strokes",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/pharo-quality-engine-the-last-strokes.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/pharo-quality-engine-the-last-strokes/79475706",
       "videoId": "OM3eh05GHQo",
       "abstractParagraphs": [
@@ -382,6 +392,7 @@
     },
     "105-denk-supporting-feedback-loops": {
       "title": "Supporting Feedback Loops",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/feedback-loops-in-practice.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/feedback-loops-in-practice/79475731",
       "videoId": "a-C7h63MXb0",
       "abstractParagraphs": [
@@ -401,6 +412,7 @@
     },
     "106-denk-what-is-new-with-pharo-6": {
       "title": "What is new with Pharo 6",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/what-is-new-with-pharo-6.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/what-is-new-with-pharo-6/79475779",
       "videoId": "n_iUaf4a7C0",
       "abstractParagraphs": [
@@ -420,6 +432,7 @@
     },
     "107-wink-do-visualizations-help-during-development": {
       "title": "Do Visualizations help during development? Using Moose while coding.",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/do-visualizations-help-during-development-using-moose-while-coding.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/do-visualizations-help-during-development-using-moose-while-coding/79475840",
       "videoId": "0ttLYM1tkek",
       "abstractParagraphs": [
@@ -437,8 +450,13 @@
         ]
       ]
     },
+    "108-bera-pharo-consortium-v20": {
+      "title": "Pharo consortium V20",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/01-Monday/pharo-consortium-v20.pdf"
+    },
     "201-thom-cincom-smalltalk-roadmap-2017": {
       "title": "Cincom Smalltalk Roadmap 2017",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/cincom-smalltalk-2017-roadmap.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/cincom-smalltalk-2017-roadmap/79475924",
       "videoId": "yPdhxg75m6w",
       "abstractParagraphs": [
@@ -458,6 +476,7 @@
     },
     "202-henr-when-smalltalk-images-get-large": {
       "title": "When Smalltalk images get large",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/when-smalltalk-images-get-large.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/when-smalltalk-images-get-large/79475962",
       "abstractParagraphs": [
         [
@@ -565,6 +584,7 @@
     },
     "206-dege-appex-and-javascript-support-enhancements": {
       "title": "AppeX and JavaScript Support Enhancements in Cincom Smalltalk™",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/appex-and-javascript-support-enhancements-in-cincom-smalltalk.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/appex-and-javascript-support-enhancements-in-cincom-smalltalk/79476159",
       "videoId": "sZRAG7L1DgI",
       "abstractParagraphs": [
@@ -594,11 +614,13 @@
     },
     "207-moose-reloaded": {
       "title": "Moose reloaded",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/moldable-metamodels-for-moose.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/moldable-metamodels-for-moose/79476226",
       "videoId": "VQrnPxKTfXY"
     },
     "208-kudr-calypso-a-new-modular-code-browser-for-pharo": {
       "title": "Calypso a new modular code browser for Pharo",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/calypso-a-new-modular-code-browser-for-pharo.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/calypso-a-new-modular-code-browser-for-pharo/79479032",
       "videoId": "s4nSzTOdXTk",
       "abstractParagraphs": [
@@ -618,6 +640,7 @@
     },
     "209-kudr-calypso-underhood": {
       "title": "Calypso underhood",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/calypso-underhood.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/calypso-underhood/79479079",
       "abstractParagraphs": [
         [
@@ -677,6 +700,7 @@
     },
     "303-duca-a-taste-of-pharo-70": {
       "title": "A Taste of Pharo 70",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/03-Wednesday/a-taste-of-pharo-70.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/a-taste-of-pharo-70-date/79484756",
       "videoId": "OGkGgx4iymM",
       "abstractParagraphs": [
@@ -766,6 +790,7 @@
     },
     "307-mccl-ephemerons-the-strong-path-to-finalization": {
       "title": "Ephemerons: The Strong Path to Finalization",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/03-Wednesday/ephemerons-the-strong-path-to-finalization.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/ephemerons-the-strong-path-to-finalization/79515964",
       "videoId": "udyIThQleFs",
       "abstractParagraphs": [
@@ -785,6 +810,7 @@
     },
     "401-bera-pharo-optimizing-jit-internals": {
       "title": "Pharo Optimizing JIT Internals",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/pharo-optimising-jit-internals.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/pharo-optimising-jit-internals/79516042",
       "videoId": "yDKaHphbFow",
       "abstractParagraphs": [
@@ -854,6 +880,7 @@
     },
     "404-cargo": {
       "title": "Cargo",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/cargo.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/cargo-79522845/79522845",
       "videoId": "W5NnLDWPVqM",
       "abstractParagraphs": [
@@ -892,11 +919,13 @@
     },
     "503-understanding-the-pharo-dev-process": {
       "title": "Understanding the Pharo Dev Process",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/05-Friday/understanding-the-pharo-dev-process.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/understanding-the-pharo-dev-process/79554746",
       "videoId": "tp-YnkZWnNw"
     },
     "504-kriv-metamodeling-of-custom-pharo-images": {
       "title": "Metamodeling of custom Pharo images",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/05-Friday/metamodeling-of-custom-pharo-images.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/metamodeling-of-custom-pharo-images/79582668",
       "videoId": "RfalKwgvf0I",
       "abstractParagraphs": [

@@ -347,13 +347,18 @@ before the conference proper -- not one of the 4-8 September conference
 days).
 
 Sessions without a `speaker` are breaks/social slots, rendered
-differently in the UI (see app/components/program-schedule.gjs). Five
-real talks -- 'Moose reloaded' (Tue 5), 'Cargo' (Thu 7), 'Bloc new
-hands-on' (Thu 7), 'Dimensional Analysis' (Fri 8) and 'Understanding the
-Pharo Dev Process' (Fri 8) -- have a confirmed video (see
-talks-2017.js) but no confirmed speaker in the calendar entry, the
-ESUG 2017 YouTube playlist, or a web search, so they keep their
-`talkId`/video but no `speaker`, rather than guessing. 'GemStone/64
+differently in the UI (see app/components/program-schedule.gjs). Four
+real talks -- 'Moose reloaded' (Tue 5), 'Bloc new hands-on' (Thu 7),
+'Dimensional Analysis' (Fri 8) and 'Understanding the Pharo Dev
+Process' (Fri 8) -- have a confirmed video (see talks-2017.js) but no
+confirmed speaker in the calendar entry, the ESUG 2017 YouTube
+playlist, or a web search, so they keep their `talkId`/video but no
+`speaker`, rather than guessing. 'Cargo' (Thu 7) was in the same
+situation until December 2026, when its slides appeared on
+archive.esug.org: the title slide of
+https://archive.esug.org/ESUG2017/04-Thursday/cargo.pdf reads
+"Christophe Demarey, ESUG 2017, Maribor, Slovenia", so it now has
+that `speaker`. 'GemStone/64
 company and business update' (Wed 6) shares its calendar DESCRIPTION
 with the following 'GemStone/64 update and roadmap' session (one
 entry names both Dan Ware's business update and Norm Green's product
@@ -369,9 +374,11 @@ same calendar, so there's no independent schedule to cross-check
 against). With no source confirming which day/time they were given,
 they are omitted here rather than guessing a slot.
 
-No slide archive exists for ESUG 2017 (https://archive.esug.org/ESUG2017/
-only has the venue map, unlike every later year), so no talk has a
-`presentationUrl`.
+Until December 2026 https://archive.esug.org/ESUG2017/ only had the venue
+map. On 2 December 2026 someone uploaded the slides there, in day
+folders 01-Monday/ ... 05-Friday/ (32 PDFs, named after the matching
+'esug' SlideShare deck slugs); see talks-2017.js's header comment for
+how they map to talks.
 ```
 
 ### talks-2017.js
@@ -432,7 +439,29 @@ verified against its own title slide (explicit "ESUG 2017"/date, or a
 filename Koen's download produced that itself contains "esug2017")
 before being kept, and the two Calypso talks additionally have
 slideshow IDs in the same narrow numeric range as the other 2017
-decks, consistent with a single post-conference upload batch.
+decks, consistent with a single post-conference upload batch. (When
+written, archive.esug.org had no ESUG 2017 slides; see `presentationUrl`
+below.)
+- `presentationUrl` (added December 2026): the PDFs uploaded on
+2 December 2026 to https://archive.esug.org/ESUG2017/<NN-Day>/<slug>.pdf.
+Each file is named after an 'esug' SlideShare deck slug, so each was
+matched to the talk whose `slideshareUrl` has the same slug; 17 talks
+got one. The title slides of 'Running Pharo on the GemStone VM' and
+'Cargo' (whose SlideShare decks were in doubt above) were checked and
+both say ESUG 2017. The Mon 4 'Welcome' and 'Pharo consortium V20'
+sessions got talk pages of their own (`100-welcome`,
+`108-bera-pharo-consortium-v20`) so their PDFs
+(2017-esug-welcome-maribor.pdf, pharo-consortium-v20.pdf) could be
+linked; they carry only a title and `presentationUrl`. The consortium
+deck's title slide ("Pharo consortium: Getting pro to deliver more")
+names Clément Béra and Esteban Lorenzano, who are now that session's
+`speaker`; the welcome slides name no one, so Welcome has no `speaker`
+(and therefore, like 'Moose reloaded', no date/time on its talk page).
+The other 13 PDFs have no talk page here and are not linked: Dan Ware's
+'GemTalk Systems Overview' (the 'GemStone/64 company and business
+update' slot, which has no `talkId`), 'Iceberg' (not in the calendar,
+see program-2017.js), and ten IWST papers (IWST talks never get talk
+pages).
 
 Presenter names come from the schedule (app/data/program-2017.js) rather
 than being duplicated here.

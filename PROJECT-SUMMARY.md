@@ -892,3 +892,15 @@ How the links were matched (November 2026), per year from 2026 down to 2015:
   shows "To be announced" for a session without a `subject` (styled like a
   break). No archive year has such sessions, so only the preview changes. The
   preview intro now mentions the talk slots.
+
+## ESUG 2017 slide PDFs on archive.esug.org
+
+On 2 December 2026 the ESUG 2017 slides were uploaded to
+`https://archive.esug.org/ESUG2017/<NN-Day>/` (32 PDFs; before that the folder only held the venue map). The file
+names are the 'esug' SlideShare deck slugs, so the 17 talks whose `slideshareUrl` has a matching slug got a
+`presentationUrl` in `public/data/archive/2017.json`, and every URL was checked to return 200. The Cargo PDF's title
+slide names Christophe Demarey, so the Cargo session now has that `speaker`. The Mon 4 "Welcome" and "Pharo
+consortium V20" sessions got new talk pages (`100-welcome`, `108-bera-pharo-consortium-v20`) holding just their PDF;
+the consortium session now lists Clément Béra and Esteban Lorenzano (from its title slide). The other 13 PDFs (GemTalk
+overview, Iceberg, ten IWST papers) have no talk page and are not linked. Details are in
+`app/data/archive/SOURCES.md` under 2017.
