@@ -16,6 +16,10 @@ const RichParagraph = <template>
   </p>
 </template>;
 
+// Most archived slides are PDFs, but some early decks are PowerPoint files
+// or zip archives, so only a .pdf link is called "PDF slides".
+const isPdf = (url) => /\.pdf$/i.test(url ?? '');
+
 // The note shown at the bottom of the talk page, since this same template
 // serves the current edition's Conference Program preview as well as the
 // Presentation Archive search and each archived conference's own program.
@@ -136,7 +140,8 @@ export default class TalkTemplate extends Component {
           {{#if @model.presentationUrl}}
             <p>
               <a href={{@model.presentationUrl}} class="talk-link" target="_blank" rel="noopener noreferrer">Download
-                the PDF slides</a>
+                the
+                {{if (isPdf @model.presentationUrl) "PDF slides" "slides"}}</a>
             </p>
           {{/if}}
           {{#if @model.slideshareUrl}}
