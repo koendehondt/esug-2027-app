@@ -5,6 +5,17 @@
   "heroImage": "/images/tiles/esug2017.jpg",
   "logoImage": "/images/conference-logos/esug-2017.png",
   "dayDates": ["2017-09-04", "2017-09-05", "2017-09-06", "2017-09-07", "2017-09-08"],
+  "sideEvents": [
+    {
+      "label": "IWST 2017",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://doi.org/10.1145/3139903"
+        }
+      ]
+    }
+  ],
   "program": [
     {
       "id": "day-1",
@@ -308,6 +319,138 @@
           "subject": "Metamodeling of custom Pharo images",
           "talkId": "504-kriv-metamodeling-of-custom-pharo-images",
           "speaker": "Pavel Krivanek"
+        }
+      ]
+    }
+  ],
+  "iwstProgram": [
+    {
+      "id": "iwst-day-1",
+      "label": "Tue 5",
+      "sessions": [
+        {
+          "time": "10:15 – 12:00",
+          "subject": "Parsing and Debugging (session chair: Guillermo Polito)"
+        },
+        {
+          "time": "",
+          "subject": "Analysis and Exploration for New Generation Debuggers",
+          "speaker": "Thomas Dupriez, Guillermo Polito, Stéphane Ducasse",
+          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/analysis-and-exploration-for-new-generation-debuggers.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Debugging Cyber-Physical Systems with Pharo: An Experience Report",
+          "speaker": "Matteo Marra, Elisa Gonzalez Boix, Steven Costiou, Guillermo Polito, Alain Plantec, Mickaël Kerboeuf"
+        },
+        {
+          "time": "",
+          "subject": "Solidity Parsing Using SmaCC: Challenges and Irregularities",
+          "speaker": "Henrique Rocha, Stéphane Ducasse, Marcus Denker, Jason Lecerf",
+          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/solidity-parsing-using-smacc-challenges-and-irregularities.pdf"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "Data Analysis (session chair: Anne Etien)"
+        },
+        {
+          "time": "",
+          "subject": "Usage of Tests in an Open-Source Community",
+          "speaker": "Benoît Verhaeghe, Vincent Blondeau, Nicolas Anquetil, Stéphane Ducasse",
+          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/usage-of-tests-in-an-opensource-community.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Pragmatic Insights: Live UIs for Agent-Based Modelling in Pharo",
+          "speaker": "Jigyasa Grover, Nick Papoulias, Pierre Bommel, Serge Stinckwich",
+          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/pragmatic-insights-live-uis-for-agentbased-modelling-in-pharo.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Renraku: the One Static Analysis Model to Rule Them All",
+          "speaker": "Yuriy Tymchuk, Mohammad Ghafari, Oscar Nierstrasz",
+          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/renraku-the-one-static-analysis-model-to-rule-them-all.pdf"
+        },
+        {
+          "time": "16:00 – 17:30",
+          "subject": "Virtual Machine (session chair: Clément Béra)"
+        },
+        {
+          "time": "",
+          "subject": "Accurate VM Profiler for the Cog VM",
+          "speaker": "Sophie Kaleba, Clément Béra, Alexandre Bergel, Stéphane Ducasse"
+        },
+        {
+          "time": "",
+          "subject": "Verified Linear Smalltalk",
+          "speaker": "Boris Shingarov"
+        },
+        {
+          "time": "",
+          "subject": "Design Heuristics for Reliable and Flexible Virtual Machine Subsystems",
+          "speaker": "Andrés Valloud"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-2",
+      "label": "Thu 7",
+      "sessions": [
+        {
+          "time": "10:15 – 12:00",
+          "subject": "Live Visualizations (session chair: Serge Stinckwich)"
+        },
+        {
+          "time": "",
+          "subject": "Towards Modularity in Live Visual Modeling: A Case Study with OpenPonk and Kendrick",
+          "speaker": "Jan Blizničenko, Nick Papoulias, Robert Pergl, Serge Stinckwich",
+          "url": "https://archive.esug.org/ESUG2017/04-Thursday/towards-modularity-in-live-visual-modeling-openponk-and-kendrick.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Ad-hoc Runtime Object Structure Visualizations with MetaLinks",
+          "speaker": "Peter Uhnák, Robert Pergl",
+          "url": "https://archive.esug.org/ESUG2017/04-Thursday/adhoc-runtime-object-structure-visualizations-with-metalinks.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Identifying Class Name Inconsistency: A First Simple Heuristic",
+          "speaker": "Abdelghani Alidra, Moussa Saker, Nicolas Anquetil, Stéphane Ducasse, Nora Bounour"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "New Data Structures or Concepts (session chair: Luc Fabresse)"
+        },
+        {
+          "time": "",
+          "subject": "Smalltalk super. Smalltalk next.",
+          "speaker": "Marcel Weiher"
+        },
+        {
+          "time": "",
+          "subject": "First-Class Undefined Classes for Pharo: From Alternative Designs to a Unified Practical Solution",
+          "speaker": "Guillermo Polito, Luc Fabresse, Stéphane Ducasse",
+          "url": "https://archive.esug.org/ESUG2017/04-Thursday/firstclass-undefined-classes-for-pharo.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Towards Exploratory Data Analysis for Pharo",
+          "speaker": "Oleksandr Zaytsev, Serge Stinckwich, Nick Papoulias"
+        },
+        {
+          "time": "16:00 – 17:30",
+          "subject": "Early Research Achievements (session chair: Anne Etien)"
+        },
+        {
+          "time": "",
+          "subject": "Pharo Git Thermite: A Visual Tool for Deciding to Weld a Pull Request",
+          "speaker": "Ronie Salgado, Alexandre Bergel",
+          "url": "https://archive.esug.org/ESUG2017/04-Thursday/pharo-git-thermite-a-visual-tool-for-deciding-to-weld-a-pull-request.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Generating Software Benchmarks Using Genetic Algorithm",
+          "speaker": "Alexandre Bergel, Yenisei Delgado"
         }
       ]
     }
@@ -951,5 +1094,126 @@
         ]
       ]
     }
+  },
+  "awards": {
+    "winners": [
+      {
+        "place": 1,
+        "medal": "gold",
+        "medalImage": "/images/awards/award-gold.png",
+        "title": "Moldable Editor",
+        "submitter": "Aliaksei Syrel, Andrei Chis, Tudor Girba, feenk.com, Switzerland",
+        "keywords": "Pharo, IDE",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/feenkcom/gtoolkit"
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "medal": "silver",
+        "medalImage": "/images/awards/award-silver.png",
+        "title": "SmartTest",
+        "submitter": "Benoit Verhaeghe, Inria Rmod, France",
+        "keywords": "Pharo, Test, Test-Automation",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/badetitou/SmartTest"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/5gYvvQX84vs"
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "medal": "bronze",
+        "medalImage": "/images/awards/award-bronze.png",
+        "title": "PharoThings",
+        "submitter": "Denis Kudriashov, Inria Rmod, Russia",
+        "keywords": "Pharo, IoT, Raspberry, IDE",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/pharo-iot/PharoThings"
+          }
+        ]
+      }
+    ],
+    "nominees": [
+      {
+        "title": "Calypso",
+        "submitter": "Stephane Ducasse, Inria Rmod, France",
+        "keywords": "Pharo, IDE",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/dionisiydk/Calypso"
+          }
+        ]
+      },
+      {
+        "title": "Dynamic Layers",
+        "submitter": "Steven Costiou, University of Western Brittany, France",
+        "keywords": "Dynamic runtime adaptation",
+        "links": []
+      },
+      {
+        "title": "Fog",
+        "submitter": "Santiago Bragagnolo, Inria / inria tech, France",
+        "keywords": "Ethereum, Cryptocurrencies, visualization, Query, language analysis, language implementation",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/sbragagnolo/Fog"
+          }
+        ]
+      },
+      {
+        "title": "Lowtalk",
+        "submitter": "Ronie Salgado, University of Chile, Chile",
+        "keywords": "compiler machine code slang",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ronsaldo/lowtalk"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/XdpiYVBAtpo"
+          }
+        ]
+      },
+      {
+        "title": "PolyMath",
+        "submitter": "Serge Stinckwich, France",
+        "keywords": "math, data science",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/PolyMathOrg/PolyMath"
+          }
+        ]
+      },
+      {
+        "title": "Randy",
+        "submitter": "Manuel Leuenberger, SCG, Unversity of Bern, Switzerland",
+        "keywords": "pharo smalltalkhub inter-project dependencies ecosystem",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/maenu/Randy"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/DzU6UQeICn8"
+          }
+        ]
+      }
+    ]
   }
 }

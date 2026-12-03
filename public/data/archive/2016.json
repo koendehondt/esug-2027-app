@@ -5,6 +5,25 @@
   "heroImage": "/images/tiles/esug2016.jpg",
   "logoImage": "/images/conference-logos/esug-2016.png",
   "dayDates": ["2016-08-22", "2016-08-23", "2016-08-24", "2016-08-25", "2016-08-26"],
+  "sideEvents": [
+    {
+      "label": "IWST 2016",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://doi.org/10.1145/2991041"
+        },
+        {
+          "label": "Slides",
+          "url": "https://archive.esug.org/ESUG2016/IWST/"
+        },
+        {
+          "label": "Videos",
+          "url": "https://www.youtube.com/playlist?list=PLJ5nSnWzQXi-hDyGVkyohvKqAgGxQyloy"
+        }
+      ]
+    }
+  ],
   "program": [
     {
       "id": "day-1",
@@ -349,6 +368,189 @@
         {
           "time": "12:30 – 14:00",
           "subject": "Lunch break"
+        }
+      ]
+    }
+  ],
+  "iwstProgram": [
+    {
+      "id": "iwst-day-1",
+      "label": "Tue 23",
+      "sessions": [
+        {
+          "time": "11:00 – 12:30",
+          "subject": "Session 1"
+        },
+        {
+          "time": "",
+          "subject": "Optimizing Parser Combinators",
+          "speaker": "Jan Kurš, Jan Vraný, Mohammad Ghafari, Mircea Lungu, Oscar Nierstrasz",
+          "url": "https://www.youtube.com/watch?v=wI5g1RN4cF8"
+        },
+        {
+          "time": "",
+          "subject": "CommunityExplorer: A Framework for Visualizing Collaboration Networks",
+          "speaker": "Leonel Merino, Dominik Seliner, Mohammad Ghafari, Oscar Nierstrasz",
+          "url": "https://www.youtube.com/watch?v=ZrEWjp6uaiM"
+        },
+        {
+          "time": "",
+          "subject": "smalltalkCI: A Continuous Integration Framework for Smalltalk Projects",
+          "speaker": "Fabio Niephaus, Dale Henrichs, Marcel Taeumel, Tobias Pape, Tim Felgentreff, Robert Hirschfeld",
+          "url": "https://www.youtube.com/watch?v=s1Bkf5GiFjY"
+        },
+        {
+          "time": "",
+          "subject": "ViennaTalk and Assertch: Building Lightweight Formal Methods Environments on Pharo 4",
+          "speaker": "Tomohiro Oda, Keijiro Araki, Peter Larsen",
+          "url": "https://www.youtube.com/watch?v=BWwVYaznBwQ"
+        },
+        {
+          "time": "",
+          "subject": "When QualityAssistant Meets Pharo: Enforced Code Critiques Motivate More Valuable Rules",
+          "speaker": "Yuriy Tymchuk, Mohammad Ghafari, Oscar Nierstrasz",
+          "url": "https://www.youtube.com/watch?v=XheSHWqTjmk"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "Session 2"
+        },
+        {
+          "time": "",
+          "subject": "Inferring Types by Mining Class Usage Frequency from Inline Caches",
+          "speaker": "Nevena Milojković, Clément Béra, Mohammad Ghafari, Oscar Nierstrasz",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/06-02016-08-23-IWST-NevenaMilojkovic-Inferring%20Types.pdf"
+        },
+        {
+          "time": "",
+          "subject": "The Object Repository: Pulling Objects out of the Ecosystem",
+          "speaker": "Boris Spasojević, Mohammad Ghafari, Oscar Nierstrasz",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/07-BorisSpasojevic-objectRepo.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Dynamically Composing Collection Operations through Collection Promises",
+          "speaker": "Juan Pablo Sandoval Alcocer, Marcus Denker, Alexandre Bergel, Yasett Acurana",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/08-2016-08-23-IWST-e-Denker.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Pragmas: Literal Messages as Powerful Method Annotations",
+          "speaker": "Stéphane Ducasse, Eliot Miranda, Alain Plantec",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/09-Pragmas.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Mocks, Proxies, and Transpilation as Development Strategies for Web Development",
+          "speaker": "Noury Bouraqadi, Dave Mason",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/10-MasonBouraqadi-IWST2016.pdf"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-2",
+      "label": "Wed 24",
+      "sessions": [
+        {
+          "time": "11:00 – 12:30",
+          "subject": "Session 3"
+        },
+        {
+          "time": "",
+          "subject": "Clustering Technique for Conceptual Clusters",
+          "speaker": "Brice Govin, Nicolas Anquetil, Arnaud Monegier, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=lvweZI9Vdgc"
+        },
+        {
+          "time": "",
+          "subject": "Prototyping Software Product Lines Analysis with Pharo",
+          "speaker": "Abdelghani Alidra, Mohamed Tahar Kimour",
+          "url": "https://www.youtube.com/watch?v=pc0aZ2nAZkk"
+        },
+        {
+          "time": "",
+          "subject": "Lub: a DSL for Dynamic Context Oriented Programming",
+          "speaker": "Steven Costiou, Mickaël Kerboeuf, Glenn Cavarlé, Alain Plantec",
+          "url": "https://www.youtube.com/watch?v=A1LvlT0_x3I"
+        },
+        {
+          "time": "",
+          "subject": "DynaCASE Modeling Platform",
+          "speaker": "Peter Uhnák, Robert Pergl",
+          "url": "https://www.youtube.com/watch?v=wLgCMa4d0cc"
+        },
+        {
+          "time": "",
+          "subject": "Dynamic Round-Trip Engineering in the Context of FOMDD",
+          "speaker": "Glenn Cavarlé, Alain Plantec, Steven Costiou, Vincent Ribaud",
+          "url": "https://www.youtube.com/watch?v=872b9xeA9NI"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-3",
+      "label": "Thu 25",
+      "sessions": [
+        {
+          "time": "11:00 – 12:30",
+          "subject": "Session 4"
+        },
+        {
+          "time": "",
+          "subject": "First Class Patterns for Object Matching",
+          "speaker": "Markiyan Rizun, Gustavo Santos, Stéphane Ducasse, Camille Teruel",
+          "url": "https://www.youtube.com/watch?v=JAl1NET4Eik"
+        },
+        {
+          "time": "",
+          "subject": "Test Selection with Moose in Industry: Impact of Granularity",
+          "speaker": "Vincent Blondeau, Nicolas Anquetil, Sylvain Cresson, Pascal Croisy, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=Y2yEiWC9UQM"
+        },
+        {
+          "time": "",
+          "subject": "A Promising Approach for Debugging Remote Promises",
+          "speaker": "Max Leske, Andrei Chiș, Oscar Nierstrasz",
+          "url": "https://www.youtube.com/watch?v=jQQqsrfRgjo"
+        },
+        {
+          "time": "",
+          "subject": "Chromatic and Harmonic Scales for Intuitive Sonographic Compositions",
+          "speaker": "Vincent Lesbros"
+        },
+        {
+          "time": "",
+          "subject": "Explicit Composition Constructs in DSLs: The Case of the Epidemiological Language Kendrick",
+          "speaker": "Thi Mai Anh Bui, Nick Papoulias, Mikal Ziane, Serge Stinckwich",
+          "url": "https://www.youtube.com/watch?v=aK2wSXajRcs"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "Session 5"
+        },
+        {
+          "time": "",
+          "subject": "How to Build a High-Performance VM for Squeak/Smalltalk in Your Spare Time: An Experience Report of Using the RPython Toolchain",
+          "speaker": "Tim Felgentreff, Tobias Pape, Patrick Rein, Robert Hirschfeld",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/06-iwst.pdf"
+        },
+        {
+          "time": "",
+          "subject": "A Low Overhead Per Object Write Barrier for Smalltalk",
+          "speaker": "Clément Béra",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/07-IWST2016%20-%20LowOverhedWriteBarrierCog.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Lowcode: Extending Smalltalk with C Types to Improve Performance",
+          "speaker": "Ronie Salgado",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/08-lowcode.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Power and Energy Code Profiling in Pharo",
+          "speaker": "Alexandre Bergel",
+          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/09-2016-EnergyProfilingPharo.pdf"
         }
       ]
     }
@@ -1280,5 +1482,178 @@
         ]
       ]
     }
+  },
+  "awards": {
+    "winners": [
+      {
+        "place": 1,
+        "medal": "gold",
+        "medalImage": "/images/awards/award-gold.png",
+        "title": "Sparta",
+        "submitter": "Aliaksei Syrel, University of Bern, Switzerland",
+        "keywords": "vector graphics, 2d",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://scg.unibe.ch/research/sparta#download"
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "medal": "silver",
+        "medalImage": "/images/awards/award-silver.png",
+        "title": "RemoteDebugger",
+        "submitter": "Denis Kudriashov, Inria Rmod, Russia",
+        "keywords": "RemoteDebugger, remoting",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~Pharo/RemoteDebuggingTools"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=SgFjgQpo_nU"
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "medal": "bronze",
+        "medalImage": "/images/awards/award-bronze.png",
+        "title": "smalltalkCI",
+        "submitter": "Fabio Niephaus, Dale Henrichs, Hasso Plattner Institute, Germany",
+        "keywords": "Continuous Integration, Deployment, Travis CI, Coverage Testing",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/hpi-swa/smalltalkCI"
+          }
+        ]
+      }
+    ],
+    "nominees": [
+      {
+        "title": "Caffeine: web browsers as filesystems",
+        "submitter": "Craig Latta, Black Page Digital, Netherlands",
+        "keywords": "squeakjs webdav filesystem myfavoritetexteditor",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://blackpagedigital.com/caffeine"
+          }
+        ]
+      },
+      {
+        "title": "Educational Bureau",
+        "submitter": "Jannik Laval, Alexandre Bastos, Université de Lyon, France",
+        "keywords": "phratch, educational hardware, teaching",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://www.phratch.com/"
+          }
+        ]
+      },
+      {
+        "title": "HoneyGinger and Jun",
+        "submitter": "Tomohiro Oda, Software Research Associates, Inc., Japan",
+        "keywords": "OpenGL, Fluid Dynamics, Interactive Simulation",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~tomooda/HoneyGinger"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=Wq6APgF1ZHc"
+          }
+        ]
+      },
+      {
+        "title": "Kit (Programming for the rest of us)",
+        "submitter": "Dave Mason, Ryerson University, Canada",
+        "keywords": "End-user programming",
+        "links": []
+      },
+      {
+        "title": "Let it Bee",
+        "submitter": "Guillermo Leandro Amaral, PetroVR, Argentina",
+        "keywords": "music, algorithm composition, smalltalk",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://www.dropbox.com/sh/9q9s7oksonl0i7x/AAAriwzJBet-E4ZHxQSOZMzIa?dl=0"
+          }
+        ]
+      },
+      {
+        "title": "MacroRecorder",
+        "submitter": "Gustavo Santos, France",
+        "keywords": "Automated Code Transformations, Software Maintenance, Refactoring",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~GustavoSantos/MacroRecorder"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=gW3l4O-WEGs"
+          }
+        ]
+      },
+      {
+        "title": "MatchTool",
+        "submitter": "Yuriy Tymchuk, Software Composition Group, Switzerland",
+        "keywords": "pattern code, matching, rewrite, transformation, refactoring",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/Uko/MatchTool/files/428549/PharoWithMatchTool.zip"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/0atr28iccAw"
+          }
+        ]
+      },
+      {
+        "title": "Pillar",
+        "submitter": "Thibault Arloing, Yann Dubois, Damien Cassou, Inria RMOD, France",
+        "keywords": "Pillar Pharo Markup Document",
+        "links": [
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/dCJOCKqF3ZI"
+          }
+        ]
+      },
+      {
+        "title": "The OpenPonk modeling platform",
+        "submitter": "Peter Uhnák, Czech Technical University - Faculty of Information Technology (CCMi), Czech Republic",
+        "keywords": "modeling, uml, borm, fsm",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://openponk.github.io/"
+          }
+        ]
+      },
+      {
+        "title": "Woden 2 Game System",
+        "submitter": "Ronie Salgado, Chile",
+        "keywords": "3D Woden Level Editor Vulkan Bloc",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ronsaldo/woden2"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/o5Fadz6prTw"
+          }
+        ]
+      }
+    ]
   }
 }

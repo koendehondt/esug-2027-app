@@ -5,6 +5,17 @@
   "heroImage": "/images/tiles/esug2019.jpg",
   "logoImage": "/images/conference-logos/esug-2019.png",
   "dayDates": ["2019-08-26", "2019-08-27", "2019-08-28", "2019-08-29", "2019-08-30"],
+  "sideEvents": [
+    {
+      "label": "IWST 2019",
+      "links": [
+        {
+          "label": "Slides",
+          "url": "https://archive.esug.org/ESUG2019/IWST/"
+        }
+      ]
+    }
+  ],
   "program": [
     {
       "id": "day-1",
@@ -463,6 +474,137 @@
         {
           "time": "13:00 – 14:30",
           "subject": "Lunch"
+        }
+      ]
+    }
+  ],
+  "iwstProgram": [
+    {
+      "id": "iwst-day-1",
+      "label": "Tue 27",
+      "sessions": [
+        {
+          "time": "11:00 – 12:30",
+          "subject": "Domain Specific Tools"
+        },
+        {
+          "time": "",
+          "subject": "Building a Scientific Workbench in Pharo",
+          "speaker": "Serge Stinckwich, Konrad Hinsen",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/01-Serge-Stinckwich-Building%20a%20scientific%20workbench%20in%20Pharo%20.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Generating UML Models with Inferred Types from Pharo Code",
+          "speaker": "Jan Blizničenko, Robert Pergl",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/02-IWST-2019-Generating%20UML%20models%20with%20inferred%20types%20from%20Pharo%20code%20-JanBliznicenko.pdf"
+        },
+        {
+          "time": "",
+          "subject": "PintGlas: A Live Mobility Framework for Pharo",
+          "speaker": "Tomohiro Oda, Yasuhiro Yamamoto, Kumiyo Nakakoji",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/03-IWST-2019-PintGlas%20-%20A%20Live%20Mobility%20Framework%20for%20Pharo-TomohiroOda.pdf"
+        },
+        {
+          "time": "",
+          "subject": "NewWave Workflow Engine",
+          "speaker": "Sebastijan Kaplar, Miroslav Zarić, Gordana Milosavljević",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/04-ESUG2019-NewWave%20Workflow%20Engine-Sebastijan_Kaplar.pdf"
+        },
+        {
+          "time": "14:00 – 16:00",
+          "subject": "Tests, Smells and Refactoring"
+        },
+        {
+          "time": "",
+          "subject": "Magic Literals in Pharo",
+          "speaker": "Julien Delplanque, Stéphane Ducasse, Oleksandr Zaitsev",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/05-esug19-Magic%20Literals%20in%20Pharo-JulienDeplanque.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Can I Remove This Method? How Live Feedback from the Ecosystem Supports Co-Evolution",
+          "speaker": "Manuel Leuenberger",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/06-iwst-2019-%20Can%20I%20Remove%20This%20Method_%20How%20Live%20Feedback%20from%20the%20Ecosystem%20Supports%20Co-Evolution-manuel-leuenberger.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Test Amplification in the Pharo Smalltalk Ecosystem",
+          "speaker": "Mehrdad Abdi, Henrique Rocha, Serge Demeyer",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/07-%20IWST19-Test%20Amplification%20in%20the%20Pharo%20Smalltalk%20Ecosystem-Mehrdad%20Abdi.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Exposing Test Analysis Results with DrTests",
+          "speaker": "Dayne Guerra, Julien Delplanque, Stéphane Ducasse",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/08-%20IWST%2019-%20Exposing%20Test%20Analysis%20Results%20with%20DrTests_-Dayne%20Guerra.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Switching of GUI Framework: the Case from Spec to Spec2",
+          "speaker": "Clément Dutriez, Benoît Verhaeghe, Mustapha Derras",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/09-IWST%202019%20-Switching%20of%20GUI%20framework_%20the%20case%20from%20Spec%20to%20Spec2%20-%20Clement%20Dutriez.pdf"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-2",
+      "label": "Thu 29",
+      "sessions": [
+        {
+          "time": "11:00 – 12:30",
+          "subject": "VM and Low Level"
+        },
+        {
+          "time": "",
+          "subject": "GildaVM: a Non-Blocking I/O Architecture for the Cog VM",
+          "speaker": "Guillermo Polito, Pablo Tesone, Eliot Miranda, David Simmons",
+          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/1-GILda.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Inspecting Block Closures: To Generate Shaders for GPU Execution",
+          "speaker": "Ronie Salgado",
+          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/2-inspectingBlockClosures.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Illicium: A Modular Transpilation Tool-chain from Pharo to C",
+          "speaker": "Pierre Misse-Chanabier, Vincent Aranega, Guillermo Polito, Stéphane Ducasse",
+          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/3-Illicium.pdf"
+        },
+        {
+          "time": "14:00 – 16:00",
+          "subject": "Debug and Memory Saving"
+        },
+        {
+          "time": "",
+          "subject": "Powerlang: a Vehicle for Lively Implementing Programming Languages",
+          "speaker": "Javier Pimás, Guido Chari",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/4-powerlang.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Virtualization for Porting Programs",
+          "speaker": "Théo Rogliano, Pablo Tesone, Guillermo Polito",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/5-Porting%20programs%20with%20a%20virtualization%20approach.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Tracking Objects: Object Versioning in the Presence of File-based Version Control Systems",
+          "speaker": "Tobias Pape, Jakob Reschke, Patrick Rein, Fabio Niephaus, Marcel Taeumel, Robert Hirschfeld"
+        },
+        {
+          "time": "",
+          "subject": "Challenges in Debugging Bootstraps of Reflective Kernels",
+          "speaker": "Carolina Hernández Phillips, Guillermo Polito, Luc Fabresse, Stéphane Ducasse, Noury Bouraqadi, Pablo Tesone",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/6-challenges-in-bootstrapping-reflective-kernels.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Tail Call Elimination in OpenSmalltalk",
+          "speaker": "Matthew Ralston, Dave Mason",
+          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/7-tailCallElimination.pdf"
         }
       ]
     }
@@ -1895,5 +2037,364 @@
       "presentationUrl": "https://archive.esug.org/ESUG2019/03Wednesday/room-B/5-Pharo%20IoT.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/pharo-iot-present-and-future/190308328"
     }
+  },
+  "awards": {
+    "winners": [
+      {
+        "place": 1,
+        "medal": "gold",
+        "medalImage": "/images/awards/award-gold.png",
+        "title": "PharoGs",
+        "submitter": "James Foster",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/jgfoster/PharoGs"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/8x2zS6YXuIE"
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "medal": "silver",
+        "medalImage": "/images/awards/award-silver.png",
+        "title": "GraalSqueak: A Squeak/Smalltalk implementation for the GraalVM",
+        "submitter": "Fabio Niephaus",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/hpi-swa/graalsqueak/"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=1HjzDvNityU"
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "medal": "bronze",
+        "medalImage": "/images/awards/award-bronze.png",
+        "title": "El Carrillon",
+        "submitter": "Mariano Martinez Peck",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/gerasdf/carrillon/tree/master/src.st"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=mP-7XB4fnao"
+          }
+        ]
+      }
+    ],
+    "nominees": [
+      {
+        "title": "LiveTyping",
+        "submitter": "Hernan Wilkinson",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/hernanwilkinson/LiveTyping/"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=N3RpsGeYeYk"
+          }
+        ]
+      },
+      {
+        "title": "NewWave",
+        "submitter": "Sebastijan Kaplar",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/skaplar/NewWave"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=6O-9iNT7VDA&feature=youtu.be"
+          }
+        ]
+      },
+      {
+        "title": "PowerAssert",
+        "submitter": "Thomas Dupriez, Steven Costiou & Stéphane Ducasse",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/dupriezt/PowerAssert"
+          }
+        ]
+      },
+      {
+        "title": "Event Music Manager",
+        "submitter": "Benoit Verhaeghe",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/badetitou/EMM"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/41cP6vWnGo8"
+          }
+        ]
+      },
+      {
+        "title": "Autonomous Robot 100% on PharoThings IoT",
+        "submitter": "Allex Oliveira, Steven Costiou, Louise Plantec, Mickaël Kerboeuf, Alain Plantec",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/StevenCostiou/Pharo-PiBorg"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=1j5WSCkIiKk&feature=youtu.be"
+          }
+        ]
+      },
+      {
+        "title": "Objective-Smalltalk",
+        "submitter": "Marcel Weiher",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/mpw/objective-smalltalk"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=B0OUl-AW7bo"
+          }
+        ]
+      },
+      {
+        "title": "ALLSTOCKER",
+        "submitter": "Masashi Umezawa & Kazunori Ueda",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://allstocker.com/"
+          }
+        ]
+      },
+      {
+        "title": "Scarlet SmallTalk",
+        "submitter": "John McIntosh & Michael Rueger",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Demo",
+            "url": "https://vimeo.com/354081838"
+          }
+        ]
+      },
+      {
+        "title": "Pharo Chip Designer",
+        "submitter": "Pavel Krivanek",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/pavel-krivanek/PharoChipDesigner"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=kPxq_319wBY"
+          }
+        ]
+      },
+      {
+        "title": "Experimental Completion",
+        "submitter": "Myroslava Romaniuk",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/myroslavarm/Experimental-Completion"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/3E81xNUGieA"
+          }
+        ]
+      },
+      {
+        "title": "PythonBridge",
+        "submitter": "Alejandro Infante",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://objectprofile.github.io/PythonBridge/"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=csk0w7xwf1Y&feature=youtu.be"
+          }
+        ]
+      },
+      {
+        "title": "PharoCodeGenerator",
+        "submitter": "Julien Delplanque",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/juliendelplanque/PharoCodeGenerator"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/L3CiHWkW9Gs"
+          }
+        ]
+      },
+      {
+        "title": "DrTDD",
+        "submitter": "Nicolas Papagna",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/npapagna/drtdd-pharo"
+          },
+          {
+            "label": "Demo",
+            "url": "https://vimeo.com/354461588"
+          }
+        ]
+      },
+      {
+        "title": "PolyMath",
+        "submitter": "Serge Stinckwich",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/PolyMathOrg/PolyMath"
+          }
+        ]
+      },
+      {
+        "title": "Unsere Gelder",
+        "submitter": "Christian Haider",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://unsere-gelder.de"
+          },
+          {
+            "label": "Demo",
+            "url": "https://drive.google.com/file/d/1v1LtMxUYO75BxPJ0R7pVAIl1ed6s6sdi/view"
+          }
+        ]
+      },
+      {
+        "title": "Eurofaktura.com",
+        "submitter": "David Gorisek",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://www.eurofaktura.com/"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/yiWeECkzy-g?t=160"
+          }
+        ]
+      },
+      {
+        "title": "Voyage in the WODANIC ALPHA",
+        "submitter": "Ronie Salgado",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://wodenengine.com/wodanic-alpha-voyage"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/p7blxmlhHQQ"
+          }
+        ]
+      },
+      {
+        "title": "PintGlas",
+        "submitter": "Tomohiro Oda",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/tomooda/PintGlas"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=tnI0FrXPbXQ&feature=youtu.be"
+          }
+        ]
+      },
+      {
+        "title": "A Smalltalk GraphQL Implementation",
+        "submitter": "Juan Pablo Sandoval Alcocer",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/OBJECTSEMANTICS/GraphQL"
+          },
+          {
+            "label": "Demo",
+            "url": "https://drive.google.com/file/d/1rQYrmz_O3fimOKxAlfJE1_H8z4FY0Mhq/view?usp=sharing"
+          }
+        ]
+      },
+      {
+        "title": "Polyglot",
+        "submitter": "Nikhil Pinnaparaju",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/PolyMathOrg/Polyglot"
+          },
+          {
+            "label": "Demo",
+            "url": "https://drive.google.com/file/d/1PgNS1xpwos1txeclhbzFfVlbrbs54pGs/view?usp=sharing"
+          }
+        ]
+      },
+      {
+        "title": "DrTests",
+        "submitter": "Dayne Guerra & Julien Deplanque",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/juliendelplanque/DrTests"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=XKRL6neJAmA"
+          }
+        ]
+      }
+    ]
   }
 }

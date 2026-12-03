@@ -9,6 +9,25 @@
     "url": "https://archive.esug.org/ReportsFromNiallRoss/ESUG2015Report-NiallRoss.pdf"
   },
   "dayDates": ["2015-07-13", "2015-07-14", "2015-07-15", "2015-07-16", "2015-07-17"],
+  "sideEvents": [
+    {
+      "label": "IWST 2015",
+      "links": [
+        {
+          "label": "Proceedings",
+          "url": "https://doi.org/10.1145/2811237"
+        },
+        {
+          "label": "Papers",
+          "url": "https://archive.esug.org/ESUG2015/IWST/Papers/"
+        },
+        {
+          "label": "Slides",
+          "url": "https://archive.esug.org/ESUG2015/IWST/Slides/"
+        }
+      ]
+    }
+  ],
   "program": [
     {
       "id": "day-1",
@@ -311,6 +330,95 @@
           "subject": "Bloc: a Modern Core for Highly Dynamic Graphics",
           "talkId": "505-duca-bloc-a-modern-core-for-highly-dynamic-graphics",
           "speaker": "Stéphane Ducasse"
+        }
+      ]
+    }
+  ],
+  "iwstProgram": [
+    {
+      "id": "iwst-day-1",
+      "label": "Tue 14",
+      "sessions": [
+        {
+          "time": "14:00 – 15:45",
+          "subject": "Session 1.1"
+        },
+        {
+          "time": "",
+          "subject": "Toward a Platform for Visual Debugging",
+          "speaker": "Rosario Molina, Alexandre Bergel",
+          "url": "https://www.youtube.com/watch?v=9ZJGaZKiXxY"
+        },
+        {
+          "time": "",
+          "subject": "Telescope: A High-Level Model to Build Dynamic Visualizations",
+          "speaker": "Guillaume Larchevêque, Usman Bhatti, Nicolas Anquetil, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=DS39e4p-rSQ"
+        },
+        {
+          "time": "",
+          "subject": "Session 1.2"
+        },
+        {
+          "time": "",
+          "subject": "Linked Weak Reference Arrays",
+          "speaker": "Andrés Valloud",
+          "url": "https://archive.esug.org/ESUG2015/IWST/Slides/1.2.1%20Linked%20Weak.pdf"
+        },
+        {
+          "time": "",
+          "subject": "Performance from Aligning Smalltalk & Javascript Classes",
+          "speaker": "Dave Mason",
+          "url": "https://www.youtube.com/watch?v=ajCnBTxndbY"
+        },
+        {
+          "time": "",
+          "subject": "Live Introspection of Target-Agnostic JIT in Simulation",
+          "speaker": "Boris Shingarov"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-2",
+      "label": "Wed 15",
+      "sessions": [
+        {
+          "time": "14:00 – 15:45",
+          "subject": "Session 2.1"
+        },
+        {
+          "time": "",
+          "subject": "A Meta Model Supporting Both Hardware and Smalltalk-Based Execution of FPGA Circuits",
+          "speaker": "Le Xuan Sang, Loïc Lagadec, Luc Fabresse, Jannik Laval, Noury Bouraqadi",
+          "url": "https://www.youtube.com/watch?v=N0JNjZipcjY"
+        },
+        {
+          "time": "",
+          "subject": "Code Transformation by Direct Transformation of ASTs",
+          "speaker": "Markiyan Rizun, Jean-Christophe Bach, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=bHAhiV8VajQ"
+        },
+        {
+          "time": "",
+          "subject": "Session 2.2"
+        },
+        {
+          "time": "",
+          "subject": "DeltaImpact: Assessing Semantic Merge Conflicts with Dependency Analysis",
+          "speaker": "Martin Dias, Guillermo Polito, Damien Cassou, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=mR5t8lkMP50"
+        },
+        {
+          "time": "",
+          "subject": "Software Metrics to Predict the Health of a Project? An Assessment in a Major IT Company",
+          "speaker": "Vincent Blondeau, Nicolas Anquetil, Stéphane Ducasse, Sylvain Cresson, Pascal Croisy",
+          "url": "https://www.youtube.com/watch?v=JlGrpV2pa7U"
+        },
+        {
+          "time": "",
+          "subject": "A First Analysis of String APIs: the Case of Pharo",
+          "speaker": "Damien Pollet, Stéphane Ducasse",
+          "url": "https://www.youtube.com/watch?v=mhQvvtWpHsc"
         }
       ]
     }
@@ -1105,5 +1213,148 @@
         ]
       ]
     }
+  },
+  "awards": {
+    "winners": [
+      {
+        "place": 1,
+        "medal": "gold",
+        "medalImage": "/images/awards/award-gold.png",
+        "title": "GTSpotter",
+        "submitter": "Andrei Chis, Aliaksei Syrel, Tudor Girba, Juraj Kubelka, Stefan Reichhart, University of Bern, tudorgirba.com, University of Chile, Switzerland",
+        "keywords": "search, navigation, IDEs, integration",
+        "links": [
+          {
+            "label": "Demo",
+            "url": "http://www.slideshare.net/girba/gt-spotter"
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "medal": "silver",
+        "medalImage": "/images/awards/award-silver.png",
+        "title": "PharoJS",
+        "submitter": "Noury Bouraqadi, Ecole des Mines de Douai, France",
+        "keywords": "Web development, Mobile development, JavaScript",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~noury/JavaScriptBridge"
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "medal": "bronze",
+        "medalImage": "/images/awards/award-bronze.png",
+        "title": "Rewrite Tool",
+        "submitter": "Markiyan Rizun, Ivan Franko National University of Lviv, RMoD (Inria), Ukraine",
+        "keywords": "code transformation, ast, rewritng, refactoring",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~MarkRizun/RewriteTool/"
+          },
+          {
+            "label": "Demo",
+            "url": "http://myfuncoding.blogspot.com"
+          }
+        ]
+      }
+    ],
+    "nominees": [
+      {
+        "title": "BLOC",
+        "submitter": "Stéphane Ducasse, Alain Plantec, Inria - University of Brest, France",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~AlainPlantec/Bloc"
+          }
+        ]
+      },
+      {
+        "title": "DynaCASE modeling platform",
+        "submitter": "Peter Uhnák, Jan Blizničenko, Czech Technical University, Faculty of Information Technology, Czech Republic",
+        "keywords": "modeling, Pharo, uml, borm",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://ci.inria.fr/pharo-contribution/job/DynaCASE/lastSuccessfulBuild/PHARO=40,VERSION=development,VM=vm/artifact/"
+          }
+        ]
+      },
+      {
+        "title": "Gestures and Multi-Touch events",
+        "submitter": "Merwan Ouddane, RMoD, France",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~Pharo/OSWindow"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=eNrbH8A5nyY"
+          }
+        ]
+      },
+      {
+        "title": "GH Sound System",
+        "submitter": "Holger Guhl, Ralf Propach, Georg Heeg and others from the company team, Georg Heeg eK, Germany",
+        "keywords": "museum; exhibition; audio media presentation; Raspberry pi",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://www.heeg.de"
+          }
+        ]
+      },
+      {
+        "title": "Griotte",
+        "submitter": "Thomas Heniart, Martin Dias, Inria, France",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://smalltalkhub.com/#!/~ThomasHeniart/GriotteCodeReview"
+          }
+        ]
+      },
+      {
+        "title": "Live Robot Programming",
+        "submitter": "Johan Fabry, Miguel Campusano, Pleiad and RyCh labs, DCC, Universidad de Chile, Chile",
+        "keywords": "Live programming, robotics",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://pleiad.cl/lrp"
+          }
+        ]
+      },
+      {
+        "title": "Pillar",
+        "submitter": "Cyril Ferlicot-Delbecque, Damien Cassou, Lukas Renggli, Inria - RMoD, France",
+        "keywords": "Pillar Documentation Write",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://www.smalltalkhub.com/#!/~Pier/Pillar"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=MfqW2rTH5C8"
+          }
+        ]
+      },
+      {
+        "title": "P.O.S.",
+        "submitter": "Dario Romano Trussardi, freelance, Italy",
+        "keywords": "Pharo Seaside Gemstone",
+        "links": []
+      }
+    ]
   }
 }

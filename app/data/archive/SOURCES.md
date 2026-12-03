@@ -13,10 +13,9 @@ What the archive does not have, as surveyed on 2026-12-03. There was no conferen
 - **Videos:** none are linked before 2008, nor for 2012.
 - **Niall Ross reports:** https://archive.esug.org/ReportsFromNiallRoss/ has none for 1993-1998, 2011, 2013, 2014 and
   2016 onward.
-- **Awards:** none before 2006 (the 2005 winners page is not in the Pier export), and none for 2015-2019.
-- **IWST and side events:** 2015-2019 have no IWST program and no side events, because their sources (the Google
-  Calendar and YouTube) cover only the main track. A full IWST program exists only for 2009-2012, 2014, 2024 and 2025;
-  2013, 2022, 2023 and 2026 link IWST only as a side event.
+- **Awards:** none before 2006 (the 2005 winners page is not in the Pier export).
+- **IWST:** a full IWST program exists for 2009-2012, 2014-2019, 2024 and 2025; 2013, 2022, 2023 and 2026 link IWST
+  only as a side event. 2015-2019 have no other side events (such as Camp Smalltalk).
 
 ## 2026
 
@@ -491,18 +490,11 @@ highlights, Bob Nemec", and the talk's abstract describes TRAX, HTS's
 Seaside ERP system. It has no SlideShare deck, so it wasn't found by
 slug matching.
 
-The other 10 PDFs have no talk page here and are not linked: 'Iceberg'
-(not in the calendar, see program-2017.js), and nine research talks in
-the Tue 5 and Thu 7 folders, the days IWST ran. Only two of their title
-slides say IWST ('Pragmatic Insights: Live UIs for Agent-based Modelling
-in Pharo' and 'Solidity Parsing Using SmaCC'); the other seven
-(debuggers, first-class undefined classes, Git Thermite, Renraku, usage
-of tests, MetaLinks visualizations, OpenPonk/Kendrick) are taken to be
-IWST papers because they are research papers outside the main-program
-calendar. The IWST 2017 program could not be checked:
-https://esug.org/2017-Conference/iwstProgram.html is empty, and dblp
-(https://dblp.org/db/conf/iwst/iwst2017.html) blocks automated access.
-IWST talks never get talk pages.
+The other 10 PDFs have no talk page here: 'Iceberg' (not in the
+calendar, see program-2017.js, and not linked), and nine IWST papers in
+the Tue 5 and Thu 7 folders, which are linked from the IWST 2017
+program instead (see "Awards and IWST 2015-2019" below). IWST talks
+never get talk pages.
 
 Presenter names come from the schedule (app/data/program-2017.js) rather
 than being duplicated here.
@@ -700,6 +692,53 @@ Each paragraph is an array of "runs" -- plain text segments, matching
 the shape used by the other talks-YYYY.js files (no inline links were
 carried over from the source calendar text for this year).
 ```
+
+## Awards and IWST 2015-2019
+
+Added on 2026-12-03 to the year files built from the Google Calendar and YouTube (see each year above), in the same
+shape as the years before 2015. The builder script is not part of the app. Every link was checked on 2026-12-03; dead
+ones are left out, as are YouTube videos that are now private or removed.
+
+### Awards
+
+- **2015-2017:** winners from the Pier export's `/Conferences/<year>/Innovation-Technology-Awards` page, nominees from its
+  `Submissions` page (alphabetical, as the page lists them; 2017's is `/Conferences/2017/Submissions`).
+- **2018:** the esug.org page `2018-Conference/awardsSubmissions2018.html`, from its Pillar source in
+  https://github.com/ESUG/esug.github.io (branch `source`). The winners were marked with medal images on 13 September
+  2018 (commit 89a1a6ee60): Iceberg gold, Caffeine silver, PhaROS bronze. The image files were never added, so the live
+  page no longer shows who won.
+- **2019:** the esug.org page `2019-Conference/awardsSubmissions.html` (Pillar source as above), whose first three entries
+  are marked 1st, 2nd and 3rd. It gives only the submitters' names.
+
+As in other years, the submitter line joins the submitter, other developers, affiliation and country; "Download url" and
+"Demo url" become Download and Demo links. A few free-form fields were rewritten by hand into one line (footnote markers,
+an email address, a URL and sentences removed, missing commas added).
+
+### IWST
+
+Each paper links to its video where one is known, otherwise to its slides on archive.esug.org. IWST talks never get talk
+pages. Session times are local times.
+
+- **2015:** two sessions on Tue 14 and Wed 15 (14:00-15:45), from the IWST entries of the conference's Google Calendar
+  (see 2015 above). Paper order, slide and video links from https://archive.esug.org/ESUG2015/IWST/Infos.txt (its video
+  for "Linked Weak Reference Arrays" is Telescope's, so that paper links its slides); authors from dblp
+  (https://dblp.org/db/conf/iwst/iwst2015.html). Proceedings: https://doi.org/10.1145/2811237.
+- **2016:** the Pier page `/Conferences/2016/IWST-Program`, with videos from the `00-Infos.txt` files in
+  https://archive.esug.org/ESUG2016/IWST/ and slides from its day folders. The sessions have no names, so they are
+  numbered. Proceedings: https://doi.org/10.1145/2991041.
+- **2017:** the IWST 2017 Google Calendar embedded in the Pier page `/Conferences/2017/IWST-Program` (calendar id
+  `27d319l2fgnkqiu3l5uogdlc9g`, read through its public .ics feed), with session names and chairs. Slides from the
+  Tue 5 and Thu 7 folders of https://archive.esug.org/ESUG2017/. Proceedings: https://doi.org/10.1145/3139903.
+- **2018:** the IWST Google Calendar linked from the 2018 and 2019 esug.org conference pages (calendar id
+  `1e715enbd1ni8ugls0ui9jv4jo`); session chairs' initials are written out. archive.esug.org has no IWST 2018 slides, and
+  dblp has no IWST 2018 proceedings.
+- **2019:** session times from the same calendar, authors from the accepted-papers list on the esug.org page
+  `2019-Conference/cfpIWST2019.html`, slides from https://archive.esug.org/ESUG2019/IWST/. That list leaves out
+  "Generating UML Models with Inferred Types from Pharo Code"; its authors come from its title slide. The papers' zip
+  file is on esug.org, so it is not linked.
+
+The IWST best paper awards are not shown: the 2019 page lists Inspecting Block Closures (1st), Illicium (2nd) and GildaVM
+(3rd), and a University of Chile news item names "Experience in Bridging Keras for Python with Pharo" the 2018 winner.
 
 ## 2011
 

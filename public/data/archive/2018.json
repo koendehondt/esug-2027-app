@@ -409,6 +409,102 @@
       ]
     }
   ],
+  "iwstProgram": [
+    {
+      "id": "iwst-day-1",
+      "label": "Tue 11",
+      "sessions": [
+        {
+          "time": "11:00 – 13:00",
+          "subject": "Debug and Live Programming (session chair: Alexandre Bergel)"
+        },
+        {
+          "time": "",
+          "subject": "A Debugging Approach for Big Data Applications in Pharo",
+          "speaker": "Matteo Marra, Clément Béra, Elisa Gonzalez Boix"
+        },
+        {
+          "time": "",
+          "subject": "Back-in-Time Inspectors: an Implementation with Collectors",
+          "speaker": "Steven Costiou, Clotilde Toullec, Mickaël Kerboeuf, Alain Plantec"
+        },
+        {
+          "time": "",
+          "subject": "PTm: State-aware Transactional Live Programming",
+          "speaker": "Pablo Tesone, Guillermo Polito, Luc Fabresse, Noury Bouraqadi, Stéphane Ducasse"
+        },
+        {
+          "time": "14:30 – 16:00",
+          "subject": "VM (session chair: Leandro Caniglia)"
+        },
+        {
+          "time": "",
+          "subject": "Migrating Bee Smalltalk to a Different Instruction Set Architecture",
+          "speaker": "Javier Pimás"
+        },
+        {
+          "time": "",
+          "subject": "Garbage Collection Evaluation Infrastructure for the Cog VM",
+          "speaker": "Sophie Kaleba, Clément Béra, Eliot Miranda"
+        },
+        {
+          "time": "",
+          "subject": "Transparent Memory Optimization using Slots",
+          "speaker": "Pablo Tesone, Santiago Bragagnolo, Marcus Denker, Stéphane Ducasse"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-2",
+      "label": "Thu 13",
+      "sessions": [
+        {
+          "time": "14:30 – 16:00",
+          "subject": "Test (session chair: Guillermo Polito)"
+        },
+        {
+          "time": "",
+          "subject": "Deviation Testing: A Test Case Generation Technique for GraphQL APIs",
+          "speaker": "Daniela Meneses Vargas, Alison Fernandez Blanco, Andreina Cota Vidaurre, Juan Pablo Sandoval Alcocer, Milton Mamani Torres, Alexandre Bergel, Stéphane Ducasse"
+        },
+        {
+          "time": "",
+          "subject": "Rotten Green Tests: A First Analysis",
+          "speaker": "Julien Delplanque, Stéphane Ducasse, Andrew Black, Guillermo Polito"
+        },
+        {
+          "time": "",
+          "subject": "The False False Positives of Static Analysis",
+          "speaker": "Yuriy Tymchuk"
+        }
+      ]
+    },
+    {
+      "id": "iwst-day-3",
+      "label": "Fri 14",
+      "sessions": [
+        {
+          "time": "11:00 – 13:00",
+          "subject": "Bridges between Languages and Data Visualisation (session chair: Steven Costiou)"
+        },
+        {
+          "time": "",
+          "subject": "Experience in Bridging Keras for Python with Pharo",
+          "speaker": "Alejandro Infante, Alexandre Bergel"
+        },
+        {
+          "time": "",
+          "subject": "Pharo Smalltalk as a Basis for JVM Development",
+          "speaker": "Dave Mason"
+        },
+        {
+          "time": "",
+          "subject": "Analysis of Information Exchanges among Distributed IS, an Industrial Case",
+          "speaker": "Nawel Amokrane, Jannik Laval, Philippe Lanco, Mustapha Derras, Nejib Moalla"
+        }
+      ]
+    }
+  ],
   "talks": {
     "101-poli-do-you-really-understand-git": {
       "title": "Do you really understand git?",
@@ -1266,5 +1362,259 @@
         ]
       ]
     }
+  },
+  "awards": {
+    "winners": [
+      {
+        "place": 1,
+        "medal": "gold",
+        "medalImage": "/images/awards/award-gold.png",
+        "title": "Iceberg",
+        "submitter": "Guille Polito, Pablo Tesone, Esteban Lorenzano, Nicolas Passerini, Inria / CRIStAL, France",
+        "keywords": "pharo git vcs scm",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/pharo-vcs/iceberg"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=PK2yCu2rWCc&t=80s"
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "medal": "silver",
+        "medalImage": "/images/awards/award-silver.png",
+        "title": "Caffeine",
+        "submitter": "Craig Latta, Bert Freudenberg, Black Page Digital, Netherlands",
+        "keywords": "livecoding web platform SqueakJS javascript Snowglobe remote messaging remote graphics NodeJS Morphic A-Frame speech recognition 3D virtual reality CSS HTML5 MIDI remote debugging mobile animated wireframes",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://caffeine.js.org"
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "medal": "bronze",
+        "medalImage": "/images/awards/award-bronze.png",
+        "title": "PhaROS",
+        "submitter": "Santiago Bragagnolo, Luc Fabresse, Pablo Estefo, Sang Le, Noury Bouraqadi, IMT Lille Douai, France",
+        "keywords": "Robotics, middleware",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/CARMinesDouai/pharos/wiki"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/AOJ-23YpqGY"
+          }
+        ]
+      }
+    ],
+    "nominees": [
+      {
+        "title": "Ukulele",
+        "submitter": "Santiago Bragagnolo, INRIA, France",
+        "keywords": "Blockchain SQL database",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/sbragagnolo/uqll"
+          }
+        ]
+      },
+      {
+        "title": "Moose2Model",
+        "submitter": "Rainer Winkler, CubeServ, Germany",
+        "keywords": "Software Exploration",
+        "links": [
+          {
+            "label": "Download",
+            "url": "http://www.moose2model.org"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/k8RkDwlXKmg"
+          }
+        ]
+      },
+      {
+        "title": "HoneyGinger",
+        "submitter": "Tomohiro Oda, Software Research Associates Inc., Japan",
+        "keywords": "Pharo Fluid Dynamics Visualization Interactivity",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/tomooda/HoneyGinger/"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/eYuhlixBaPI"
+          }
+        ]
+      },
+      {
+        "title": "Clap",
+        "submitter": "Damien Pollet, Inria, France",
+        "keywords": "command line argument parser",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/cdlm/clap-st"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=VjnVZR4FMcQ"
+          }
+        ]
+      },
+      {
+        "title": "Abbaco",
+        "submitter": "Gabriel Omar Cotelli, Mercap Development Team, Mercap Software, Argentina",
+        "keywords": "Finance Bonds Calculator",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://www.mercapabbaco.com"
+          }
+        ]
+      },
+      {
+        "title": "Keras-Bridge",
+        "submitter": "Alejandro Infante, Alexandre Bergel, ObjectProfile, Chile",
+        "keywords": "Neural Networks Machine Learning Keras Python Bridge",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ObjectProfile/KerasWrapper"
+          },
+          {
+            "label": "Demo",
+            "url": "https://youtu.be/mlp_1mbBILs"
+          }
+        ]
+      },
+      {
+        "title": "Visual / VM Debugger",
+        "submitter": "Jan Vrany, Jan Solutions, United Kingdom",
+        "keywords": "virtual machine debugger ffi",
+        "links": []
+      },
+      {
+        "title": "Collectors: find and debug objects at runtime",
+        "submitter": "Steven Costiou, Clotilde Toullec, Mickael Kerboeuf, Alain Plantec, University of Western Brittany - LabSTICC, France",
+        "keywords": "Object-Centric-Debugging",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ClotildeToullec/Collectors"
+          },
+          {
+            "label": "Demo",
+            "url": "https://github.com/ClotildeToullec/Collectors/wiki"
+          }
+        ]
+      },
+      {
+        "title": "Willow",
+        "submitter": "Gabriel Omar Cotelli, Maxi Tabacman, Buenos Aires Smalltalk / Mercap, Argentina",
+        "keywords": "Web AJAX Web-Components",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ba-st/Willow"
+          }
+        ]
+      },
+      {
+        "title": "GsSqueak",
+        "submitter": "Pit Wegner, Tobias Zagorni, Marc André Freiheit, Martin Stamm, Stephan Lutz, Wilhelm Friedemann, Jakob Braun, Hasso Plattner Institute, Germany",
+        "keywords": "",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/GsSqueak/GsSqueak"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=TLOmrb4Ty14&feature=youtu.be"
+          }
+        ]
+      },
+      {
+        "title": "LiteratureResearcher",
+        "submitter": "Manuel Leuenberger, University of Bern SCG, Switzerland",
+        "keywords": "literature research",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/maenu/LiteratureResearcher"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=EcK3Pt_WnEw"
+          }
+        ]
+      },
+      {
+        "title": "PORT",
+        "submitter": "Matteo Marra, Vrije Universiteit Brussel, Belgium",
+        "keywords": "big data, debugging, distributed system",
+        "links": []
+      },
+      {
+        "title": "Personal Websites with Pillar",
+        "submitter": "Asbath BIYALOU-SAMA, RMoD, France",
+        "keywords": "Pillar, GitHub, Travis",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/pillar-markup/pillar"
+          }
+        ]
+      },
+      {
+        "title": "Woden Procedural Game Engine",
+        "submitter": "Ronie Salgado, University of Chile, Chile",
+        "keywords": "pharo woden 3d graphics procedural conten",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/ronsaldo/woden"
+          },
+          {
+            "label": "Demo",
+            "url": "https://www.youtube.com/watch?v=k9GIuKstIYI"
+          }
+        ]
+      },
+      {
+        "title": "Improving Code Completion in Pharo",
+        "submitter": "Myroslava Romaniuk (supervised by Stephane Ducasse and Marcus Denker), Ukrainian Catholic University, Ukraine",
+        "keywords": "code completion, software quality",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/myroslavarm/Experimental-Completion"
+          }
+        ]
+      },
+      {
+        "title": "PharoLauncher",
+        "submitter": "Christophe Demarey, Damien Cassou, France",
+        "keywords": "Image manager",
+        "links": [
+          {
+            "label": "Download",
+            "url": "https://github.com/pharo-project/pharo-launcher"
+          }
+        ]
+      }
+    ]
   }
 }
