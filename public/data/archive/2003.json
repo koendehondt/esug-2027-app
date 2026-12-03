@@ -1,0 +1,683 @@
+{
+  "year": 2003,
+  "city": "Bled",
+  "country": "Slovenia",
+  "heroImage": "/images/tiles/esug2003.jpg",
+  "logoImage": "/images/conference-logos/esug-2003.png",
+  "report": {
+    "author": "Niall Ross",
+    "url": "https://archive.esug.org/ReportsFromNiallRoss/nfrESUG2003reportPublic.pdf"
+  },
+  "dayDates": ["2003-08-25", "2003-08-26", "2003-08-27", "2003-08-28", "2003-08-29"],
+  "program": [
+    {
+      "id": "day-1",
+      "label": "Mon 25",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "Puncturing the Balloon: Re-inventing and Selling Smalltalk in the 21st Century",
+          "talkId": "101-pelr-puncturing-balloon-re-inventing-selling",
+          "speaker": "Joseph Pelrine"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:30",
+          "subject": "SmallCharts",
+          "talkId": "102-haid-smallcharts",
+          "speaker": "Christian Haider"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "On the Refactoring of VW, SUnit and Store",
+          "talkId": "103-step-refactoring-vw-sunit-store",
+          "speaker": "Petr Štěpánek"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:00",
+          "subject": "Using Smartcards for Logging into GemStone Databases (Track A)",
+          "talkId": "104-wull-using-smartcards-logging-into-gemstone",
+          "speaker": "Alfred Wullschleger"
+        },
+        {
+          "time": "14:00 – 14:30",
+          "subject": "MudPie: Layers in the Ball of Mud (Track B)",
+          "talkId": "105-vain-mudpie-layers-ball-mud",
+          "speaker": "Daniel Vainsencher"
+        },
+        {
+          "time": "14:30 – 15:00",
+          "subject": "Language-Independent Detection of Object-Oriented Design Patterns (Track B)",
+          "talkId": "106-fabr-language-independent-detection-object-oriented",
+          "speaker": "Johan Fabry, Tom Mens"
+        },
+        {
+          "time": "15:00 – 16:00",
+          "subject": "Talkussions (Track A)"
+        },
+        {
+          "time": "15:00 – 15:30",
+          "subject": "Induced Intentional Software Views (Track B)",
+          "talkId": "107-tour-induced-intentional-software-views",
+          "speaker": "Tom Tourwé, Johan Brichau, Andy Kellens, Kris Gybels"
+        },
+        {
+          "time": "15:30 – 16:00",
+          "subject": "Metaclass Composition Using Mixin-Based Inheritance (Track B)",
+          "talkId": "108-bour-metaclass-composition-using-mixin-based",
+          "speaker": "Noury Bouraqadi"
+        },
+        {
+          "time": "16:00 – 16:30",
+          "subject": "Coffee break and talkussions"
+        },
+        {
+          "time": "16:30 – 18:00",
+          "subject": "Talkussions (Track A)"
+        },
+        {
+          "time": "16:30 – 17:00",
+          "subject": "Unanticipated Integration of Development Tools using the Classification Model (Track B)",
+          "talkId": "109-wuyt-unanticipated-integration-development-tools-using",
+          "speaker": "Roel Wuyts, Stéphane Ducasse"
+        },
+        {
+          "time": "17:00 – 17:30",
+          "subject": "A Browser for Incremental Programming (Track B)",
+          "talkId": "110-scha-browser-incremental-programming",
+          "speaker": "Nathanael Schärli, Andrew P. Black"
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Tue 26",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "Building Robust Embedded Software",
+          "talkId": "201-bak-building-robust-embedded-software",
+          "speaker": "Lars Bak"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:30",
+          "subject": "Smalltalk to Teach Computer Architecture",
+          "talkId": "202-fabr-smalltalk-teach-computer-architecture",
+          "speaker": "Germán Fabregat"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "Smalltalk Speaks .NET and Gets Mobile",
+          "talkId": "203-heeg-smalltalk-speaks-net-gets-mobile",
+          "speaker": "Georg Heeg"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:00",
+          "subject": "StepTalk: Illusion of Cooperating Objects Environment",
+          "talkId": "204-urba-steptalk-illusion-cooperating-objects-environment",
+          "speaker": "Stefan Urbanek"
+        },
+        {
+          "time": "15:00 – 16:00",
+          "subject": "Talkussions"
+        },
+        {
+          "time": "16:00 – 16:30",
+          "subject": "Coffee break and talkussions"
+        },
+        {
+          "time": "16:30 – 18:00",
+          "subject": "Talkussions"
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Wed 27",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "The Secret Life of VisualWorks Tools",
+          "talkId": "301-byko-secret-life-visualworks-tools",
+          "speaker": "Vassili Bykov"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:30",
+          "subject": "OmniBase Object Database for Smalltalk",
+          "talkId": "302-gori-omnibase-object-database-smalltalk",
+          "speaker": "David Gorisek"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "AOStA: An Adaptively Optimizing Smalltalk Architecture",
+          "talkId": "303-bonz-aosta-adaptively-optimizing-smalltalk-architecture",
+          "speaker": "Paolo Bonzini"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "From 14:00",
+          "subject": "Social event: visit to Ljubljana and dinner"
+        }
+      ]
+    },
+    {
+      "id": "day-4",
+      "label": "Thu 28",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "Extremely Late Binding",
+          "talkId": "401-pium-extremely-late-binding",
+          "speaker": "Ian Piumarta"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:30",
+          "subject": "Virtual Pair Programming",
+          "talkId": "402-blac-virtual-pair-programming",
+          "speaker": "Kirk Blackburn, Stan Benda, Saogat Rab"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "Micro Object Testing",
+          "talkId": "403-berr-micro-object-testing",
+          "speaker": "Andy Berry"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:00",
+          "subject": "Framework for Evaluating Distributed Smalltalk Interface",
+          "talkId": "404-luke-framework-evaluating-distributed-smalltalk-interface",
+          "speaker": "Jan Lukes"
+        },
+        {
+          "time": "15:00 – 16:00",
+          "subject": "Talkussions"
+        },
+        {
+          "time": "16:00 – 16:30",
+          "subject": "Coffee break and talkussions"
+        },
+        {
+          "time": "16:30 – 18:00",
+          "subject": "Talkussions"
+        }
+      ]
+    },
+    {
+      "id": "day-5",
+      "label": "Fri 29",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "Invited talk by John Brant",
+          "talkId": "501-bran-invited-talk-john-brant",
+          "speaker": "John Brant"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "10:30 – 11:30",
+          "subject": "SmallWiki",
+          "talkId": "502-reng-smallwiki",
+          "speaker": "Lukas Renggli"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "XPSwiki: an Open Source Tool Supporting XP Process",
+          "talkId": "503-pinn-xpswiki-open-source-tool-supporting",
+          "speaker": "Sandro Pinna, Paolo Lorrai, Giovanni Corriga"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:00",
+          "subject": "Classboxes",
+          "talkId": "504-berg-classboxes",
+          "speaker": "Alexandre Bergel"
+        },
+        {
+          "time": "15:00 – 16:00",
+          "subject": "Talkussions"
+        },
+        {
+          "time": "16:00 – 16:30",
+          "subject": "Coffee break and talkussions"
+        },
+        {
+          "time": "16:30 – 18:00",
+          "subject": "Talkussions"
+        }
+      ]
+    }
+  ],
+  "talks": {
+    "101-pelr-puncturing-balloon-re-inventing-selling": {
+      "title": "Puncturing the Balloon: Re-inventing and Selling Smalltalk in the 21st Century",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In the last millenium, Smalltalk was the most innovative programming language around. Besides being instrumental in giving us artifacts like menus, windows, etc., it served as a tools for inspiring ideas and concepts such as Responsibility-Driven Design, test-driven development and eXtreme Programming."
+          }
+        ],
+        [
+          {
+            "text": "The 21st century is different, though. The market has changed, while Smalltalk hasn't, and now the vendors are forced into a catch-up game, having to react instead of being able to act. In addition, many Smalltalkers are incredibly resistant to any change, and still long for the halcyon days of yore."
+          }
+        ],
+        [
+          {
+            "text": "Even the Concorde has been retired, and yet we're still putting around in that old balloon – something has to change..."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Joseph Pelrine is C*O of MetaProg, a company devoted to increasing the quality of software and its development process. He has had a successful career as software developer, project manager and consultant, and has spoken about it at such diverse places as IBM, OOPSLA and the Chaos Computer Club. Having survived working with Kent Beck, he currently works with Dave Simmons on and in SmallScript when he's not helping his clients solve their problems."
+          }
+        ]
+      ]
+    },
+    "102-haid-smallcharts": {
+      "title": "SmallCharts",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "SmallCharts is a tool written in VisualWorks Smalltalk to create charts for print publications. It captures the graphical design of standard charts and presents the non-technical and non-graphical editor with an easy interface to create professional charts ready for printing."
+          }
+        ],
+        [
+          {
+            "text": "The development of smallCharts was driven by the need for more effective production of standard charts without sacrificing the quality of hand-made graphics. In the talk I will explain the consequences for the development process and how aspects of eXtreme programming were successfully applied. As a result of using test cases, relentless refactoring and packaging as well as early deliverables, the design of the software evolved over time. In the presentation I will show the current architecture, its history and major decisions."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/SmallCharts.pdf"
+    },
+    "103-step-refactoring-vw-sunit-store": {
+      "title": "On the Refactoring of VW, SUnit and Store"
+    },
+    "104-wull-using-smartcards-logging-into-gemstone": {
+      "title": "Using Smartcards for Logging into GemStone Databases",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In our bank we would like to use Smartcards to login on Windows and also into Gemstone (GS). Without modification of the Gemstone Database environment, we have implemented the following solution:"
+          }
+        ],
+        [
+          {
+            "text": "On the AIX-Server where the GS Database is running, there also runs a headless VW3.0-Application called \"LogonServer\" (LS). The LS accepts user requests for logging into GS by supplying an RSA-encrypted OneTimePassword (OTP) to the user, if there is the necessary credential information (X.509-certificate) found on the GS."
+          }
+        ],
+        [
+          {
+            "text": "To be capable to accept user logon requests also in case the user has no smartcard, the LS can supply the OTP if the user has the corresponding credential information on the GS. In this case, the credentials just consist of well encrypted password information."
+          }
+        ],
+        [
+          {
+            "text": "The talk discusses all these issues in some detail and shows code examples."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/Wullschleger-ESUG2003-030828.pdf"
+    },
+    "105-vain-mudpie-layers-ball-mud": {
+      "title": "MudPie: Layers in the Ball of Mud",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/MudPie.zip"
+    },
+    "106-fabr-language-independent-detection-object-oriented": {
+      "title": "Language-Independent Detection of Object-Oriented Design Patterns",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/esugpresjf.pdf"
+    },
+    "107-tour-induced-intentional-software-views": {
+      "title": "Induced Intentional Software Views",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/Presentation+Induced+Intentional+Views.pdf"
+    },
+    "108-bour-metaclass-composition-using-mixin-based": {
+      "title": "Metaclass Composition Using Mixin-Based Inheritance",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/mixinsForSafeMetaclassComposition.NouryBouraqadi.bled25aug2003.pdf"
+    },
+    "109-wuyt-unanticipated-integration-development-tools-using": {
+      "title": "Unanticipated Integration of Development Tools using the Classification Model",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/monday/Classifications.pdf"
+    },
+    "110-scha-browser-incremental-programming": {
+      "title": "A Browser for Incremental Programming"
+    },
+    "201-bak-building-robust-embedded-software": {
+      "title": "Building Robust Embedded Software",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Developing software for small embedded systems has until now been very static. Source code, written in C, is compiled and linked on the development platform and the resulting binary image is transferred onto the device. In an industry where robustness is paramount and dynamic software updates are required this is simply not good enough. This presentation will introduce a new programming platform for developing embedded systems based on Smalltalk. At the bottom of the software stack we have replaced the operating system with an object-oriented virtual machine. Scheduler, interrupt handlers, device drivers, networking code and application software execute on top of this virtual machine. We will discuss the underlying technology that is behind this dynamic, lean and mean object-oriented system:"
+          }
+        ],
+        [
+          {
+            "text": "- A new bytecode set designed for performance."
+          }
+        ],
+        [
+          {
+            "text": "- A simplified and efficient synchronization mechanism."
+          }
+        ],
+        [
+          {
+            "text": "- A reflective model for applying programming changes remotely."
+          }
+        ],
+        [
+          {
+            "text": "The virtual machine, basic libraries, scheduler, network drivers run in less than 128Kb of memory. In addition to being compact, our system solves many of the existing problems, allowing dynamic software updates and full serviceability. We will conclude with a demonstration of the OOVM system, including footprint and performance numbers."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Lars Bak received an M.S. degree in computer science from Aarhus University in 1988 and has ever since designed and implemented object-oriented virtual machines. Prior to founding OOVM, Lars worked on: CLDC HotSpot, the Java HotSpot virtual machine, Strongtalk, Self and the Mjølner Beta System. Lars has 9 issued and 8 pending US patents on virtual machine technology."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/tuesday/Lars+Bak+ESUG.pdf"
+    },
+    "202-fabr-smalltalk-teach-computer-architecture": {
+      "title": "Smalltalk to Teach Computer Architecture",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Teaching computer architecture is an interesting but complex experience. Depending on the level of the students, courses should address the main topics from very different points of view, with very different requirements regarding tools for practical work. SmallTalk stands as a powerful environment to build all the required material for the computer architecture laboratory. The key to have a complete and configurable set of laboratory tools with a reduced buget is simulation, and SmallTalks is ideal for simulatig processors and other digital systems:"
+          }
+        ],
+        [
+          {
+            "text": "- it is really abstract, so data and instructions flowing into the corresponding paths can be processed as symbolic information or translated into their binary representations, according to the needs of the course."
+          }
+        ],
+        [
+          {
+            "text": "- it is really flexible, so any functional unit, operator or instruction can be modified or added to the system without major modifications."
+          }
+        ],
+        [
+          {
+            "text": "- it is really powerful as a high level language, so parsers of simple script dialects can be easily integrated into simulation frameworks to allow the modification of the control algorithms of any functional unit without modifying the simulator code."
+          }
+        ],
+        [
+          {
+            "text": "- finally, the design of user interfaces is trivial, and helps to give a common feel for all the set of tools in the computer architecture lab."
+          }
+        ],
+        [
+          {
+            "text": "The Computer Architecture group of the University Jaume I of Castellón (SPAIN), working closely with the Laboratory of Architecture and Systems of the University of Bretagne Occidentale of Brest (FRANCE) has developped several simulators -using VisualWorks- to be used in Computer Architecture courses from first to fourth year of our degrees. Some of the curses are based in a common framework for digital simulation -and digital implementation on FPGAs also used in research work-, while others are completely different projects, that simulate all the computer system remaining at the symbolic level."
+          }
+        ],
+        [
+          {
+            "text": "The objective of this practical experience proposal is to present to the SmallTalk community these works, and to discuss and go deeper into the exceptional characteristics of SmallTalk for computer architectrure simulation."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/tuesday/ComputerArchitecture.ppt"
+    },
+    "203-heeg-smalltalk-speaks-net-gets-mobile": {
+      "title": "Smalltalk Speaks .NET and Gets Mobile",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In 1972 when the research project was started which finally produced Smalltalk-80 the ultimate goal Alan Kay had in mind was the Dynabook, a personal dynamic book controlled (i.e. programmed) by the owner. Finally today there are hand-held computers on the market that are powerful enough to run Smalltalk. In 2003, mainly at CeBIT and after, Microsoft made the biggest marketing about mobility. Thus it is important to have Smalltalk on this platform and there it is."
+          }
+        ],
+        [
+          {
+            "text": "The second hot Microsoft topic is .NET, the new way of Windows programming, and a unification of different programming languages. DotNETConnect is our way to integrate .NET into Smalltalk."
+          }
+        ],
+        [
+          {
+            "text": "(Note: this talk replaces Blogs and RSS in VisualWorks, since James Robertson had to cancel)."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/tuesday/Bled.ppt"
+    },
+    "204-urba-steptalk-illusion-cooperating-objects-environment": {
+      "title": "StepTalk: Illusion of Cooperating Objects Environment",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "On the computer, we would like to work with objects that we know from our life. Currently we work with many different applications to acomplish our tasks and usually, our task requires the use of more than one application. Because applications do not usually cooperate, accomplishing some tasks is more difficult than it needs to be. In a single object environments, like Smalltalk, the problem of different selfish applications is eliminated by the nature of the environment. We have created a framework, called StepTalk, that produces an illusion of such an environment of cooperating objects. Our framework was inspired by the idea of Smalltalk. The goal of StepTalk is to make existing operating environments look like a Smalltalk environment where applications are objects. StepTalk is not another implementation of Smalltalk. It is more of an object abstraction layer over Objective-C applications and distributed objects. Applications behave like any other objects in the environment. The purpose of the StepTalk project is to glue both applications and distributed objects along with the framework into a single environment and to allow users to communicate with the objects in different languages. Smalltalk is one of those languages."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/tuesday/StepTalk-ESUG2003-3_urbanek.ppt"
+    },
+    "301-byko-secret-life-visualworks-tools": {
+      "title": "The Secret Life of VisualWorks Tools",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/wednesday/VisualWorksTools.pdf"
+    },
+    "302-gori-omnibase-object-database-smalltalk": {
+      "title": "OmniBase Object Database for Smalltalk",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this tutorial we will show how OmniBase is being used, its object model and meta-data features, we will take a look into OmniBase internals and also show how to extend it with new types of persistent objects. OmniBase, which is sometimes refered to as an object-database, is in reality ‘just’ a Smalltalk objects persistency system. OmniBase extends Smalltalk image with multi-user access and persistency capabilities. At the moment OmniBase is available for Dolphin Smalltalk, VisualAge Smalltalk, Cincom VisualWorks, plus independent ports for ST/X and Squeak.With OmniBase it is possible to store any Smalltalk object in the database with all its relationships with other persistent objects. OmniBase also provides some new objects which are optimized for persistency storage. Such objects include a virtual b-tree dictionaries which can be used for indexing large amounts of data. For concurrency control OmniBase employs multi-version concurrency control where readers never block writers and writers never block readers. Although this type of concurrency control provides high concurrency potential some of its implications have to be considered when one develops an application with OmniBase. Our goal is that after following the tutorial one should gather enough experience and information to be able to developed applications with the OmniBase object persistency system."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/friday/OmniBase+object+database.ppt"
+    },
+    "303-bonz-aosta-adaptively-optimizing-smalltalk-architecture": {
+      "title": "AOStA: An Adaptively Optimizing Smalltalk Architecture",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "AOStA is an \"Adaptively Optimizing Smalltalk Architecture\" that is being worked on by a community \"founded\" by Eliot Miranda. The purpose is to build a framework to optimize Smalltalk code adaptively at run-time, and an interface so that a VM that supports polymorphic inline caches and just-in-time compilation can determine the program hot-spots and ask the optimizer to work on them based on the type information that is contained in the inline caches. So far the work has been done by Eliot and me, but we hope to extend this to more people; equally, so far the work has been done on and for VisualWorks but we plan to extend this to GNU Smalltalk and hope that other implementations (such as Squeak and ST/X) will be involved."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/wednesday/aosta.pdf"
+    },
+    "401-pium-extremely-late-binding": {
+      "title": "Extremely Late Binding",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/thursday/piumarta.pdf"
+    },
+    "402-blac-virtual-pair-programming": {
+      "title": "Virtual Pair Programming",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Last year at ESUG, we shared our experiences developing Web Services with the then nascent (beta) Web Services support in VW7. Looking back, it occurred to me that the work being done by our team of geographically dispersed developers was often done via remote pair programming. We often relied on remote collaboration tools to \"share\" an image between 2 or more developers depending on the problem at hand."
+          }
+        ],
+        [
+          {
+            "text": "This year, we are continuing our development as a dispersed team. Kirk is in Denver. Stan, Saogat and others are in Minneapolis. As we continue our remote pair programming, we have chosen to concentrate not on the Web Services technologies in VisualWorks, but rather have chosen to focus on the processes and technologies that allow our team to have successful Virtual Pair Programming VPP experiences. Our main Smalltalk project is a large telecommunications OSS implemented in VisualWorks, with ENVY for software configuration management. As most developers know, the experience of developing against a remote ENVY repository can be painful at best."
+          }
+        ],
+        [
+          {
+            "text": "This report presents various techniques, tricks, and tips that can help developers achieve satisfactory VPP experiences despite the unique network performance challenges presented by ENVY when developing Smalltalk on WAN or distributed corporate LAN."
+          }
+        ],
+        [
+          {
+            "text": "Additional topic: Emerging research topic: Virtual Pair Programming Recently, researchers have begun to do empirical studies on the effectiveness of VPP. In keeping with the research focus of ESUG this year, our presentation will review some of the recent empirical research on VPP. For example: http://www.cse.ucsc.edu/~brianh/papers/ICSE-Doctoral.pdf."
+          }
+        ],
+        [
+          {
+            "text": "Based on review of these studies, we hope to offer new topics on which additional research should be performed. In addition to reviewing results of these empirical studies, we plan to spend the next few months collecting less formal, experiential data collected during daily VPP sessions on our project. We propose to present measures such as fatigue, ergonomics, productivity, and percentage of time spent Pair Programming (both regular and virtual)."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/thursday/Virtual+Pair+Programming%5b4%5d.ppt"
+    },
+    "403-berr-micro-object-testing": {
+      "title": "Micro Object Testing",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "I've been developing Smalltalk applications for many years. Recently, I was asked to explain my approach to testing and so I wrote a document explaining how I test as I develop. In doing this, I found 12 principles that I've used for a long time. Some are similar to those employed by Extreme Programming but others are fairly unique. My presentation will explain these principles in the context of an actual application development exercise."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/thursday/Micro+Object+Testing+03.ppt"
+    },
+    "404-luke-framework-evaluating-distributed-smalltalk-interface": {
+      "title": "Framework for Evaluating Distributed Smalltalk Interface",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Benchmarking and comparing distributed environment is generaly very difficult task. In order to make it a little bit easier and to set a certain level of standard measurements, we developed automated framework for such purposes. This tool enables users to start a selected measuring task on a group of computers and to see results immediately on the screen. When all computations are finished results are saved in severaral forms to files in dedicated directory - currently postscript, pdf, html + gif images are supported. Environment supports compex measurements concerning transfer rate of simple data types, ordered collections and hierarchical structures. It is also testing limits and behaviour of naming service and life cycle registration. Environment is quite general, it is supplied with methods performing actual sending for different distributed interfaces. Currently Cincom DST, Cincom I3 and C++ Mico are matter of subject. In the future it will include OpenTalk and Gemstone as well. Intend of the whole work is to get quickly overview of the behaviour and limits of selected distributed system interface on a particular configuration."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/thursday/ESUG2003_lukes.ppt"
+    },
+    "501-bran-invited-talk-john-brant": {
+      "title": "Invited talk by John Brant",
+      "presentationUrl": "https://archive.esug.org/ESUG2003/friday/JohnBrant.ppt"
+    },
+    "502-reng-smallwiki": {
+      "title": "SmallWiki",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "SmallWiki is a new and fully object-oriented wiki implementation in Smalltalk. It is highly customizable and easily extensible with new components, looks, servers, storage, etc. A huge set of tests assures that it keeps stable while evolving."
+          }
+        ],
+        [
+          {
+            "text": "The talk will let you have a look at SmallWiki from three perspectives: user, administrator and programmer. Most exciting features and important design decisions made during development will be presented. The talk will be closed with a demo, showing how to create a simple extension to SmallWiki."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/friday/SmallWikiEsug2003.pdf"
+    },
+    "503-pinn-xpswiki-open-source-tool-supporting": {
+      "title": "XPSwiki: an Open Source Tool Supporting XP Process",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Extreme Programming (XP) is a very successful, recent methodology for software development. XP developers heavily use tools supporting coding activities such as testing, refactoring, and continuous integration. X-Unit, the Refactoring Browser, and Cruise Control are, respectively, examples of tools automating these activities."
+          }
+        ],
+        [
+          {
+            "text": "As regards project planning and tracking on the other hand, XP strives to be agile and lightweight, and does not encourage the production of documentation different from the code itself. However, many organizations are accustomed to using automated tools aiding project management and would welcome the availability of such tools. We present XPSwiki, an open source tool supporting the XP practices for requirement gathering and project management - user stories and the Planning Game. XPSwiki has been developed in Smalltalk using Squeak Swiki technology."
+          }
+        ],
+        [
+          {
+            "text": "The main features supported by XPSwiki are:"
+          }
+        ],
+        [
+          {
+            "text": "- XPSwiki keeps track of multiple projects, each with its releases, iterations, user stories, acceptance tests and engineering tasks."
+          }
+        ],
+        [
+          {
+            "text": "- It manages teams of developers, who sign stories and tasks, and who pair-program them with another team member."
+          }
+        ],
+        [
+          {
+            "text": "- It is accessed through the Internet in an user friendly and agile way allowing it to be used even in distributed enviroments."
+          }
+        ],
+        [
+          {
+            "text": "- XPSwiki allows project tracking and process statistics generation and, in the forthcoming version, it will be provided with process metrics collection capability. It allows the production of written documentation on project advancement, to comply with the ISO 9000 quality certification manual of a software firm."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/friday/XPSwikiPresentation.ppt"
+    },
+    "504-berg-classboxes": {
+      "title": "Classboxes",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "The Classbox Model is an extension to the OO paradigm bringing in a powerful modular development. It allows to reuse and extend some code under a modular unit, named Classbox. A Classbox is an unit of scoping composed by some class imports declarations and by definitions of class and method. Only classes can be imported. The granularity of the import clause can be unitary (a classbox can import classes one by one) or by whole Classbox (a classbox can import all the classes defined by an another classbox). The scope of a classbox is the classbox itself. This mean a classbox can add or redefine any method of a class without breaking any client of the imported classes. One strength of the model is a class extension offered by a classbox is not simply a new layer put in front of the formally code: The formally and new code can interact each other without any restriction. A validation is made in Squeak using a modified virtual machine. In order to have a complete model and some acceptable performance the method lookup need to take the scope into account. The talk will be followed by a demonstration."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2003/wednesday/Classbox.pdf"
+    }
+  },
+  "sideEvents": [
+    {
+      "label": "First ESUG Academic Track (Monday afternoon)",
+      "links": [
+        {
+          "label": "MudPie",
+          "url": "https://web.archive.org/web/20031014003658/http://esug2003.esug.org:80/academic/1-vainsencher.pdf"
+        },
+        {
+          "label": "Design pattern detection",
+          "url": "https://web.archive.org/web/20050211053407/http://esug2003.esug.org:80/academic/2-fabry.pdf"
+        },
+        {
+          "label": "Intentional views",
+          "url": "https://web.archive.org/web/20031014161045/http://esug2003.esug.org:80/academic/3-tourwe.pdf"
+        },
+        {
+          "label": "Metaclass composition",
+          "url": "https://web.archive.org/web/20031015225326/http://esug2003.esug.org:80/academic/4-bouraqadi.pdf"
+        },
+        {
+          "label": "Classification model",
+          "url": "https://web.archive.org/web/20031105185316/http://esug2003.esug.org:80/academic/5-wuyts.pdf"
+        },
+        {
+          "label": "Incremental programming",
+          "url": "https://web.archive.org/web/20050211054239/http://esug2003.esug.org:80/academic/6-schaerli.pdf"
+        }
+      ]
+    },
+    {
+      "label": "Camp Smalltalk (23-29 August)"
+    }
+  ]
+}

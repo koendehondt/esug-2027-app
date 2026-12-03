@@ -3,6 +3,18 @@
 Decisions about what the app does and does not include, and why. Newest
 entries go at the top.
 
+## 2026-12-02: Archives of 2001-2003 come from the Wayback Machine
+
+**Context:** The esug.org Pier export has no program for ESUG 2001 (Essen), 2002 (Douai) and 2003 (Bled). The Internet
+Archive's Wayback Machine has the old static esug.org pages for 2001 and 2002, and the ESUG 2003 conference site
+(esug2003.esug.org) with its conference wiki. archive.esug.org has the slides of all three years.
+
+**Decision:** These three years get archive pages built from the Wayback Machine captures, with slides and Niall Ross's
+reports from archive.esug.org. The six papers of the 2003 academic track exist only on esug2003.esug.org, so their links
+point to the Wayback Machine's copies rather than to an esug.org page.
+
+**Reason:** These captures are the only surviving programs for these years.
+
 ## 2026-11-27: Archives of conferences before 2015 come from the esug.org Pier export
 
 **Context:** The old esug.org was a Pier wiki. An export of it (pages, wiki source, uploaded files and edit history,
@@ -11,8 +23,9 @@ every year.
 
 **Decision:** Archive pages for conferences before 2015 are built from that export, in the same `<year>.json` format as
 2015 onward, with archive.esug.org, Niall Ross's reports and the ESUG YouTube video descriptions filling gaps (see
-app/data/archive/SOURCES.md). Every year from 1993 to 2014 has an archive except 2001 to 2003, for which the export has no
-program. Their logos (or year tiles) on the Past Conferences page link to them, and every archived conference has a tile in the
+app/data/archive/SOURCES.md). The export has no program for 2001 to 2003; their archives come from the old static esug.org
+pages and the ESUG 2003 conference site, as captured by the Internet Archive's Wayback Machine (see the 2026-12-02 entry
+below). Their logos (or year tiles) on the Past Conferences page link to them, and every archived conference has a tile in the
 home page's Conference Archives section. Every archived conference has its own AI-generated hero image (see CREDITS.md).
 
 **Reason:** The export is the most complete source for these years.

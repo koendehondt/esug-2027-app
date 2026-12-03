@@ -749,7 +749,7 @@ All years before 2015 were built from the esug.org Pier export (`esug-pier-expor
   without a talk page.
 - Talk ids are unique across all years; a clash gets the year appended (e.g. `101-duca-welcome-esug-presentation-2013`).
 - Each year has its own AI-generated hero image, `/images/tiles/esugYYYY.jpg` (credited in CREDITS.md).
-- 2001, 2002 and 2003 have no archive: the Pier export has no program for them.
+- 2001, 2002 and 2003 are not in the Pier export; see their own sections below.
 
 ## 2014
 
@@ -824,6 +824,41 @@ awards section.
 Program: the printed booklet https://archive.esug.org/ESUG2004/Programmheft.pdf (the Pier page /Conferences/2004/Program
 has the same timetable). Abstracts: /Conferences/2004/Program/Talks. Friday had a technical track next to a teachers' day.
 There is no 2004 logo; the Past Conferences page shows a year tile.
+
+## 2001-2003
+
+The Pier export has no program for these years. They were built on 2026-12-02 from Wayback Machine
+(https://web.archive.org/) captures, with the same rules as the other years before 2015. Slides come from
+https://archive.esug.org/ESUG2001/, ESUG2002/ and ESUG2003/, and the reports from
+https://archive.esug.org/ReportsFromNiallRoss/. Every link was checked on 2026-12-02. The hero images are placeholders.
+
+### 2001
+
+Ninth ESUG Smalltalk Summer School, University of Essen, 28-31 August 2001, with Camp Smalltalk (25-27 August), the 1st
+Smalltalk Doctoral Symposium and the Squeak World Tour. Program: esug.org/summerschools/2001_Essen/programme-2001.html
+(capture of 2001-10-20). Track 1 is Track A, Track 2 Track B. No abstracts were published, so the talk pages have only a
+title. The "Essen Aftermath" page (aftermath-2001.html) lists the slides that are now on archive.esug.org/ESUG2001/.
+Peter van Rooijen's Flash demos (presentations/EnsuDemo/) are not linked.
+
+### 2002
+
+Tenth conference, Douai, 27-30 August 2002, with Camp Smalltalk (24-26 August). Program, abstracts and the invited
+speakers' bios: esug.org/summerschools/2002_Douai/program.htm (capture of 2002-10-20; the April capture is a
+placeholder). An "Audience" note becomes the abstract's last paragraph. Tuesday afternoon's Track B was the Open Source
+Day. Slides are matched to talks by file name; `ESUG2002.pdf` is Ernest Micklei's Terminal Widgets talk. Not linked,
+because they cannot be matched to a talk: `webservices.pdf`, `Lecture.pdf` and `xplegacy.pdf` (Niall Ross, Smalltalk
+Solutions 2002).
+
+### 2003
+
+11th conference, Hotel Golf, Bled, 25-29 August 2003. Program and abstracts: the conference site
+https://esug2003.esug.org/program.htm, read from its copy on the conference wiki
+(wiki.eranova.si/esug/EDIT/Program+Schedule, capture of 2005-02-10), which has the same timetable and text. The academic
+track (Monday afternoon, listed as Track B) comes from esug2003.esug.org/academic.htm. Its papers are linked in the Side
+Events section through their Wayback Machine copies. Ian Piumarta's title comes from the wiki's "Talk Notes And Slides"
+page, which also shows that `Bled.ppt` is Georg Heeg's .NET talk. The slides are in per-day folders on archive.esug.org,
+which do not always match the published timetable (OmniBase is in the Friday folder, Classboxes in Wednesday's). The
+timetable is kept as published. Not linked: `SqueakEsug2003.pdf` and `UMLX.ppt`, which match no scheduled talk.
 
 ## 1993-2000
 

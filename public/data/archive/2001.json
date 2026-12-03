@@ -1,0 +1,423 @@
+{
+  "year": 2001,
+  "city": "Essen",
+  "country": "Germany",
+  "heroImage": "/images/tiles/esug2001.jpg",
+  "report": {
+    "author": "Niall Ross",
+    "url": "https://archive.esug.org/ReportsFromNiallRoss/ESUG2001%20reportNfr.pdf"
+  },
+  "dayDates": ["2001-08-28", "2001-08-29", "2001-08-30", "2001-08-31"],
+  "program": [
+    {
+      "id": "day-1",
+      "label": "Tue 28",
+      "sessions": [
+        {
+          "time": "8:45 – 9:00",
+          "subject": "Welcome"
+        },
+        {
+          "time": "9:00 – 9:45",
+          "subject": "Test Driven Development (Track A)",
+          "talkId": "101-rooi-test-driven-development",
+          "speaker": "Peter van Rooijen"
+        },
+        {
+          "time": "9:00 – 9:45",
+          "subject": "Web-enabling Existing ObjectStudio Applications Using Cincom e-Business Platform (Track B)",
+          "talkId": "102-bany-web-enabling-existing-objectstudio-applications",
+          "speaker": "Michel Bany"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Liberating Objects from Language (Track A)",
+          "talkId": "103-gitt-liberating-objects-language",
+          "speaker": "Claus Gittinger"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Wompland (Track B)",
+          "talkId": "104-hint-wompland",
+          "speaker": "Jana Hintze"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "Liberating Objects from Language (part 2) (Track A)"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "How to do a sexy Squeak Demo! (Track B)",
+          "talkId": "105-duca-how-do-sexy-squeak-demo",
+          "speaker": "Stéphane Ducasse"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "Handheld Squeak (Track A)",
+          "talkId": "106-latt-handheld-squeak",
+          "speaker": "Craig Latta"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "Making Software Simpler (Track B)",
+          "talkId": "107-berr-making-software-simpler",
+          "speaker": "Andy Berry"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "VisualAge Smalltalk (SST) (tutorial) (Track A)",
+          "talkId": "108-weit-visualage-smalltalk-sst",
+          "speaker": "Mark Weitzel"
+        },
+        {
+          "time": "14:00 – 14:45",
+          "subject": "Pooh (Track B)",
+          "talkId": "109-laza-pooh",
+          "speaker": "Alexander Lazarevic"
+        },
+        {
+          "time": "14:45 – 15:30",
+          "subject": "Fractal Design and Development Techniques in Smalltalk (Track B)",
+          "talkId": "110-wull-fractal-design-development-techniques-smalltalk",
+          "speaker": "Alfred Wullschleger"
+        },
+        {
+          "time": "15:30 – 16:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "16:00 – 17:30",
+          "subject": "Web Services (tutorial) (Track A)",
+          "talkId": "111-weit-web-services",
+          "speaker": "Mark Weitzel"
+        },
+        {
+          "time": "16:00 – 16:45",
+          "subject": "Concrete Type Inference in Squeak (Track B)",
+          "talkId": "112-gara-concrete-type-inference-squeak",
+          "speaker": "Francisco Garau"
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Wed 29",
+      "sessions": [
+        {
+          "time": "9:00 – 10:30",
+          "subject": "SmallScript (tutorial) (Track A)",
+          "talkId": "201-simm-smallscript",
+          "speaker": "David Simmons"
+        },
+        {
+          "time": "9:00 – 9:45",
+          "subject": "A Flexible Configuration Tool Implemented in Squeak (Track B)",
+          "talkId": "202-kuck-flexible-configuration-tool-implemented-squeak",
+          "speaker": "Andreas Kuckartz"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Fractalizing a Dodecahedron (Track B)",
+          "talkId": "203-haid-fractalizing-dodecahedron",
+          "speaker": "Christian Haider"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 12:30",
+          "subject": "SmallScript (tutorial, part 2) (Track A)"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "Reverse Engineering with Smalltalk (Track B)",
+          "talkId": "204-pala-reverse-engineering-smalltalk",
+          "speaker": "Piotr Palacz"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "Composing Services (Track B)",
+          "talkId": "205-nano-composing-services",
+          "speaker": "Olivier Nano"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "From 14:00",
+          "subject": "Social event: Zeche Zollverein, then dinner at the Dampf-Bierbrauerei Borbeck"
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Thu 30",
+      "sessions": [
+        {
+          "time": "9:00 – 9:45",
+          "subject": "Lightweight Classifications (Track A)",
+          "talkId": "301-wuyt-lightweight-classifications",
+          "speaker": "Roel Wuyts"
+        },
+        {
+          "time": "9:00 – 9:45",
+          "subject": "VA Typing (Track B)",
+          "talkId": "302-vanw-va-typing",
+          "speaker": "Gilles Vanwormhoudt"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Ontological Knowledge (Track A)",
+          "talkId": "303-roch-ontological-knowledge",
+          "speaker": "Christophe Roche"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "CodeCrawler (Track B)",
+          "talkId": "304-lanz-codecrawler",
+          "speaker": "Michele Lanza"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "XML (Track A)",
+          "talkId": "305-gagn-xml",
+          "speaker": "Thomas Gagne"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "MagicKeys: Assigning Keybindings Graphically (Track B)",
+          "talkId": "306-wuyt-magickeys-assigning-keybindings-graphically",
+          "speaker": "Roel Wuyts"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "Knowledge Management in VW: K-Infinity (Track A)",
+          "talkId": "307-schu-knowledge-management-vw-k-infinity",
+          "speaker": "Jan Schümmer"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "Cosmocows Don't Mooh, They Squeak! (Track B)",
+          "talkId": "308-echt-cosmocows-don-t-mooh-they",
+          "speaker": "Mathieu van Echtelt"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 15:30",
+          "subject": "GC (tutorial) (Track A)",
+          "talkId": "309-mcin-gc",
+          "speaker": "John McIntosh"
+        },
+        {
+          "time": "14:00 – 17:30",
+          "subject": "1st Smalltalk Doctoral Symposium (Track B)"
+        },
+        {
+          "time": "15:30 – 16:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "16:00 – 17:30",
+          "subject": "GC (tutorial, part 2) (Track A)"
+        },
+        {
+          "time": "19:00 – 21:00",
+          "subject": "Cincom social event: boat trip on the Baldeneysee"
+        }
+      ]
+    },
+    {
+      "id": "day-4",
+      "label": "Fri 31",
+      "sessions": [
+        {
+          "time": "9:00 – 9:45",
+          "subject": "Porting VW Code to VW5i (Track A)",
+          "talkId": "401-heeg-porting-vw-code-vw5i",
+          "speaker": "Georg Heeg"
+        },
+        {
+          "time": "9:00 – 9:45",
+          "subject": "Tukan (Track B)",
+          "talkId": "402-schu-tukan",
+          "speaker": "Till Schümmer"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Smalltalk's Need of Operating-System Synchronization (Track A)",
+          "talkId": "403-less-smalltalk-s-need-operating-system",
+          "speaker": "Frank Lesser"
+        },
+        {
+          "time": "9:45 – 10:30",
+          "subject": "Producing Quality Code: Supporting the Process (Track B)",
+          "talkId": "404-hutc-producing-quality-code-supporting-process",
+          "speaker": "Greg Hutchinson"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 12:30",
+          "subject": "The Cincom Smalltalk e-Business Platform (Track A)",
+          "talkId": "405-knig-cincom-smalltalk-e-business-platform",
+          "speaker": "Alan Knight"
+        },
+        {
+          "time": "11:00 – 11:45",
+          "subject": "Modelling and Round-trip for Smalltalk using Simply Objects (Track B)",
+          "talkId": "406-pala-modelling-round-trip-smalltalk-using",
+          "speaker": "Piotr Palacz"
+        },
+        {
+          "time": "11:45 – 12:30",
+          "subject": "QSOUL/AOP: AOP using Logic Meta Programming in Squeak (Track B)",
+          "talkId": "407-bric-qsoul-aop-aop-using-logic",
+          "speaker": "Johan Brichau"
+        },
+        {
+          "time": "12:30 – 14:00",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:00 – 17:30",
+          "subject": "Free time for discussion and round-up"
+        }
+      ]
+    }
+  ],
+  "talks": {
+    "101-rooi-test-driven-development": {
+      "title": "Test Driven Development"
+    },
+    "102-bany-web-enabling-existing-objectstudio-applications": {
+      "title": "Web-enabling Existing ObjectStudio Applications Using Cincom e-Business Platform"
+    },
+    "103-gitt-liberating-objects-language": {
+      "title": "Liberating Objects from Language"
+    },
+    "104-hint-wompland": {
+      "title": "Wompland"
+    },
+    "105-duca-how-do-sexy-squeak-demo": {
+      "title": "How to do a sexy Squeak Demo!"
+    },
+    "106-latt-handheld-squeak": {
+      "title": "Handheld Squeak"
+    },
+    "107-berr-making-software-simpler": {
+      "title": "Making Software Simpler"
+    },
+    "108-weit-visualage-smalltalk-sst": {
+      "title": "VisualAge Smalltalk (SST)"
+    },
+    "109-laza-pooh": {
+      "title": "Pooh"
+    },
+    "110-wull-fractal-design-development-techniques-smalltalk": {
+      "title": "Fractal Design and Development Techniques in Smalltalk"
+    },
+    "111-weit-web-services": {
+      "title": "Web Services"
+    },
+    "112-gara-concrete-type-inference-squeak": {
+      "title": "Concrete Type Inference in Squeak"
+    },
+    "201-simm-smallscript": {
+      "title": "SmallScript"
+    },
+    "202-kuck-flexible-configuration-tool-implemented-squeak": {
+      "title": "A Flexible Configuration Tool Implemented in Squeak"
+    },
+    "203-haid-fractalizing-dodecahedron": {
+      "title": "Fractalizing a Dodecahedron"
+    },
+    "204-pala-reverse-engineering-smalltalk": {
+      "title": "Reverse Engineering with Smalltalk"
+    },
+    "205-nano-composing-services": {
+      "title": "Composing Services"
+    },
+    "301-wuyt-lightweight-classifications": {
+      "title": "Lightweight Classifications",
+      "presentationUrl": "https://archive.esug.org/ESUG2001/lightweightClassifications.pdf"
+    },
+    "302-vanw-va-typing": {
+      "title": "VA Typing"
+    },
+    "303-roch-ontological-knowledge": {
+      "title": "Ontological Knowledge"
+    },
+    "304-lanz-codecrawler": {
+      "title": "CodeCrawler"
+    },
+    "305-gagn-xml": {
+      "title": "XML"
+    },
+    "306-wuyt-magickeys-assigning-keybindings-graphically": {
+      "title": "MagicKeys: Assigning Keybindings Graphically",
+      "presentationUrl": "https://archive.esug.org/ESUG2001/MagicKeys.pdf"
+    },
+    "307-schu-knowledge-management-vw-k-infinity": {
+      "title": "Knowledge Management in VW: K-Infinity",
+      "presentationUrl": "https://archive.esug.org/ESUG2001/schuemmer.pdf"
+    },
+    "308-echt-cosmocows-don-t-mooh-they": {
+      "title": "Cosmocows Don't Mooh, They Squeak!"
+    },
+    "309-mcin-gc": {
+      "title": "GC"
+    },
+    "401-heeg-porting-vw-code-vw5i": {
+      "title": "Porting VW Code to VW5i"
+    },
+    "402-schu-tukan": {
+      "title": "Tukan"
+    },
+    "403-less-smalltalk-s-need-operating-system": {
+      "title": "Smalltalk's Need of Operating-System Synchronization"
+    },
+    "404-hutc-producing-quality-code-supporting-process": {
+      "title": "Producing Quality Code: Supporting the Process"
+    },
+    "405-knig-cincom-smalltalk-e-business-platform": {
+      "title": "The Cincom Smalltalk e-Business Platform"
+    },
+    "406-pala-modelling-round-trip-smalltalk-using": {
+      "title": "Modelling and Round-trip for Smalltalk using Simply Objects"
+    },
+    "407-bric-qsoul-aop-aop-using-logic": {
+      "title": "QSOUL/AOP: AOP using Logic Meta Programming in Squeak",
+      "presentationUrl": "https://archive.esug.org/ESUG2001/JohanBrichau-aop.pdf"
+    }
+  },
+  "sideEvents": [
+    {
+      "label": "Camp Smalltalk (25-27 August, and during the conference)"
+    },
+    {
+      "label": "1st Smalltalk Doctoral Symposium (Thursday afternoon)"
+    },
+    {
+      "label": "Squeak World Tour"
+    }
+  ]
+}

@@ -43,7 +43,8 @@ module('Unit | Service | archive', function (hooks) {
   });
 
   test('it resolves to null for a year without an archive', async function (assert) {
-    assert.strictEqual(await this.archive.loadYear(2001), null);
+    // There was no ESUG conference in 2020.
+    assert.strictEqual(await this.archive.loadYear(2020), null);
   });
 
   test('it finds the year of a talk', async function (assert) {

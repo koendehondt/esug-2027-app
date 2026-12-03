@@ -1,0 +1,821 @@
+{
+  "year": 2002,
+  "city": "Douai",
+  "country": "France",
+  "heroImage": "/images/tiles/esug2002.jpg",
+  "report": {
+    "author": "Niall Ross",
+    "url": "https://archive.esug.org/ReportsFromNiallRoss/ESUG%202002report-NiallRoss.pdf"
+  },
+  "dayDates": ["2002-08-27", "2002-08-28", "2002-08-29", "2002-08-30"],
+  "program": [
+    {
+      "id": "day-1",
+      "label": "Tue 27",
+      "sessions": [
+        {
+          "time": "9:00 – 10:30",
+          "subject": "You Can't Do That With Smalltalk! … Can You? Lessons From The Past – Challenges For The Future",
+          "talkId": "101-thom-you-can-t-do-that",
+          "speaker": "Dave Thomas"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 12:00",
+          "subject": "Talking to Users (Track A)",
+          "talkId": "102-berr-talking-users",
+          "speaker": "Andy Berry"
+        },
+        {
+          "time": "11:00 – 12:00",
+          "subject": "Smalltalk in Large-Scale Enterprise Architectures (Track B)",
+          "talkId": "103-mick-smalltalk-large-scale-enterprise-architectures",
+          "speaker": "Ernest Micklei, Rob Vens"
+        },
+        {
+          "time": "12:00 – 12:30",
+          "subject": "Fun with Lego Mindstorms (Track A)",
+          "talkId": "104-berg-fun-lego-mindstorms",
+          "speaker": "Alexandre Bergel"
+        },
+        {
+          "time": "12:00 – 12:30",
+          "subject": "New Model for Smalltalk: the Trait Model (Track B)",
+          "talkId": "105-scha-new-model-smalltalk-trait-model",
+          "speaker": "Nathanael Schärli"
+        },
+        {
+          "time": "12:30 – 14:30",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:30 – 15:30",
+          "subject": "RsSets: a Pattern for Fine Grained Access Control in Object Systems (Track A)",
+          "talkId": "106-wull-rssets-pattern-fine-grained-access",
+          "speaker": "Alfred Wullschleger"
+        },
+        {
+          "time": "14:30 – 15:30",
+          "subject": "GNU Smalltalk (Track B)",
+          "talkId": "107-bonz-gnu-smalltalk",
+          "speaker": "Paolo Bonzini"
+        },
+        {
+          "time": "15:30 – 16:30",
+          "subject": "Development of a Document-Management-System with VisualAge/Smalltalk Building a Windows-, Web- and WAP-Client (Track A)",
+          "talkId": "108-feld-development-document-management-system-visualage",
+          "speaker": "Marten Feldtmann"
+        },
+        {
+          "time": "15:30 – 16:30",
+          "subject": "The Squeak Demo (Track B)",
+          "talkId": "109-duca-squeak-demo",
+          "speaker": "Stéphane Ducasse"
+        },
+        {
+          "time": "16:30 – 17:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "17:00 – 18:00",
+          "subject": "Exposing Business Value with VisualWorks Web Services (Track A)",
+          "talkId": "110-blac-exposing-business-value-visualworks-web",
+          "speaker": "Kirk Blackburn"
+        },
+        {
+          "time": "17:00 – 18:00",
+          "subject": "Swiki Demo (Track B)",
+          "talkId": "111-said-swiki-demo",
+          "speaker": "Samir Saidani"
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Wed 28",
+      "sessions": [
+        {
+          "time": "9:00 – 10:30",
+          "subject": "Preparing for Pollock: the Future of the VisualWorks GUI",
+          "talkId": "201-shus-preparing-pollock-future-visualworks-gui",
+          "speaker": "Samuel Shuster"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 12:30",
+          "subject": "Preparing for Pollock (part 2)"
+        },
+        {
+          "time": "12:30 – 14:30",
+          "subject": "Lunch"
+        },
+        {
+          "time": "From 14:30",
+          "subject": "Social event: trip to Lille"
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Thu 29",
+      "sessions": [
+        {
+          "time": "9:00 – 10:00",
+          "subject": "From C(VS) to Shining C(D): Optimizing the Delivery Process (Track A)",
+          "talkId": "301-pelr-c-vs-shining-c-d",
+          "speaker": "Joseph Pelrine"
+        },
+        {
+          "time": "9:00 – 10:00",
+          "subject": "Portable Smalltalk Format (Track B)",
+          "talkId": "302-rooi-portable-smalltalk-format",
+          "speaker": "Peter van Rooijen"
+        },
+        {
+          "time": "10:00 – 10:30",
+          "subject": "Seaside",
+          "talkId": "303-reng-seaside",
+          "speaker": "Lukas Renggli, Adrian Lienhard"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "StarBrowser: Classification in Action",
+          "talkId": "304-wuyt-starbrowser-classification-action",
+          "speaker": "Roel Wuyts"
+        },
+        {
+          "time": "12:30 – 14:30",
+          "subject": "Lunch"
+        },
+        {
+          "time": "14:30 – 15:30",
+          "subject": "AOP in Smalltalk (Track A)",
+          "talkId": "305-gybe-aop-smalltalk",
+          "speaker": "Kris Gybels, Robert Hirschfeld"
+        },
+        {
+          "time": "14:30 – 15:30",
+          "subject": "VisualAge Web Services (Track B)",
+          "talkId": "306-dixo-visualage-web-services",
+          "speaker": "Alison Dixon"
+        },
+        {
+          "time": "15:30 – 16:30",
+          "subject": "MetaclassTalk",
+          "talkId": "307-bour-metaclasstalk",
+          "speaker": "Noury Bouraqadi"
+        },
+        {
+          "time": "16:30 – 17:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "17:00 – 18:00",
+          "subject": "Terminal Widgets on Objects (Track A)",
+          "talkId": "308-mick-terminal-widgets-objects",
+          "speaker": "Ernest Micklei"
+        },
+        {
+          "time": "17:00 – 18:00",
+          "subject": "Education Symposium (Track B)"
+        }
+      ]
+    },
+    {
+      "id": "day-4",
+      "label": "Fri 30",
+      "sessions": [
+        {
+          "time": "9:00 – 10:30",
+          "subject": "SmallScript for AOS & .NET: Evolution and Advancement of the Classic Smalltalk Language and Runtime Architecture",
+          "talkId": "401-simm-smallscript-aos-net-evolution-advancement",
+          "speaker": "David Simmons"
+        },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "Coffee break"
+        },
+        {
+          "time": "11:00 – 11:30",
+          "subject": "German Language in 7000000 Shared Objects (Track A)",
+          "talkId": "402-schu-german-language-7000000-shared-objects",
+          "speaker": "Jan Schümmer"
+        },
+        {
+          "time": "11:00 – 11:30",
+          "subject": "F-Script: Smalltalk Scripting for Mac OS X (Track B)",
+          "talkId": "403-moug-f-script-smalltalk-scripting-mac",
+          "speaker": "Philippe Mougin"
+        },
+        {
+          "time": "11:30 – 12:30",
+          "subject": "Using Cassowary for Scheduling Verification of Components",
+          "talkId": "404-wuyt-using-cassowary-scheduling-verification-components",
+          "speaker": "Roel Wuyts"
+        },
+        {
+          "time": "13:00 – 14:30",
+          "subject": "Lunch"
+        }
+      ]
+    }
+  ],
+  "talks": {
+    "101-thom-you-can-t-do-that": {
+      "title": "You Can't Do That With Smalltalk! … Can You? Lessons From The Past – Challenges For The Future",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk I provide a personal perspective on the evolution of commercial Smalltalk as it escaped from the Parc to the Street. The papers and dialog I see today in the Smalltalk community, and especially the Squeak communities are very much reminiscent of the excitement we felt as researchers and developers in the early 80s. Our challenge then was to be able to keep using Smalltalk in research or commercial development outside our tiny community."
+          }
+        ],
+        [
+          {
+            "text": "In the early 80s we had very limited access to the technology and the implementations lacked the features and performance needed for any kind of serious industrial or research use. Indeed many of us lacked the hardware to even use the technology in a serious application."
+          }
+        ],
+        [
+          {
+            "text": "We examine the technical and business contributions that both enabled and hindered the development of a vibrant commercial and educational Smalltalk industry in the early 90s. We show that by stepping up to and addressing several external challenges the Smalltalk market was created and flourished."
+          }
+        ],
+        [
+          {
+            "text": "We briefly discuss the Smalltalk commercial inertia, language entropy and developer arrogance that allowed it in part to be eclipsed by other technologies rather than evolve to meet the needs of web and open source communities. We advocate for constantly evolution of Smalltalk, rather than the preservation Smalltalk as an interesting software artifact for every trapped in its own self-image. There are many exciting things happening outside Smalltalk that we need to bring into our world, and some old baggage we need to throw out."
+          }
+        ],
+        [
+          {
+            "text": "We challenge future Smalltalk advocates to address the needs of the external developer community to enable the wider spread use of Smalltalk. Unless the needs of the broader development community are met Smalltalkers will remain in their cloisters preaching to each other rather than saving developers from middleware hell."
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Dave Thomas is a popular keynote speaker and a recognized international expert in: software engineering; virtual machines; object technology; embedded systems and end-user programming. Dave is best known to the Smalltalk community as the founder of Object Technology International (OTI) developers of Envy/Developer a unique CM environment for object oriented development; virtual machines (Smalltalk/Vmac and Envy/Smalltalk) and IDEs for IBM VisualAge for Smalltalk; for Java; Micro Edition for Embedded Systems and Eclipse. In recognition of his contributions to object technology Dave was elected to the IBM Academy."
+          }
+        ],
+        [
+          {
+            "text": "He is currently CEO of Bedarra Corporation, which he founded in 1998. Bedarra provides assistance to new ventures both in new and existing companies as well as R&D and competitive analysis. Bedarra focuses on the transfer of research from the lab to commercial success. Bedarra has assisted more than 30 companies in Australia, Canada, the US and Europe. Bedarra is currently focused on: eLearning; Next Generation Application Development; Agile Software Development and Pervasive Computing."
+          }
+        ],
+        [
+          {
+            "text": "Dave was recently appointed a founding Director in Agile Alliance, which promotes fast user, focused software development. He is on the editorial board of the new online Journal of Object Technology (JOT) and a columnist in Otland. Dave is an adjunct research professor at Carleton University and the University of Queensland in Brisbane Australia where he works with the DSTC research lab."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/ESUG_Lessons.DaveThomas.pdf"
+    },
+    "102-berr-talking-users": {
+      "title": "Talking to Users",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This talk will explore how we communicate with the users of the systems we develop. It will cover:"
+          }
+        ],
+        [
+          {
+            "text": "- Identifying who the users are - and the differences between users (those who will use the system) and clients (who pay for or commission the system)"
+          }
+        ],
+        [
+          {
+            "text": "- Identifying what's important to the users - their aims - and resolving differences between different users and the clients"
+          }
+        ],
+        [
+          {
+            "text": "- Learning the language of your users"
+          }
+        ],
+        [
+          {
+            "text": "- Documenting what's important. In particular, we'll consider the purpose of this documentation"
+          }
+        ],
+        [
+          {
+            "text": "- Using techniques (such as Extreme Programming) for ensuring that systems meet the aims of their users"
+          }
+        ],
+        [
+          {
+            "text": "- Dealing with changes during development. Learning how to say 'No' politely but firmly"
+          }
+        ],
+        [
+          {
+            "text": "- Developing and delivering training for users"
+          }
+        ],
+        [
+          {
+            "text": "- Ensuring that support needs can be met. The role of documentation will be emphasised."
+          }
+        ],
+        [
+          {
+            "text": "The talk will include 'experience', 'brainstorm' and 'snowball' sessions so as to maximise the input from the audience. Such input will be captured and will be available on the Web after the talk."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/Talking_to_Users_04.pdf"
+    },
+    "103-mick-smalltalk-large-scale-enterprise-architectures": {
+      "title": "Smalltalk in Large-Scale Enterprise Architectures",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This talk will make a bold attempt to position Smalltalk in large-scale enterprise architectures. Large, mission-critical projects are increasingly done with J2EE technology and the accompanying architectures: web-enabled, three-tier (or more). Of the emerging architectures for this class of applications, one seems to be particularly attractive to position Smalltalk, cooperating closely with the J2EE world instead of competing with it. The talk will explain what this architecture is, called business-centred service architectures. Closely related to the emerging MDA standard from OMG (see "
+          },
+          {
+            "text": "http://www.omg.org/mda",
+            "url": "http://www.omg.org/mda"
+          },
+          {
+            "text": " ) this architecture is even based on industry standards. The talk is based on actual projects successfully done by the presenters in industry using this architecture, and will outline success factors, problems, and possible solutions. Although the actual projects were not done with Smalltalk we will argue the business case for this. And maybe by the time the presentation is given we will have succeeded in convincing a customer to use Smalltalk in the way we will outline here!"
+          }
+        ],
+        [
+          {
+            "text": "Audience: This talk does not assume extensive technical Smalltalk expertise. We will focus on architectural concerns."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/Smalltalk_in_Large-Scale_Enterprise_Architectures.pdf"
+    },
+    "104-berg-fun-lego-mindstorms": {
+      "title": "Fun with Lego Mindstorms",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Robotic courses in universities lately are switching from expensive custom-build material to the Lego Mindstorms kit. This kit lets users build robots that are composed of motors and sensors (such as touch and light sensors). The behaviour of these robots is defined on a desktop computer using a straightforward visual programming language, and is then downloaded to the robot's brain (the RCX computer)."
+          }
+        ],
+        [
+          {
+            "text": "We are using the multimedia Smalltalk environment Squeak to program a Lego Mindstorm robot. The idea is to replace the visual programming language provided with Mindstorms by one that is based on Morphic (the graphical library of Squeak). More specifically, we define a behavior for a morph, composed by a set of elementary operations. Then we use some compilation processes to perform a mapping of this behavior for the RCX. In our talk we introduce the basic concepts of our language, and then demo it live."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/slego.pdf"
+    },
+    "105-scha-new-model-smalltalk-trait-model": {
+      "title": "New Model for Smalltalk: the Trait Model"
+    },
+    "106-wull-rssets-pattern-fine-grained-access": {
+      "title": "RsSets: a Pattern for Fine Grained Access Control in Object Systems",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "I present the details of the so-called RsSet-Pattern, that has been developed and implemented by Markus Rips and myself. To control access to arbitrary objects in a system it is reasonable, to construct a building block, that can be used for access protection for any aspect of the system. To achieve very high flexibility in parallel to a easily memorable protection logic for each aspect, we have introduced two basic concepts for RsSets:"
+          }
+        ],
+        [
+          {
+            "text": "- Access is controlled by restrictions. If a restriction is defined, only a user fulfilling the restriction is granted the corresponding access. Each RsSet instance defines 5 restriction types: read, modify, delete, insert and rsModification. The first three mean what one expects from them. The insert-type is used to describe restrictions for \"extending an object in a tree\", as explained in (2). rsModification is used to define restrictions to modify the RsSet itself, it is an application of rsSets by themselves."
+          }
+        ],
+        [
+          {
+            "text": "- Each RsSet is part of a tree of RsSets. The tree is defined by the developer according to the protection requirements of the system. In these trees parent-RsSets can define restrictions for all undefined restriction types in the child-RsSets, very similar to the message lookup in the Smalltalk class hierarchy. The insert-type is intended to be used within these parent relationships to control the creation of subtrees. This allows to define very powerful defaults for restricting access to any objects."
+          }
+        ],
+        [
+          {
+            "text": "Using the two concepts, we have achieved easily maintainable access control in a large application for a high number of very different objects. The maintenance is fully done by the users. The talk presents details of the pattern and explicit coding examples."
+          }
+        ],
+        [
+          {
+            "text": "Audience: The talk is technical. The audience is expected to have at least some level of experience in developing Smalltalk code."
+          }
+        ]
+      ]
+    },
+    "107-bonz-gnu-smalltalk": {
+      "title": "GNU Smalltalk",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This talk will present version 2.0 of GNU Smalltalk. GNU Smalltalk provides alternative courses to write Smalltalk code, from the traditional browser environment, to an imperative programming style based on file-ins, with the advantage of being able to work in a leaner environment and to combine many different tools. Version 2.0, released last June, added many features to earlier versions of GNU Smalltalk which ease the development of more complex applications, including support for commonly used Internet protocols, broad usage of namespaces, and a Virtual File System layer. All these features will be demonstrated 'live', and future directions for the development of the system will be presented."
+          }
+        ],
+        [
+          {
+            "text": "Audience: This talk does not assume extensive technical Smalltalk expertise."
+          }
+        ]
+      ]
+    },
+    "108-feld-development-document-management-system-visualage": {
+      "title": "Development of a Document-Management-System with VisualAge/Smalltalk Building a Windows-, Web- and WAP-Client",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk I want to show the development of an DMS-system over the last 5 years. The talk will show the early beginning of the project, the decisions what tools to use, the experience when developing the software system and the actual state of the product. I want to talk about the role of Smalltalk, the role of other technical components (e.g. RDBMS, Python, Rational Rose) and the problems we had with Smalltalk in general and VisualAge in specific and all the other errors we have made."
+          }
+        ]
+      ]
+    },
+    "109-duca-squeak-demo": {
+      "title": "The Squeak Demo"
+    },
+    "110-blac-exposing-business-value-visualworks-web": {
+      "title": "Exposing Business Value with VisualWorks Web Services",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This experience report shows how Web Services were developed and deployed using native SOAP and WSDL support now available in VisualWorks Smalltalk.This work is important as it demonstrates how existing, mission-critical Smalltalk applications can now be opened up to provide services to SOAP and XML-based applications. Presented are learnings that derive from deploying both Trouble Ticket and Generic Database Query Web Services. An architecture is presented showing how to create and integrate a VisualWorks 7 (VW7) SOAP broker and a VW7 Distributed Smalltalk CORBA broker, providing a gateway allowing SOAP/XML clients to access functionality previously exposed via CORBA or thick client VisualWorks 3.1 applications. One of the challenges of this effort was the creation of Web Service Description Language (WSDL) documents from CORBA IDL. Tools do exist to generate WSDL from IDL. Getting the WSDL correct, however, can take a lot of work. Practitioners who want to integrate existing CORBA applications with Smalltalk SOAP servers will gain many insights from this presentation. Like IDL, WSDL provides the language neutral specification for classes, method signatures, and type information required for creating object bindings and performing object marshalling. Examples are presented showing how WSDL corresponds to IDL and how WSDL documents define schema and operations to create and marshal Smalltalk objects. Also presented are examples of SOAP to CORBA message protocols. This work demonstrates that the promise of Web Services as a technology for integrating heterogeneous languages and applications is becoming real. It is argued that with native support for Web Services in VisualWorks Smalltalk, many of arguments that limited its viability in Web-based software architectures are eliminated."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/ExposingFinal.pdf"
+    },
+    "111-said-swiki-demo": {
+      "title": "Swiki Demo"
+    },
+    "201-shus-preparing-pollock-future-visualworks-gui": {
+      "title": "Preparing for Pollock: the Future of the VisualWorks GUI",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This will be a presentation of the new and evolving GUI framework for VisualWorks. We will present the philosophy and goals of the new framework, tools that the new framework will provide, as well as instructions on how to prepare existing VisualWorks applications for Pollock. We will demonstrate the ease of creating and adding new widgets to the framework by actually creating a new widget during the presentation."
+          }
+        ],
+        [
+          {
+            "text": "We will also present the Trigger Event system, and how the existing \"Model\" hierarchy is affected by this system. Since the new GUI Framework uses this system extensively, and VisualWorks 7 has full support for this system, we will present how existing code can be made easy to adapt to Pollock. We will also present the future \"Multi-Process\" GUI frameworks, and the effects it will have on existing add on widgets. We will present the new Drag-Drop framework, and discuss how it interacts with the Trigger Event system."
+          }
+        ],
+        [
+          {
+            "text": "As part of the presentation, we will present and discuss Pollock conversion tools, as well as how to create code with the current frameworks that will ease the transition to Pollock."
+          }
+        ],
+        [
+          {
+            "text": "Finally, we will open the floor to discuss the Pollock framework and any community concerns and suggestions."
+          }
+        ],
+        [
+          {
+            "text": "Audience: Attendees should have a basic frustration with the current VisualWorks GUI Framework. Newbie Smalltalkers might get totally lost early, but if they have experience with GUI Frameworks, they might find the future directions useful."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/PreparingForPollock.pdf"
+    },
+    "301-pelr-c-vs-shining-c-d": {
+      "title": "From C(VS) to Shining C(D): Optimizing the Delivery Process",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "So, your code runs and passes the tests. What now? The development process doesn't end here. In this talk, we'll discuss ways to streamline the delivery and deployment process, and take a look at tools to help us do it. The presentation will be interspersed with various and sundry thoughts about the state of the software industry..."
+          }
+        ]
+      ]
+    },
+    "302-rooi-portable-smalltalk-format": {
+      "title": "Portable Smalltalk Format",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "We will:"
+          }
+        ],
+        [
+          {
+            "text": "- take an application in VW"
+          }
+        ],
+        [
+          {
+            "text": "- generate a pepe archive from that application"
+          }
+        ],
+        [
+          {
+            "text": "- browse that archive in VW in the (portable) pepe archive browser"
+          }
+        ],
+        [
+          {
+            "text": "- write that archive out to a pepe file"
+          }
+        ],
+        [
+          {
+            "text": "- import the file into VA, generating a pepe archive there"
+          }
+        ],
+        [
+          {
+            "text": "- browse the archive in VA in the pepe archive browser"
+          }
+        ],
+        [
+          {
+            "text": "- install and run the application in VA."
+          }
+        ],
+        [
+          {
+            "text": "That should fit nicely in 30 minutes, I would think. I hope to promote enthusiasm for cross-dialect cooperation and exchange."
+          }
+        ]
+      ]
+    },
+    "303-reng-seaside": {
+      "title": "Seaside",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Seaside is a component based framework to easily create dynamic web-applications with Squeak. Entire applications can be embedded as subcomponents and it comes with goodies like web-based inspector, profiler and configuration tools. Seaside provides a complete separation of html and logic. In this talk we will introduce you to Seaside and demonstrate some examples. Further we will show how pages can be called like subroutines and return values to their caller, what you could use to create question and answer games. Seaside will also be compared to Zope, another tool to manage dynamic web-content."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/Seaside_ESUG.pdf"
+    },
+    "304-wuyt-starbrowser-classification-action": {
+      "title": "StarBrowser: Classification in Action",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "This talk presents and demos the StarBrowser, a highly extensible browser centred on managing 'items' (classes, methods, objects, method senders,...) in 'classifications' (groups of items). The basic idea of the browser is to use classifications to group items you are working on, and to make it easy to manipulate these groups. For example, when working on an implementation that uses a singleton pattern you can make a classification consisting of the classes in the package you are working on, some key methods, and the actual singleton instance. This classification then captures your current working context. All the items in that classification are edited with user-definable editors (such as the refactoring browser, inspector, or your personal browser). The classification then acts as a context for operations such as senders and implementors, and for operations between classifications (for example taking unions and subtractions). In this talk we'll briefly introduce the core concepts and then do an extensive demo where we use the browser to build a classification, and show how easy it is to integrate tools in the browser. We'll show this by integrating a method history applications (that tracks where you have been), an editing history (that tracks system wide changes to methods) and some other tools."
+          }
+        ]
+      ]
+    },
+    "305-gybe-aop-smalltalk": {
+      "title": "AOP in Smalltalk",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "AspectS and Andrew are two efforts to extend Squeak Smalltalk with an AspectJ-like Aspect-Oriented Programming system. The goal of Aspect-Oriented Programming is to improve separation of concerns in programs by providing new languages to express concerns in and/or new composition mechanisms to combine concerns. In AspectJ-like systems the latter is done by reversing the messaging relationship between objects: aspects are special objects that instead of being sent messages explicitly by other objects make sure they get implicitly invoked at certain points in the execution flow of a program, called joinpoints. AspectS adds a framework to Smalltalk for specifying aspects where aspects can use Smalltalk's meta constructs to describe their joinpoints. Andrew on the other hand extends Smalltalk with a new sub-language based on logic programming to describe the joinpoints in. Both systems will be shown and compared in the presentation."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/aopst_esug_2002.pdf"
+    },
+    "306-dixo-visualage-web-services": {
+      "title": "VisualAge Web Services"
+    },
+    "307-bour-metaclasstalk": {
+      "title": "MetaclassTalk",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk, I will present MetaclassTalk a reflective extension of Smalltalk that provides programmers with a protocol to control objects structure (memory allocation and access to instance variables) and behaviour (message sends and receptions and method lookup and application). The aim of MetaclassTalk is to ease experiments of new Smalltalk extensions and concepts. Changing the inheritance strategy is an example of such an extension. One can introduce multiple inheritance or mixin based inheritance... An other interesting use of MetaclassTalk is extending Smalltalk with concepts of Aspect-Oriented Programming. The provided reflective facilities allow capturing cross-cutting concerns (or aspects) such as distribution, or concurrency. Yet another example of MetaclassTalk use is dynamic adaptability. Program execution can be evolved during run-time in order to optimize the use of the available resources and to take into account evolutions than can happen randomly (e.g. machine load, network bandwidth reduction, ...). The talk will be organized as following. First, I'll present and motivate the need for reflection. Next, I'll present core MetaclassTalk. Then, I'll describe some applications. The talk will be ended by an overview of open issues and future work."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/metaclasstalk.nourybouraqadi.esug2002.pdf"
+    },
+    "308-mick-terminal-widgets-objects": {
+      "title": "Terminal Widgets on Objects",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "The idea is to have a widget framework that combines the speed of Terminal mouse less user interactions and the power of having an object model behind it. It was motivated by two observations:"
+          }
+        ],
+        [
+          {
+            "text": "- Traditional \"green\" applications on terminals look ancient but are a joy to work with if you want to interact fast (and you know what all the codes and cryptic commands do ...)"
+          }
+        ],
+        [
+          {
+            "text": "- Recently a growing number of end-users suffer from RSI (Repetitive Strain Injury) which is a physical nerve disease that can be caused by frequent mouse operations when working with graphical applications."
+          }
+        ],
+        [
+          {
+            "text": "I am experimenting with a new widget framework which can be used to build terminal-like graphics applications. The technical challenge is to have a fast implementation but also have an elegant and simple structure. The conceptual challenge is to identify its usefulness and suitability. Some features/requirement/goals I am working on are:"
+          }
+        ],
+        [
+          {
+            "text": "- Single window terminal app (screen switching), Multiple window terminal app"
+          }
+        ],
+        [
+          {
+            "text": "- Mixed widget window (\"native\" widgets inside terminal app)"
+          }
+        ],
+        [
+          {
+            "text": "- Mixed widget window (terminal widgets inside \"native\" app)"
+          }
+        ],
+        [
+          {
+            "text": "- Full control of character-level appearance, XML based screen description"
+          }
+        ],
+        [
+          {
+            "text": "- ValueModel based (really like the VW adaptors)"
+          }
+        ],
+        [
+          {
+            "text": "Some example applications I am working on are:"
+          }
+        ],
+        [
+          {
+            "text": "- Yet Another Smalltalk Browser"
+          }
+        ],
+        [
+          {
+            "text": "- Yet Another File Browser"
+          }
+        ],
+        [
+          {
+            "text": "- Active Object Directory"
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/ESUG2002.pdf"
+    },
+    "401-simm-smallscript-aos-net-evolution-advancement": {
+      "title": "SmallScript for AOS & .NET: Evolution and Advancement of the Classic Smalltalk Language and Runtime Architecture",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this 1.5 hour talk, we will illustrate key characteristics of the SmallScript language system and its Smalltalk and VBScript implementation for both its native AOS runtime, and the .NET runtime."
+          }
+        ],
+        [
+          {
+            "text": "We will discuss various categories of mainstream engineering problems and explore the characteristics required to support use of a language or toolset for commercial, non-commercial and academic work in development of solutions that are compatible and integratable with popular, mainstream technologies and requirements."
+          }
+        ],
+        [
+          {
+            "text": "As we explore characteristics and features, we will focus on capabilities in the language system and the runtime architecture of SmallScript that enable it to provide a Smalltalk Creole that has the potential to achieve acceptance for adoption and integration with mainstream solutions by going places where classic Smalltalk has not been suitable or widely accepted for compositing integrated solutions."
+          }
+        ],
+        [
+          {
+            "text": "Throughout the talk we will examine SmallScript facilities and explore the question of what it means to be a suitable language or appropriate toolset facility for solution modelling and implementation. We will discuss how SmallScript’s new features for Smalltalk and its declarative extension layer offers new or expanded options for design techniques and patterns within Smalltalk. We will discuss the significance of extensible metadata and annotations, type systems, interfaces, namespaces, integration and interop with other language modules and execution/module technologies, standards and deployment/packaging mechanisms."
+          }
+        ],
+        [
+          {
+            "text": "Finally, we will strive to examine the weave of today’s tapestry of evolution in software engineering. In so doing, we will ponder the questions:"
+          }
+        ],
+        [
+          {
+            "text": "- In its evolution of Smalltalk, what challenges does SmallScript address and what new capabilities does it provide for the continuously evolving system requirements of scaling object technologies -- classes and frameworks to components and distributed systems composed from a range that spans scripting to adaptive distributed systems of complex multi-module libraries?"
+          }
+        ],
+        [
+          {
+            "text": "- Can Smalltalk’s simple uniform mechanisms be scaled for modularized composition of today’s complex software systems and semantic models for interop, and is SmallScript a successful effort in this direction?"
+          }
+        ]
+      ],
+      "bioParagraphs": [
+        [
+          {
+            "text": "Since 1989, David Simmons has served in a technical capacity as CTO and lead architect in the design and implementation of state of the art dynamic language virtual machines, object systems, repositories, and corresponding Smalltalk and scripting language compilers, tools, applications and frameworks. Much of that MacOS, Linux, and Win32 work was focused on the development of technology solutions for agent based architectures and related applications in settop boxes and multimedia title authoring and deployment systems in collaboration with Apple and IBM."
+          }
+        ],
+        [
+          {
+            "text": "In earlier years, he worked as a researcher at the University of Maryland’s NSF System Research Center on distributed engineering and networking systems. Prior to that, he worked for many years in the Scientific Computing Division of the Federal Government's National Institute of Science and Technology on a diverse set of projects that ranged from the development of real-time hardware and software to language interpreters and operating system internals."
+          }
+        ],
+        [
+          {
+            "text": "In 1999, David spun off on his own and while working on numerous related consulting projects, began SmallScript Corp. The SmallScript project goal was a “from scratch” effort to start over and redesign Smalltalk from the ground up for mainstream acceptance and integration, and in so doing develop a next generation of dynamic and scripting language runtime architecture building on the experiences of prior work."
+          }
+        ],
+        [
+          {
+            "text": "That led to collaboration, beginning in the fall of 1999, with Microsoft on the development of the SmallScript dialect of Smalltalk and other scripting languages for Microsoft's .NET platform. The initial SmallScript on .NET version was demonstrated at the Microsoft PDC in the fall of 2000. A launch of the technology preview of the SmallScript system on its own AOS runtime began in the fall of 2001. The general release of the .NET and native AOS versions are anticipated in the fall of 2002."
+          }
+        ],
+        [
+          {
+            "text": "Mr. Simmons served as an active member of both the ANSI X3J20 Smalltalk standards group, and the LI18NUX Linux internationalization standards body. He is a frequent commentator on comp.lang.smalltalk and other related newsgroups. He has been a public speaker, advisor, author, and presenter on software trends and technology over the years in numerous public venues including conferences, tradeshows, magazines, and television. He is well known within the Smalltalk vendor and implementer community for pioneering many advances in Smalltalk and its language."
+          }
+        ]
+      ]
+    },
+    "402-schu-german-language-7000000-shared-objects": {
+      "title": "German Language in 7000000 Shared Objects",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "In this talk I will present a knowledge management project we are doing for the largest German dictionary publisher (BI/Duden). They will use a tailored version of our knowledge management system 'K-Infinity' (c.f. last year's presentation at ESUG) as their production environment for publishing Dictionaries."
+          }
+        ],
+        [
+          {
+            "text": "I will show the application itself, and I will talk about what we did to scale up our product by a factor > 10 to handle the large amount of data."
+          }
+        ],
+        [
+          {
+            "text": "The application is based on the COAST shared application framework. Therefore, I will also drop a few words about the latest COAST version that will be shipped on the VW7 cd."
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/German-In-7000000-Objects.pdf"
+    },
+    "403-moug-f-script-smalltalk-scripting-mac": {
+      "title": "F-Script: Smalltalk Scripting for Mac OS X",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "F-Script is a new open source Smalltalk dialect that is integrated with the Mac OS X native object model (i.e. Cocoa). Aimed at scripting and end-user interaction, F-Script introduces several language improvement, including high level object query capacities based on a new messaging model and the support for array programming techniques. This session will include:"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script introduction"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script object model"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script high-level object manipulation features"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script and Mac OS X"
+          }
+        ],
+        [
+          {
+            "text": "A demo of the F-Script graphical environment may be given which will include:"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script interactive environment (scripting environment, object browser etc.)"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script integration with Mac OS X development tools"
+          }
+        ],
+        [
+          {
+            "text": "- F-Script Anywhere: dynamically taking control of running Mac OS X applications with F-Script"
+          }
+        ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG2002/fscript_esug2002.pdf"
+    },
+    "404-wuyt-using-cassowary-scheduling-verification-components": {
+      "title": "Using Cassowary for Scheduling Verification of Components",
+      "abstractParagraphs": [
+        [
+          {
+            "text": "Component-based software development is becoming mainstream for conventional applications. PECOS is a collaborative project between industrial and research partners that seeks to enable component-based technology for a class of embedded devices known as \"Field Devices\". For these field devices, we developed a component model that captures a range of non-functional properties and constraints, can be mapped to Petri nets for verification and is used to generate Java and C++ code. In the context of this project, we experimented with using the incremental numerical constraint solver Cassowary in Squeak to do verification of schedules. This talk introduces the context of Pecos and the component model that was developed, then shows Cassowary, and finally shows the experiments we performed using Cassowary."
+          }
+        ]
+      ]
+    }
+  },
+  "sideEvents": [
+    {
+      "label": "Camp Smalltalk (24-26 August)"
+    },
+    {
+      "label": "Open Source Day (Tuesday afternoon, Track B)"
+    },
+    {
+      "label": "Education Symposium (Thursday)"
+    }
+  ]
+}

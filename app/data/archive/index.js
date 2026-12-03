@@ -162,6 +162,25 @@ export const archiveYears = [
     heroImage: '/images/tiles/esug2004.jpg',
   },
   {
+    year: 2003,
+    city: 'Bled',
+    country: 'Slovenia',
+    heroImage: '/images/tiles/esug2003.jpg',
+    logoImage: '/images/conference-logos/esug-2003.png',
+  },
+  {
+    year: 2002,
+    city: 'Douai',
+    country: 'France',
+    heroImage: '/images/tiles/esug2002.jpg',
+  },
+  {
+    year: 2001,
+    city: 'Essen',
+    country: 'Germany',
+    heroImage: '/images/tiles/esug2001.jpg',
+  },
+  {
     year: 2000,
     city: 'Southampton',
     country: 'UK',

@@ -42,6 +42,9 @@ doesn't need network access to display them). Original sources:
 | ESUG 2006 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2005 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2004 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2003 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2002 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
+| ESUG 2001 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 2000 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 1999 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
 | ESUG 1998 Archive       | AI-generated (ChatGPT), provided by Koen                                   |
