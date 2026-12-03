@@ -3,6 +3,10 @@
   "city": "Gent",
   "country": "Belgium",
   "heroImage": "/images/tiles/esug1999.jpg",
+  "report": {
+    "author": "Niall Ross",
+    "url": "https://archive.esug.org/ReportsFromNiallRoss/ESUG1999%20reportNfr.pdf"
+  },
   "dayDates": ["1999-08-30", "1999-08-31", "1999-09-01", "1999-09-02", "1999-09-03"],
   "program": [
     {
@@ -265,10 +269,25 @@
       "abstractParagraphs": [
         [
           {
-            "text": "Numerical data analysis seems largely ignored by most Smalltalkers. It turns out, however, that implementing numerical method in Smalltalk is very easy because of the large potential for mathematical objects to be mapped into computer objects. In this talk, we shall present a general framework for computation by successive approximations. Then, we shall present numerous examples of concrete implementation of this framework: zero finding, integration, finding the eigen values of a matrix, least-square fit. As a side exercise, we shall study vector and matrix operations and show how to implement matrix LUP decomposition (to solve linear systems of equations and invert a matrix). Author: Didier Besset has a Ph.D. in experimental high-energy physics. Since 1987, he has been using Smalltalk to develop large applications using statistical analysis of data as a basis for decision support. He now is working as an independent consultant. You can download the presentation and example code (in pdf) ."
+            "text": "Numerical data analysis seems largely ignored by most Smalltalkers. It turns out, however, that implementing numerical method in Smalltalk is very easy because of the large potential for mathematical objects to be mapped into computer objects. In this talk, we shall present a general framework for computation by successive approximations. Then, we shall present numerous examples of concrete implementation of this framework: zero finding, integration, finding the eigen values of a matrix, least-square fit. As a side exercise, we shall study vector and matrix operations and show how to implement matrix LUP decomposition (to solve linear systems of equations and invert a matrix). Author: Didier Besset has a Ph.D. in experimental high-energy physics. Since 1987, he has been using Smalltalk to develop large applications using statistical analysis of data as a basis for decision support. He now is working as an independent consultant. You can download the "
+          },
+          {
+            "text": "presentation",
+            "url": "https://archive.esug.org/ESUG1999/NumericalMethods/Numerical%20methods_web.pdf"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "example code",
+            "url": "https://archive.esug.org/ESUG1999/NumericalMethods/Listings%20for%20Numerical%20Methods%20talk.pdf"
+          },
+          {
+            "text": " (in pdf)."
           }
         ]
-      ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG1999/NumericalMethods/Numerical%20methods_web.pdf"
     },
     "201-mick-smallscript-3d": {
       "title": "SmallScript 3D",
