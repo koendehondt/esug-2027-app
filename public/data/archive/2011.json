@@ -7,27 +7,6 @@
   "dayDates": ["2011-08-22", "2011-08-23", "2011-08-24", "2011-08-25", "2011-08-26"],
   "sideEvents": [
     {
-      "label": "IWST 2011",
-      "links": [
-        {
-          "label": "Proceedings",
-          "url": "https://archive.esug.org/ESUG2011/IWST/Proceedings.pdf"
-        },
-        {
-          "label": "ACM Digital Library",
-          "url": "https://dl.acm.org/doi/proceedings/10.1145/2166929"
-        },
-        {
-          "label": "Slides",
-          "url": "https://archive.esug.org/ESUG2011/IWST/PRESENTATIONS/"
-        },
-        {
-          "label": "Videos",
-          "url": "https://www.youtube.com/playlist?list=PLBFA36B5236B77AD7"
-        }
-      ]
-    },
-    {
       "label": "Camp Smalltalk 2011"
     },
     {
@@ -529,6 +508,20 @@
           "speaker": "Loïc Lagadec"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Proceedings",
+      "url": "https://archive.esug.org/ESUG2011/IWST/Proceedings.pdf"
+    },
+    {
+      "label": "ACM Digital Library",
+      "url": "https://dl.acm.org/doi/proceedings/10.1145/2166929"
+    },
+    {
+      "label": "Videos",
+      "url": "https://www.youtube.com/playlist?list=PLBFA36B5236B77AD7"
     }
   ],
   "talks": {

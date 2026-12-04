@@ -63,8 +63,9 @@ import HomeTile from '../components/home-tile';
       <ProgramSchedule @days={{@model.program}} />
 
       {{! The IWST workshop's own program, for years whose archive JSON has
-        an `iwstProgram` key (same shape as `program`). IWST talks have no
-        talk pages, so its sessions are not linked. }}
+        an `iwstProgram` key (same shape as `program`). From 2015 to 2019
+        each IWST paper has a talk page, in other years a paper links at
+        most its slides or video. }}
       {{#if @model.iwstProgram}}
         <h2 class="page-section-heading">IWST {{@model.year}}</h2>
         <p class="program-preview-intro">
@@ -73,10 +74,21 @@ import HomeTile from '../components/home-tile';
           program &mdash; pick a day to see its sessions.
         </p>
         <ProgramSchedule @days={{@model.iwstProgram}} @localDayState={{true}} />
+        {{! Links that cover the whole workshop, such as its proceedings, from
+          the optional `iwstLinks` key (label + url). }}
+        {{#if @model.iwstLinks}}
+          <p class="iwst-links">
+            {{#each @model.iwstLinks as |link index|}}
+              {{~if index " · "~}}
+              <a href={{link.url}} class="talk-link" target="_blank" rel="noopener noreferrer">{{link.label}}</a>
+            {{~/each}}
+          </p>
+        {{/if}}
       {{/if}}
 
-      {{! Links to events held alongside the main conference (IWST,
-        isLoop, Camp Smalltalk, "Show us your Project" videos), from each
+      {{! Links to events held alongside the main conference (isLoop,
+        Camp Smalltalk, "Show us your Project" videos, and IWST in years
+        without an IWST schedule above), from each
         year's esug.org conference page. An entry can also have `links`
         (e.g. Proceedings, Slides), shown after its label. An entry without
         a `url` is plain text: the app does not link to esug.org (see DECISIONS.md). Only
@@ -109,7 +121,7 @@ import HomeTile from '../components/home-tile';
         from that year's esug.org awardsSubmissions.html page). }}
       {{#if @model.awards}}
         <h2 class="page-section-heading">Innovation Technology Awards Winners and Nominees</h2>
-        <p class="program-preview-intro">The three winners and all other nominees in submission order.</p>
+        <p class="program-preview-intro">The three winners, followed by all other nominees in alphabetical order.</p>
 
         {{! Not a list -- each winner is a row with the medal fixed to the
           left and the title/details to the right (Koen: no bullet list,

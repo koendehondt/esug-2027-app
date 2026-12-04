@@ -29,11 +29,29 @@ const DEFAULT_SOURCE_NOTE =
 export default class TalkTemplate extends Component {
   @service programScheduleState;
 
-  get sourceNote() {
-    const { lastProgramRoute, lastProgramModels } = this.programScheduleState;
+  // The program page the back link returns to: the one the visitor came
+  // from or, for a talk page opened directly by its URL, its year's archive.
+  get backRoute() {
+    const { lastProgramRoute } = this.programScheduleState;
+    if (lastProgramRoute) {
+      return lastProgramRoute;
+    }
+    return this.args.model.year ? 'archive' : 'program';
+  }
 
-    if (lastProgramRoute === 'archive') {
-      return `From the ESUG ${lastProgramModels[0]} program.`;
+  get backModels() {
+    if (this.programScheduleState.lastProgramRoute) {
+      return this.programScheduleState.lastProgramModels;
+    }
+    return this.args.model.year ? [this.args.model.year] : [];
+  }
+
+  get sourceNote() {
+    const { lastProgramRoute } = this.programScheduleState;
+
+    if (this.backRoute === 'archive') {
+      const program = this.args.model.isIwst ? 'IWST' : 'ESUG';
+      return `From the ${program} ${this.backModels[0]} program.`;
     }
     if (lastProgramRoute === 'presentations') {
       return 'Found via the Presentation Archive search.';
@@ -71,12 +89,7 @@ export default class TalkTemplate extends Component {
 
     <article class="page">
       <div class="page-hero">
-        <LinkTo
-          @route={{this.programScheduleState.lastProgramRoute}}
-          @models={{this.programScheduleState.lastProgramModels}}
-          class="page-back"
-          aria-label="Back to program"
-        >
+        <LinkTo @route={{this.backRoute}} @models={{this.backModels}} class="page-back" aria-label="Back to program">
           <span class="page-back-icon">
             <svg
               viewBox="0 0 24 24"
@@ -99,7 +112,7 @@ export default class TalkTemplate extends Component {
             {{/if}}
             {{#if @model.year}}
               <span class="presentation-result-meta">
-                <span class="presentation-result-year">ESUG
+                <span class="presentation-result-year">{{if @model.isIwst "IWST" "ESUG"}}
                   {{@model.year}}</span>
                 &middot;
                 <span class="presentation-result-datetime">
@@ -133,6 +146,19 @@ export default class TalkTemplate extends Component {
           {{#each @model.bioParagraphs as |runs|}}
             <RichParagraph @runs={{runs}} />
           {{/each}}
+        {{/if}}
+
+        {{! An IWST paper links its published paper (paperUrl): a PDF on
+          archive.esug.org, or its page in the proceedings (a DOI). }}
+        {{#if @model.paperUrl}}
+          <h2 class="talk-section-heading">Paper</h2>
+          <p>
+            <a href={{@model.paperUrl}} class="talk-link" target="_blank" rel="noopener noreferrer">{{if
+                (isPdf @model.paperUrl)
+                "Download the paper (PDF)"
+                "Read the paper in the proceedings"
+              }}</a>
+          </p>
         {{/if}}
 
         {{#if this.hasPresentation}}
@@ -191,10 +217,7 @@ export default class TalkTemplate extends Component {
       {{else}}
         <p class="page-notice">
           We couldn't find that talk. It may have moved &mdash;
-          <LinkTo
-            @route={{this.programScheduleState.lastProgramRoute}}
-            @models={{this.programScheduleState.lastProgramModels}}
-          >head back to the program</LinkTo>.
+          <LinkTo @route={{this.backRoute}} @models={{this.backModels}}>head back to the program</LinkTo>.
         </p>
       {{/if}}
     </article>

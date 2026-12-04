@@ -13,7 +13,10 @@ import { tracked } from '@glimmer/tracking';
 // segment values, if any -- e.g. `[2026]` for the archive route, `[]` for
 // the program/presentations routes) lets the talk detail page's back link
 // return to whichever program page the visitor actually came from,
-// instead of always going to the current edition's preview.
+// instead of always going to the current edition's preview. It stays null
+// until a program page is visited, so a talk page opened directly by its
+// URL links back to its own year's archive instead (see
+// app/templates/talk.gjs).
 //
 // `archiveEntryRoute` does the same job for the archive page's back link:
 // an archived conference can be reached either from the home page's tiles
@@ -25,7 +28,7 @@ import { tracked } from '@glimmer/tracking';
 // values) so its template can link back to the right place.
 export default class ProgramScheduleStateService extends Service {
   @tracked selectedDayIndex = 0;
-  @tracked lastProgramRoute = 'program';
+  @tracked lastProgramRoute = null;
   @tracked lastProgramModels = [];
   @tracked archiveEntryRoute = 'index';
 }

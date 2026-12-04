@@ -5,17 +5,6 @@
   "heroImage": "/images/tiles/esug2019.jpg",
   "logoImage": "/images/conference-logos/esug-2019.png",
   "dayDates": ["2019-08-26", "2019-08-27", "2019-08-28", "2019-08-29", "2019-08-30"],
-  "sideEvents": [
-    {
-      "label": "IWST 2019",
-      "links": [
-        {
-          "label": "Slides",
-          "url": "https://archive.esug.org/ESUG2019/IWST/"
-        }
-      ]
-    }
-  ],
   "program": [
     {
       "id": "day-1",
@@ -491,25 +480,25 @@
           "time": "",
           "subject": "Building a Scientific Workbench in Pharo",
           "speaker": "Serge Stinckwich, Konrad Hinsen",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/01-Serge-Stinckwich-Building%20a%20scientific%20workbench%20in%20Pharo%20.pdf"
+          "talkId": "iwst-201-stin-building-scientific-workbench-pharo"
         },
         {
           "time": "",
           "subject": "Generating UML Models with Inferred Types from Pharo Code",
           "speaker": "Jan Blizničenko, Robert Pergl",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/02-IWST-2019-Generating%20UML%20models%20with%20inferred%20types%20from%20Pharo%20code%20-JanBliznicenko.pdf"
+          "talkId": "iwst-202-bliz-generating-uml-models-inferred-types"
         },
         {
           "time": "",
           "subject": "PintGlas: A Live Mobility Framework for Pharo",
           "speaker": "Tomohiro Oda, Yasuhiro Yamamoto, Kumiyo Nakakoji",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/03-IWST-2019-PintGlas%20-%20A%20Live%20Mobility%20Framework%20for%20Pharo-TomohiroOda.pdf"
+          "talkId": "iwst-203-oda-pintglas-live-mobility-framework-pharo"
         },
         {
           "time": "",
           "subject": "NewWave Workflow Engine",
           "speaker": "Sebastijan Kaplar, Miroslav Zarić, Gordana Milosavljević",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/04-ESUG2019-NewWave%20Workflow%20Engine-Sebastijan_Kaplar.pdf"
+          "talkId": "iwst-204-kapl-newwave-workflow-engine"
         },
         {
           "time": "14:00 – 16:00",
@@ -519,31 +508,31 @@
           "time": "",
           "subject": "Magic Literals in Pharo",
           "speaker": "Julien Delplanque, Stéphane Ducasse, Oleksandr Zaitsev",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/05-esug19-Magic%20Literals%20in%20Pharo-JulienDeplanque.pdf"
+          "talkId": "iwst-205-delp-magic-literals-pharo"
         },
         {
           "time": "",
           "subject": "Can I Remove This Method? How Live Feedback from the Ecosystem Supports Co-Evolution",
           "speaker": "Manuel Leuenberger",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/06-iwst-2019-%20Can%20I%20Remove%20This%20Method_%20How%20Live%20Feedback%20from%20the%20Ecosystem%20Supports%20Co-Evolution-manuel-leuenberger.pdf"
+          "talkId": "iwst-206-leue-can-i-remove-this-method"
         },
         {
           "time": "",
           "subject": "Test Amplification in the Pharo Smalltalk Ecosystem",
           "speaker": "Mehrdad Abdi, Henrique Rocha, Serge Demeyer",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/07-%20IWST19-Test%20Amplification%20in%20the%20Pharo%20Smalltalk%20Ecosystem-Mehrdad%20Abdi.pdf"
+          "talkId": "iwst-207-abdi-test-amplification-pharo-smalltalk-ecosystem"
         },
         {
           "time": "",
           "subject": "Exposing Test Analysis Results with DrTests",
           "speaker": "Dayne Guerra, Julien Delplanque, Stéphane Ducasse",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/08-%20IWST%2019-%20Exposing%20Test%20Analysis%20Results%20with%20DrTests_-Dayne%20Guerra.pdf"
+          "talkId": "iwst-208-guer-exposing-test-analysis-results-drtests"
         },
         {
           "time": "",
           "subject": "Switching of GUI Framework: the Case from Spec to Spec2",
           "speaker": "Clément Dutriez, Benoît Verhaeghe, Mustapha Derras",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/09-IWST%202019%20-Switching%20of%20GUI%20framework_%20the%20case%20from%20Spec%20to%20Spec2%20-%20Clement%20Dutriez.pdf"
+          "talkId": "iwst-209-dutr-switching-gui-framework-case-spec"
         }
       ]
     },
@@ -559,19 +548,19 @@
           "time": "",
           "subject": "GildaVM: a Non-Blocking I/O Architecture for the Cog VM",
           "speaker": "Guillermo Polito, Pablo Tesone, Eliot Miranda, David Simmons",
-          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/1-GILda.pdf"
+          "talkId": "iwst-401-poli-gildavm-non-blocking-i-o"
         },
         {
           "time": "",
           "subject": "Inspecting Block Closures: To Generate Shaders for GPU Execution",
           "speaker": "Ronie Salgado",
-          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/2-inspectingBlockClosures.pdf"
+          "talkId": "iwst-402-salg-inspecting-block-closures-generate-shaders"
         },
         {
           "time": "",
           "subject": "Illicium: A Modular Transpilation Tool-chain from Pharo to C",
           "speaker": "Pierre Misse-Chanabier, Vincent Aranega, Guillermo Polito, Stéphane Ducasse",
-          "url": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/3-Illicium.pdf"
+          "talkId": "iwst-403-chan-illicium-modular-transpilation-tool-chain"
         },
         {
           "time": "14:00 – 16:00",
@@ -581,30 +570,31 @@
           "time": "",
           "subject": "Powerlang: a Vehicle for Lively Implementing Programming Languages",
           "speaker": "Javier Pimás, Guido Chari",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/4-powerlang.pdf"
+          "talkId": "iwst-404-pima-powerlang-vehicle-lively-implementing-programming"
         },
         {
           "time": "",
           "subject": "Virtualization for Porting Programs",
           "speaker": "Théo Rogliano, Pablo Tesone, Guillermo Polito",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/5-Porting%20programs%20with%20a%20virtualization%20approach.pdf"
+          "talkId": "iwst-405-rogl-virtualization-porting-programs"
         },
         {
           "time": "",
           "subject": "Tracking Objects: Object Versioning in the Presence of File-based Version Control Systems",
-          "speaker": "Tobias Pape, Jakob Reschke, Patrick Rein, Fabio Niephaus, Marcel Taeumel, Robert Hirschfeld"
+          "speaker": "Tobias Pape, Jakob Reschke, Patrick Rein, Fabio Niephaus, Marcel Taeumel, Robert Hirschfeld",
+          "talkId": "iwst-406-pape-tracking-objects-object-versioning-presence"
         },
         {
           "time": "",
           "subject": "Challenges in Debugging Bootstraps of Reflective Kernels",
           "speaker": "Carolina Hernández Phillips, Guillermo Polito, Luc Fabresse, Stéphane Ducasse, Noury Bouraqadi, Pablo Tesone",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/6-challenges-in-bootstrapping-reflective-kernels.pdf"
+          "talkId": "iwst-407-phil-challenges-debugging-bootstraps-reflective-kernels"
         },
         {
           "time": "",
           "subject": "Tail Call Elimination in OpenSmalltalk",
           "speaker": "Matthew Ralston, Dave Mason",
-          "url": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/7-tailCallElimination.pdf"
+          "talkId": "iwst-408-rals-tail-call-elimination-opensmalltalk"
         }
       ]
     }
@@ -2036,6 +2026,73 @@
       "title": "Pharo IoT - Present and Future",
       "presentationUrl": "https://archive.esug.org/ESUG2019/03Wednesday/room-B/5-Pharo%20IoT.pdf",
       "slideshareUrl": "https://www.slideshare.net/slideshow/pharo-iot-present-and-future/190308328"
+    },
+    "iwst-201-stin-building-scientific-workbench-pharo": {
+      "title": "Building a Scientific Workbench in Pharo",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/01-Serge-Stinckwich-Building%20a%20scientific%20workbench%20in%20Pharo%20.pdf"
+    },
+    "iwst-202-bliz-generating-uml-models-inferred-types": {
+      "title": "Generating UML Models with Inferred Types from Pharo Code",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/02-IWST-2019-Generating%20UML%20models%20with%20inferred%20types%20from%20Pharo%20code%20-JanBliznicenko.pdf"
+    },
+    "iwst-203-oda-pintglas-live-mobility-framework-pharo": {
+      "title": "PintGlas: A Live Mobility Framework for Pharo",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/03-IWST-2019-PintGlas%20-%20A%20Live%20Mobility%20Framework%20for%20Pharo-TomohiroOda.pdf"
+    },
+    "iwst-204-kapl-newwave-workflow-engine": {
+      "title": "NewWave Workflow Engine",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Domain%20Specific%20Tool/04-ESUG2019-NewWave%20Workflow%20Engine-Sebastijan_Kaplar.pdf"
+    },
+    "iwst-205-delp-magic-literals-pharo": {
+      "title": "Magic Literals in Pharo",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/05-esug19-Magic%20Literals%20in%20Pharo-JulienDeplanque.pdf"
+    },
+    "iwst-206-leue-can-i-remove-this-method": {
+      "title": "Can I Remove This Method? How Live Feedback from the Ecosystem Supports Co-Evolution",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/06-iwst-2019-%20Can%20I%20Remove%20This%20Method_%20How%20Live%20Feedback%20from%20the%20Ecosystem%20Supports%20Co-Evolution-manuel-leuenberger.pdf"
+    },
+    "iwst-207-abdi-test-amplification-pharo-smalltalk-ecosystem": {
+      "title": "Test Amplification in the Pharo Smalltalk Ecosystem",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/07-%20IWST19-Test%20Amplification%20in%20the%20Pharo%20Smalltalk%20Ecosystem-Mehrdad%20Abdi.pdf"
+    },
+    "iwst-208-guer-exposing-test-analysis-results-drtests": {
+      "title": "Exposing Test Analysis Results with DrTests",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/08-%20IWST%2019-%20Exposing%20Test%20Analysis%20Results%20with%20DrTests_-Dayne%20Guerra.pdf"
+    },
+    "iwst-209-dutr-switching-gui-framework-case-spec": {
+      "title": "Switching of GUI Framework: the Case from Spec to Spec2",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Tests,%20Smells%20and%20refactoring/09-IWST%202019%20-Switching%20of%20GUI%20framework_%20the%20case%20from%20Spec%20to%20Spec2%20-%20Clement%20Dutriez.pdf"
+    },
+    "iwst-401-poli-gildavm-non-blocking-i-o": {
+      "title": "GildaVM: a Non-Blocking I/O Architecture for the Cog VM",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/1-GILda.pdf"
+    },
+    "iwst-402-salg-inspecting-block-closures-generate-shaders": {
+      "title": "Inspecting Block Closures: To Generate Shaders for GPU Execution",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/2-inspectingBlockClosures.pdf"
+    },
+    "iwst-403-chan-illicium-modular-transpilation-tool-chain": {
+      "title": "Illicium: A Modular Transpilation Tool-chain from Pharo to C",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/VM%20and%20Low%20level/3-Illicium.pdf"
+    },
+    "iwst-404-pima-powerlang-vehicle-lively-implementing-programming": {
+      "title": "Powerlang: a Vehicle for Lively Implementing Programming Languages",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/4-powerlang.pdf"
+    },
+    "iwst-405-rogl-virtualization-porting-programs": {
+      "title": "Virtualization for Porting Programs",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/5-Porting%20programs%20with%20a%20virtualization%20approach.pdf"
+    },
+    "iwst-406-pape-tracking-objects-object-versioning-presence": {
+      "title": "Tracking Objects: Object Versioning in the Presence of File-based Version Control Systems"
+    },
+    "iwst-407-phil-challenges-debugging-bootstraps-reflective-kernels": {
+      "title": "Challenges in Debugging Bootstraps of Reflective Kernels",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/6-challenges-in-bootstrapping-reflective-kernels.pdf"
+    },
+    "iwst-408-rals-tail-call-elimination-opensmalltalk": {
+      "title": "Tail Call Elimination in OpenSmalltalk",
+      "presentationUrl": "https://archive.esug.org/ESUG2019/IWST/Debug%20and%20Memory%20saving/7-tailCallElimination.pdf"
     }
   },
   "awards": {

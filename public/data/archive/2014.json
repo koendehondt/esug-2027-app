@@ -7,19 +7,6 @@
   "dayDates": ["2014-08-18", "2014-08-19", "2014-08-20", "2014-08-21", "2014-08-22"],
   "sideEvents": [
     {
-      "label": "IWST 2014",
-      "links": [
-        {
-          "label": "Proceedings",
-          "url": "https://archive.esug.org/ESUG2014/IWST/"
-        },
-        {
-          "label": "Videos",
-          "url": "https://www.youtube.com/playlist?list=PLJ5nSnWzQXi-xeYIVRM2kxPbdCtccmNcj"
-        }
-      ]
-    },
-    {
       "label": "Camp Smalltalk 2014"
     },
     {
@@ -522,6 +509,12 @@
           "url": "https://www.youtube.com/watch?v=x0YJ2dsZdKg"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Proceedings",
+      "url": "https://archive.esug.org/ESUG2014/IWST/"
     }
   ],
   "talks": {

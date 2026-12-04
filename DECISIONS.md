@@ -3,6 +3,17 @@
 Decisions about what the app does and does not include, and why. Newest
 entries go at the top.
 
+## 2026-12-03: IWST papers get talk pages, but stay out of the Presentation Archive search
+
+**Context:** IWST programs listed each paper with at most one link (its video or its slides), although many papers also
+have a published paper, a SlideShare deck and archived slides.
+
+**Decision:** Each IWST paper gets a talk page that links its paper, slides and video, starting with 2015-2019. The talk
+page says "IWST <year>" instead of "ESUG <year>". IWST papers are not included in the Presentation Archive search, which
+keeps listing the main conference talks only.
+
+**Reason:** A talk page has room for every link. The search is for ESUG conference presentations.
+
 ## 2026-12-02: Archives of 2001-2003 come from the Wayback Machine
 
 **Context:** The esug.org Pier export has no program for ESUG 2001 (Essen), 2002 (Douai) and 2003 (Bled). The Internet

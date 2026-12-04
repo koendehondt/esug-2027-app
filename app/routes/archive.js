@@ -5,6 +5,17 @@ import { service } from '@ember/service';
 // archived year) -- previously one hardcoded route per year (esug2015.js,
 // esug2016.js, ...). See app/templates/archive.gjs and
 // app/services/archive.js.
+// Nominees are listed alphabetically by title (Koen), whatever their order
+// in the year's JSON, which follows that year's esug.org page.
+const byTitle = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
+
+function sortedAwards(awards) {
+  if (!awards?.nominees) {
+    return awards;
+  }
+  return { ...awards, nominees: [...awards.nominees].sort((a, b) => byTitle.compare(a.title, b.title)) };
+}
+
 export default class ArchiveRoute extends Route {
   @service archive;
   @service programScheduleState;
@@ -16,6 +27,7 @@ export default class ArchiveRoute extends Route {
     return {
       year,
       ...entry,
+      awards: sortedAwards(entry?.awards),
       backRoute: this.programScheduleState.archiveEntryRoute,
     };
   }

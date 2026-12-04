@@ -1,5 +1,6 @@
 import { module, test } from 'qunit';
 import { setupTest } from 'esug-2027-app/tests/helpers';
+import { findScheduledTalk } from 'esug-2027-app/data/presentations';
 
 module('Unit | Service | archive', function (hooks) {
   setupTest(hooks);
@@ -52,6 +53,25 @@ module('Unit | Service | archive', function (hooks) {
 
     assert.strictEqual(entry.year, 2023);
     assert.strictEqual(await this.archive.findTalkYear('no-such-talk'), null);
+  });
+
+  test('it schedules an IWST paper but keeps it out of the presentations index', async function (assert) {
+    const talkId = 'iwst-201-kurs-optimizing-parser-combinators';
+    const entry = await this.archive.findTalkYear(talkId);
+
+    assert.strictEqual(entry.year, 2016);
+    assert.deepEqual(findScheduledTalk(entry, talkId), {
+      talkId,
+      title: 'Optimizing Parser Combinators',
+      speaker: 'Jan Kurš, Jan Vraný, Mohammad Ghafari, Mircea Lungu, Oscar Nierstrasz',
+      year: 2016,
+      date: 'Tue, 23 Aug 2016',
+      time: '11:00 – 12:30',
+      isIwst: true,
+    });
+
+    const presentations = await this.archive.presentations();
+    assert.notOk(presentations.some((presentation) => presentation.talkId === talkId));
   });
 
   test('it builds the presentations index across every year', async function (assert) {

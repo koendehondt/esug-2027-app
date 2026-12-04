@@ -850,6 +850,14 @@ Executable Requirements in Prototyping" (2025); the app lists him once.
 the same page, so its day pills keep their own selected day instead of
 sharing `programScheduleState.selectedDayIndex` with the main program.
 
+A year with an IWST section has no IWST entry in Side Events. Links that cover
+the whole workshop are shown under its schedule, from an optional `iwstLinks`
+key (`[{ label, url }]`): the proceedings for 2010-2012 and 2014-2017 (2011
+also the ACM Digital Library and its video playlist, as its papers link no
+videos). The old entries' links to the program PDF (2009, 2012) and to the
+paper and slide folders were dropped: the schedule and the papers' own links
+replace them.
+
 ## Report line on archive pages
 
 Below "Looking back on a great conference in <city>." an archive page can show "Read <author>'s report on the

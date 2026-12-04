@@ -5,17 +5,6 @@
   "heroImage": "/images/tiles/esug2017.jpg",
   "logoImage": "/images/conference-logos/esug-2017.png",
   "dayDates": ["2017-09-04", "2017-09-05", "2017-09-06", "2017-09-07", "2017-09-08"],
-  "sideEvents": [
-    {
-      "label": "IWST 2017",
-      "links": [
-        {
-          "label": "Proceedings",
-          "url": "https://doi.org/10.1145/3139903"
-        }
-      ]
-    }
-  ],
   "program": [
     {
       "id": "day-1",
@@ -336,18 +325,19 @@
           "time": "",
           "subject": "Analysis and Exploration for New Generation Debuggers",
           "speaker": "Thomas Dupriez, Guillermo Polito, Stéphane Ducasse",
-          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/analysis-and-exploration-for-new-generation-debuggers.pdf"
+          "talkId": "iwst-201-dupr-analysis-exploration-new-generation-debuggers"
         },
         {
           "time": "",
           "subject": "Debugging Cyber-Physical Systems with Pharo: An Experience Report",
-          "speaker": "Matteo Marra, Elisa Gonzalez Boix, Steven Costiou, Guillermo Polito, Alain Plantec, Mickaël Kerboeuf"
+          "speaker": "Matteo Marra, Elisa Gonzalez Boix, Steven Costiou, Guillermo Polito, Alain Plantec, Mickaël Kerboeuf",
+          "talkId": "iwst-202-marr-debugging-cyber-physical-systems-pharo"
         },
         {
           "time": "",
           "subject": "Solidity Parsing Using SmaCC: Challenges and Irregularities",
           "speaker": "Henrique Rocha, Stéphane Ducasse, Marcus Denker, Jason Lecerf",
-          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/solidity-parsing-using-smacc-challenges-and-irregularities.pdf"
+          "talkId": "iwst-203-roch-solidity-parsing-using-smacc-challenges"
         },
         {
           "time": "14:00 – 15:30",
@@ -357,19 +347,19 @@
           "time": "",
           "subject": "Usage of Tests in an Open-Source Community",
           "speaker": "Benoît Verhaeghe, Vincent Blondeau, Nicolas Anquetil, Stéphane Ducasse",
-          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/usage-of-tests-in-an-opensource-community.pdf"
+          "talkId": "iwst-204-verh-usage-tests-open-source-community"
         },
         {
           "time": "",
           "subject": "Pragmatic Insights: Live UIs for Agent-Based Modelling in Pharo",
           "speaker": "Jigyasa Grover, Nick Papoulias, Pierre Bommel, Serge Stinckwich",
-          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/pragmatic-insights-live-uis-for-agentbased-modelling-in-pharo.pdf"
+          "talkId": "iwst-205-grov-pragmatic-insights-live-uis-agent"
         },
         {
           "time": "",
           "subject": "Renraku: the One Static Analysis Model to Rule Them All",
           "speaker": "Yuriy Tymchuk, Mohammad Ghafari, Oscar Nierstrasz",
-          "url": "https://archive.esug.org/ESUG2017/02-Tuesday/renraku-the-one-static-analysis-model-to-rule-them-all.pdf"
+          "talkId": "iwst-206-tymc-renraku-one-static-analysis-model"
         },
         {
           "time": "16:00 – 17:30",
@@ -378,17 +368,20 @@
         {
           "time": "",
           "subject": "Accurate VM Profiler for the Cog VM",
-          "speaker": "Sophie Kaleba, Clément Béra, Alexandre Bergel, Stéphane Ducasse"
+          "speaker": "Sophie Kaleba, Clément Béra, Alexandre Bergel, Stéphane Ducasse",
+          "talkId": "iwst-207-kale-accurate-vm-profiler-cog-vm"
         },
         {
           "time": "",
           "subject": "Verified Linear Smalltalk",
-          "speaker": "Boris Shingarov"
+          "speaker": "Boris Shingarov",
+          "talkId": "iwst-208-shin-verified-linear-smalltalk"
         },
         {
           "time": "",
           "subject": "Design Heuristics for Reliable and Flexible Virtual Machine Subsystems",
-          "speaker": "Andrés Valloud"
+          "speaker": "Andrés Valloud",
+          "talkId": "iwst-209-vall-design-heuristics-reliable-flexible-virtual"
         }
       ]
     },
@@ -404,18 +397,19 @@
           "time": "",
           "subject": "Towards Modularity in Live Visual Modeling: A Case Study with OpenPonk and Kendrick",
           "speaker": "Jan Blizničenko, Nick Papoulias, Robert Pergl, Serge Stinckwich",
-          "url": "https://archive.esug.org/ESUG2017/04-Thursday/towards-modularity-in-live-visual-modeling-openponk-and-kendrick.pdf"
+          "talkId": "iwst-401-bliz-towards-modularity-live-visual-modeling"
         },
         {
           "time": "",
           "subject": "Ad-hoc Runtime Object Structure Visualizations with MetaLinks",
           "speaker": "Peter Uhnák, Robert Pergl",
-          "url": "https://archive.esug.org/ESUG2017/04-Thursday/adhoc-runtime-object-structure-visualizations-with-metalinks.pdf"
+          "talkId": "iwst-402-uhna-ad-hoc-runtime-object-structure"
         },
         {
           "time": "",
           "subject": "Identifying Class Name Inconsistency: A First Simple Heuristic",
-          "speaker": "Abdelghani Alidra, Moussa Saker, Nicolas Anquetil, Stéphane Ducasse, Nora Bounour"
+          "speaker": "Abdelghani Alidra, Moussa Saker, Nicolas Anquetil, Stéphane Ducasse, Nora Bounour",
+          "talkId": "iwst-403-alid-identifying-class-name-inconsistency-first"
         },
         {
           "time": "14:00 – 15:30",
@@ -424,18 +418,20 @@
         {
           "time": "",
           "subject": "Smalltalk super. Smalltalk next.",
-          "speaker": "Marcel Weiher"
+          "speaker": "Marcel Weiher",
+          "talkId": "iwst-404-weih-smalltalk-super-smalltalk-next"
         },
         {
           "time": "",
           "subject": "First-Class Undefined Classes for Pharo: From Alternative Designs to a Unified Practical Solution",
           "speaker": "Guillermo Polito, Luc Fabresse, Stéphane Ducasse",
-          "url": "https://archive.esug.org/ESUG2017/04-Thursday/firstclass-undefined-classes-for-pharo.pdf"
+          "talkId": "iwst-405-poli-first-class-undefined-classes-pharo"
         },
         {
           "time": "",
           "subject": "Towards Exploratory Data Analysis for Pharo",
-          "speaker": "Oleksandr Zaytsev, Serge Stinckwich, Nick Papoulias"
+          "speaker": "Oleksandr Zaytsev, Serge Stinckwich, Nick Papoulias",
+          "talkId": "iwst-406-zayt-towards-exploratory-data-analysis-pharo"
         },
         {
           "time": "16:00 – 17:30",
@@ -445,14 +441,21 @@
           "time": "",
           "subject": "Pharo Git Thermite: A Visual Tool for Deciding to Weld a Pull Request",
           "speaker": "Ronie Salgado, Alexandre Bergel",
-          "url": "https://archive.esug.org/ESUG2017/04-Thursday/pharo-git-thermite-a-visual-tool-for-deciding-to-weld-a-pull-request.pdf"
+          "talkId": "iwst-407-salg-pharo-git-thermite-visual-tool"
         },
         {
           "time": "",
           "subject": "Generating Software Benchmarks Using Genetic Algorithm",
-          "speaker": "Alexandre Bergel, Yenisei Delgado"
+          "speaker": "Alexandre Bergel, Yenisei Delgado",
+          "talkId": "iwst-408-berg-generating-software-benchmarks-using-genetic"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Proceedings",
+      "url": "https://doi.org/10.1145/3139903"
     }
   ],
   "talks": {
@@ -1093,6 +1096,81 @@
           }
         ]
       ]
+    },
+    "iwst-201-dupr-analysis-exploration-new-generation-debuggers": {
+      "title": "Analysis and Exploration for New Generation Debuggers",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139910",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/analysis-and-exploration-for-new-generation-debuggers.pdf"
+    },
+    "iwst-202-marr-debugging-cyber-physical-systems-pharo": {
+      "title": "Debugging Cyber-Physical Systems with Pharo: An Experience Report",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139913"
+    },
+    "iwst-203-roch-solidity-parsing-using-smacc-challenges": {
+      "title": "Solidity Parsing Using SmaCC: Challenges and Irregularities",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139906",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/solidity-parsing-using-smacc-challenges-and-irregularities.pdf"
+    },
+    "iwst-204-verh-usage-tests-open-source-community": {
+      "title": "Usage of Tests in an Open-Source Community",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139909",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/usage-of-tests-in-an-opensource-community.pdf"
+    },
+    "iwst-205-grov-pragmatic-insights-live-uis-agent": {
+      "title": "Pragmatic Insights: Live UIs for Agent-Based Modelling in Pharo",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139915",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/pragmatic-insights-live-uis-for-agentbased-modelling-in-pharo.pdf"
+    },
+    "iwst-206-tymc-renraku-one-static-analysis-model": {
+      "title": "Renraku: the One Static Analysis Model to Rule Them All",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139919",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/02-Tuesday/renraku-the-one-static-analysis-model-to-rule-them-all.pdf"
+    },
+    "iwst-207-kale-accurate-vm-profiler-cog-vm": {
+      "title": "Accurate VM Profiler for the Cog VM",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139911"
+    },
+    "iwst-208-shin-verified-linear-smalltalk": {
+      "title": "Verified Linear Smalltalk",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139905"
+    },
+    "iwst-209-vall-design-heuristics-reliable-flexible-virtual": {
+      "title": "Design Heuristics for Reliable and Flexible Virtual Machine Subsystems",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139921"
+    },
+    "iwst-401-bliz-towards-modularity-live-visual-modeling": {
+      "title": "Towards Modularity in Live Visual Modeling: A Case Study with OpenPonk and Kendrick",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139908",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/towards-modularity-in-live-visual-modeling-openponk-and-kendrick.pdf"
+    },
+    "iwst-402-uhna-ad-hoc-runtime-object-structure": {
+      "title": "Ad-hoc Runtime Object Structure Visualizations with MetaLinks",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139912",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/adhoc-runtime-object-structure-visualizations-with-metalinks.pdf"
+    },
+    "iwst-403-alid-identifying-class-name-inconsistency-first": {
+      "title": "Identifying Class Name Inconsistency: A First Simple Heuristic",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139920"
+    },
+    "iwst-404-weih-smalltalk-super-smalltalk-next": {
+      "title": "Smalltalk super. Smalltalk next."
+    },
+    "iwst-405-poli-first-class-undefined-classes-pharo": {
+      "title": "First-Class Undefined Classes for Pharo: From Alternative Designs to a Unified Practical Solution",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139914",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/firstclass-undefined-classes-for-pharo.pdf"
+    },
+    "iwst-406-zayt-towards-exploratory-data-analysis-pharo": {
+      "title": "Towards Exploratory Data Analysis for Pharo",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139918"
+    },
+    "iwst-407-salg-pharo-git-thermite-visual-tool": {
+      "title": "Pharo Git Thermite: A Visual Tool for Deciding to Weld a Pull Request",
+      "paperUrl": "https://doi.org/10.1145/3139903.3139916",
+      "presentationUrl": "https://archive.esug.org/ESUG2017/04-Thursday/pharo-git-thermite-a-visual-tool-for-deciding-to-weld-a-pull-request.pdf"
+    },
+    "iwst-408-berg-generating-software-benchmarks-using-genetic": {
+      "title": "Generating Software Benchmarks Using Genetic Algorithm"
     }
   },
   "awards": {

@@ -11,15 +11,6 @@
   "dayDates": ["2010-09-13", "2010-09-14", "2010-09-15", "2010-09-16", "2010-09-17"],
   "sideEvents": [
     {
-      "label": "IWST 2010",
-      "links": [
-        {
-          "label": "Selected papers",
-          "url": "https://archive.esug.org/ESUG2010/IWST/HauptHirschfeld_2010_SelectedPapersOfTheInternationalWorkshopOnSmalltalkTechnologiesIWST_HPI40.pdf"
-        }
-      ]
-    },
-    {
       "label": "Camp Smalltalk 2010"
     },
     {
@@ -463,6 +454,12 @@
           "url": "https://archive.esug.org/ESUG2010/IWST/2010-ESUG-DebugMatrix.pdf"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Selected papers",
+      "url": "https://archive.esug.org/ESUG2010/IWST/HauptHirschfeld_2010_SelectedPapersOfTheInternationalWorkshopOnSmalltalkTechnologiesIWST_HPI40.pdf"
     }
   ],
   "talks": {

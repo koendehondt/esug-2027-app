@@ -421,17 +421,20 @@
         {
           "time": "",
           "subject": "A Debugging Approach for Big Data Applications in Pharo",
-          "speaker": "Matteo Marra, Clément Béra, Elisa Gonzalez Boix"
+          "speaker": "Matteo Marra, Clément Béra, Elisa Gonzalez Boix",
+          "talkId": "iwst-201-marr-debugging-approach-big-data-applications"
         },
         {
           "time": "",
           "subject": "Back-in-Time Inspectors: an Implementation with Collectors",
-          "speaker": "Steven Costiou, Clotilde Toullec, Mickaël Kerboeuf, Alain Plantec"
+          "speaker": "Steven Costiou, Clotilde Toullec, Mickaël Kerboeuf, Alain Plantec",
+          "talkId": "iwst-202-cost-back-time-inspectors-implementation-collectors"
         },
         {
           "time": "",
           "subject": "PTm: State-aware Transactional Live Programming",
-          "speaker": "Pablo Tesone, Guillermo Polito, Luc Fabresse, Noury Bouraqadi, Stéphane Ducasse"
+          "speaker": "Pablo Tesone, Guillermo Polito, Luc Fabresse, Noury Bouraqadi, Stéphane Ducasse",
+          "talkId": "iwst-203-teso-ptm-state-aware-transactional-live"
         },
         {
           "time": "14:30 – 16:00",
@@ -440,17 +443,20 @@
         {
           "time": "",
           "subject": "Migrating Bee Smalltalk to a Different Instruction Set Architecture",
-          "speaker": "Javier Pimás"
+          "speaker": "Javier Pimás",
+          "talkId": "iwst-204-pima-migrating-bee-smalltalk-different-instruction"
         },
         {
           "time": "",
           "subject": "Garbage Collection Evaluation Infrastructure for the Cog VM",
-          "speaker": "Sophie Kaleba, Clément Béra, Eliot Miranda"
+          "speaker": "Sophie Kaleba, Clément Béra, Eliot Miranda",
+          "talkId": "iwst-205-kale-garbage-collection-evaluation-infrastructure-cog"
         },
         {
           "time": "",
           "subject": "Transparent Memory Optimization using Slots",
-          "speaker": "Pablo Tesone, Santiago Bragagnolo, Marcus Denker, Stéphane Ducasse"
+          "speaker": "Pablo Tesone, Santiago Bragagnolo, Marcus Denker, Stéphane Ducasse",
+          "talkId": "iwst-206-teso-transparent-memory-optimization-using-slots"
         }
       ]
     },
@@ -465,17 +471,20 @@
         {
           "time": "",
           "subject": "Deviation Testing: A Test Case Generation Technique for GraphQL APIs",
-          "speaker": "Daniela Meneses Vargas, Alison Fernandez Blanco, Andreina Cota Vidaurre, Juan Pablo Sandoval Alcocer, Milton Mamani Torres, Alexandre Bergel, Stéphane Ducasse"
+          "speaker": "Daniela Meneses Vargas, Alison Fernandez Blanco, Andreina Cota Vidaurre, Juan Pablo Sandoval Alcocer, Milton Mamani Torres, Alexandre Bergel, Stéphane Ducasse",
+          "talkId": "iwst-401-varg-deviation-testing-test-case-generation"
         },
         {
           "time": "",
           "subject": "Rotten Green Tests: A First Analysis",
-          "speaker": "Julien Delplanque, Stéphane Ducasse, Andrew Black, Guillermo Polito"
+          "speaker": "Julien Delplanque, Stéphane Ducasse, Andrew Black, Guillermo Polito",
+          "talkId": "iwst-402-delp-rotten-green-tests-first-analysis"
         },
         {
           "time": "",
           "subject": "The False False Positives of Static Analysis",
-          "speaker": "Yuriy Tymchuk"
+          "speaker": "Yuriy Tymchuk",
+          "talkId": "iwst-403-tymc-false-false-positives-static-analysis"
         }
       ]
     },
@@ -490,17 +499,20 @@
         {
           "time": "",
           "subject": "Experience in Bridging Keras for Python with Pharo",
-          "speaker": "Alejandro Infante, Alexandre Bergel"
+          "speaker": "Alejandro Infante, Alexandre Bergel",
+          "talkId": "iwst-501-infa-experience-bridging-keras-python-pharo"
         },
         {
           "time": "",
           "subject": "Pharo Smalltalk as a Basis for JVM Development",
-          "speaker": "Dave Mason"
+          "speaker": "Dave Mason",
+          "talkId": "iwst-502-maso-pharo-smalltalk-basis-jvm-development"
         },
         {
           "time": "",
           "subject": "Analysis of Information Exchanges among Distributed IS, an Industrial Case",
-          "speaker": "Nawel Amokrane, Jannik Laval, Philippe Lanco, Mustapha Derras, Nejib Moalla"
+          "speaker": "Nawel Amokrane, Jannik Laval, Philippe Lanco, Mustapha Derras, Nejib Moalla",
+          "talkId": "iwst-503-amok-analysis-information-exchanges-among-distributed"
         }
       ]
     }
@@ -1361,6 +1373,42 @@
           }
         ]
       ]
+    },
+    "iwst-201-marr-debugging-approach-big-data-applications": {
+      "title": "A Debugging Approach for Big Data Applications in Pharo"
+    },
+    "iwst-202-cost-back-time-inspectors-implementation-collectors": {
+      "title": "Back-in-Time Inspectors: an Implementation with Collectors"
+    },
+    "iwst-203-teso-ptm-state-aware-transactional-live": {
+      "title": "PTm: State-aware Transactional Live Programming"
+    },
+    "iwst-204-pima-migrating-bee-smalltalk-different-instruction": {
+      "title": "Migrating Bee Smalltalk to a Different Instruction Set Architecture"
+    },
+    "iwst-205-kale-garbage-collection-evaluation-infrastructure-cog": {
+      "title": "Garbage Collection Evaluation Infrastructure for the Cog VM"
+    },
+    "iwst-206-teso-transparent-memory-optimization-using-slots": {
+      "title": "Transparent Memory Optimization using Slots"
+    },
+    "iwst-401-varg-deviation-testing-test-case-generation": {
+      "title": "Deviation Testing: A Test Case Generation Technique for GraphQL APIs"
+    },
+    "iwst-402-delp-rotten-green-tests-first-analysis": {
+      "title": "Rotten Green Tests: A First Analysis"
+    },
+    "iwst-403-tymc-false-false-positives-static-analysis": {
+      "title": "The False False Positives of Static Analysis"
+    },
+    "iwst-501-infa-experience-bridging-keras-python-pharo": {
+      "title": "Experience in Bridging Keras for Python with Pharo"
+    },
+    "iwst-502-maso-pharo-smalltalk-basis-jvm-development": {
+      "title": "Pharo Smalltalk as a Basis for JVM Development"
+    },
+    "iwst-503-amok-analysis-information-exchanges-among-distributed": {
+      "title": "Analysis of Information Exchanges among Distributed IS, an Industrial Case"
     }
   },
   "awards": {

@@ -9,25 +9,6 @@
     "url": "https://archive.esug.org/ReportsFromNiallRoss/ESUG2015Report-NiallRoss.pdf"
   },
   "dayDates": ["2015-07-13", "2015-07-14", "2015-07-15", "2015-07-16", "2015-07-17"],
-  "sideEvents": [
-    {
-      "label": "IWST 2015",
-      "links": [
-        {
-          "label": "Proceedings",
-          "url": "https://doi.org/10.1145/2811237"
-        },
-        {
-          "label": "Papers",
-          "url": "https://archive.esug.org/ESUG2015/IWST/Papers/"
-        },
-        {
-          "label": "Slides",
-          "url": "https://archive.esug.org/ESUG2015/IWST/Slides/"
-        }
-      ]
-    }
-  ],
   "program": [
     {
       "id": "day-1",
@@ -347,13 +328,13 @@
           "time": "",
           "subject": "Toward a Platform for Visual Debugging",
           "speaker": "Rosario Molina, Alexandre Bergel",
-          "url": "https://www.youtube.com/watch?v=9ZJGaZKiXxY"
+          "talkId": "iwst-201-moli-toward-platform-visual-debugging"
         },
         {
           "time": "",
           "subject": "Telescope: A High-Level Model to Build Dynamic Visualizations",
           "speaker": "Guillaume Larchevêque, Usman Bhatti, Nicolas Anquetil, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=DS39e4p-rSQ"
+          "talkId": "iwst-202-larc-telescope-high-level-model-build"
         },
         {
           "time": "",
@@ -363,18 +344,19 @@
           "time": "",
           "subject": "Linked Weak Reference Arrays",
           "speaker": "Andrés Valloud",
-          "url": "https://archive.esug.org/ESUG2015/IWST/Slides/1.2.1%20Linked%20Weak.pdf"
+          "talkId": "iwst-203-vall-linked-weak-reference-arrays"
         },
         {
           "time": "",
           "subject": "Performance from Aligning Smalltalk & Javascript Classes",
           "speaker": "Dave Mason",
-          "url": "https://www.youtube.com/watch?v=ajCnBTxndbY"
+          "talkId": "iwst-204-maso-performance-aligning-smalltalk-javascript-classes"
         },
         {
           "time": "",
           "subject": "Live Introspection of Target-Agnostic JIT in Simulation",
-          "speaker": "Boris Shingarov"
+          "speaker": "Boris Shingarov",
+          "talkId": "iwst-205-shin-live-introspection-target-agnostic-jit"
         }
       ]
     },
@@ -390,13 +372,13 @@
           "time": "",
           "subject": "A Meta Model Supporting Both Hardware and Smalltalk-Based Execution of FPGA Circuits",
           "speaker": "Le Xuan Sang, Loïc Lagadec, Luc Fabresse, Jannik Laval, Noury Bouraqadi",
-          "url": "https://www.youtube.com/watch?v=N0JNjZipcjY"
+          "talkId": "iwst-301-sang-meta-model-supporting-both-hardware"
         },
         {
           "time": "",
           "subject": "Code Transformation by Direct Transformation of ASTs",
           "speaker": "Markiyan Rizun, Jean-Christophe Bach, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=bHAhiV8VajQ"
+          "talkId": "iwst-302-rizu-code-transformation-direct-transformation-asts"
         },
         {
           "time": "",
@@ -406,21 +388,27 @@
           "time": "",
           "subject": "DeltaImpact: Assessing Semantic Merge Conflicts with Dependency Analysis",
           "speaker": "Martin Dias, Guillermo Polito, Damien Cassou, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=mR5t8lkMP50"
+          "talkId": "iwst-303-dias-deltaimpact-assessing-semantic-merge-conflicts"
         },
         {
           "time": "",
           "subject": "Software Metrics to Predict the Health of a Project? An Assessment in a Major IT Company",
           "speaker": "Vincent Blondeau, Nicolas Anquetil, Stéphane Ducasse, Sylvain Cresson, Pascal Croisy",
-          "url": "https://www.youtube.com/watch?v=JlGrpV2pa7U"
+          "talkId": "iwst-304-blon-software-metrics-predict-health-project"
         },
         {
           "time": "",
           "subject": "A First Analysis of String APIs: the Case of Pharo",
           "speaker": "Damien Pollet, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=mhQvvtWpHsc"
+          "talkId": "iwst-305-poll-first-analysis-string-apis-case"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Proceedings",
+      "url": "https://doi.org/10.1145/2811237"
     }
   ],
   "talks": {
@@ -1212,6 +1200,73 @@
           }
         ]
       ]
+    },
+    "iwst-201-moli-toward-platform-visual-debugging": {
+      "title": "Toward a Platform for Visual Debugging",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_10.pdf",
+      "videoId": "9ZJGaZKiXxY",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/1.1.1%20VisualDebugging.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/toward-a-platform-for-visual-debugging/54440002"
+    },
+    "iwst-202-larc-telescope-high-level-model-build": {
+      "title": "Telescope: A High-Level Model to Build Dynamic Visualizations",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_3.pdf",
+      "videoId": "DS39e4p-rSQ",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/1.1.2%20Telescope.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/telescope-a-highlevel-model-to-build-dynamic-visualizations/54440031"
+    },
+    "iwst-203-vall-linked-weak-reference-arrays": {
+      "title": "Linked Weak Reference Arrays",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_1.pdf",
+      "videoId": "DS39e4p-rSQ",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/1.2.1%20Linked%20Weak.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/linked-weak-reference-arrays/54440082"
+    },
+    "iwst-204-maso-performance-aligning-smalltalk-javascript-classes": {
+      "title": "Performance from Aligning Smalltalk & Javascript Classes",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_11.pdf",
+      "videoId": "ajCnBTxndbY",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/1.2.2%20Aligning%20Smalltalk%20%26%20Javascript%20Classes.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/performance-from-aligning-smalltalk-javascript-classes/54440121"
+    },
+    "iwst-205-shin-live-introspection-target-agnostic-jit": {
+      "title": "Live Introspection of Target-Agnostic JIT in Simulation",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_5.pdf"
+    },
+    "iwst-301-sang-meta-model-supporting-both-hardware": {
+      "title": "A Meta Model Supporting Both Hardware and Smalltalk-Based Execution of FPGA Circuits",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_6.pdf",
+      "videoId": "N0JNjZipcjY",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/2.1.1%20FPGA%20circuits.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/a-meta-model-supporting-both-hardware-and-smalltalkbased-execution-of-fpga-circuits/54440989"
+    },
+    "iwst-302-rizu-code-transformation-direct-transformation-asts": {
+      "title": "Code Transformation by Direct Transformation of ASTs",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_7.pdf",
+      "videoId": "bHAhiV8VajQ",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/2.1.2%20Code%20Transformation.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/code-transformation-by-direct-transformation-of-asts/54441012"
+    },
+    "iwst-303-dias-deltaimpact-assessing-semantic-merge-conflicts": {
+      "title": "DeltaImpact: Assessing Semantic Merge Conflicts with Dependency Analysis",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_9.pdf",
+      "videoId": "mR5t8lkMP50",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/2.2.1%20DeltaImpact.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/deltaimpact-assessing-semantic-merge-conflicts-with-dependency-analysis/54441062"
+    },
+    "iwst-304-blon-software-metrics-predict-health-project": {
+      "title": "Software Metrics to Predict the Health of a Project? An Assessment in a Major IT Company",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_4.pdf",
+      "videoId": "JlGrpV2pa7U",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/2.2.2%20Software%20metrics.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/software-metrics-to-predict-the-health-of-a-project-an-assessment-in-a-major-it-company/54441110"
+    },
+    "iwst-305-poll-first-analysis-string-apis-case": {
+      "title": "A First Analysis of String APIs: the Case of Pharo",
+      "paperUrl": "https://archive.esug.org/ESUG2015/IWST/Papers/IWST_2015_submission_8.pdf",
+      "videoId": "mhQvvtWpHsc",
+      "presentationUrl": "https://archive.esug.org/ESUG2015/IWST/Slides/2.2.3%20StringsAPI.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/a-first-analysis-of-string-apis-the-case-of-pharo/54441150"
     }
   },
   "awards": {

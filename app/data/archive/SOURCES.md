@@ -15,7 +15,8 @@ What the archive does not have, as surveyed on 2026-12-03. There was no conferen
   2016 onward.
 - **Awards:** none before 2006 (the 2005 winners page is not in the Pier export).
 - **IWST:** a full IWST program exists for 2009-2012, 2014-2019, 2024 and 2025; 2013, 2022, 2023 and 2026 link IWST
-  only as a side event. 2015-2019 have no other side events (such as Camp Smalltalk).
+  only as a side event. 2015-2019 have no other side events (such as Camp Smalltalk), so their archive pages have no
+  Side Events section.
 
 ## 2026
 
@@ -492,9 +493,8 @@ slug matching.
 
 The other 10 PDFs have no talk page here: 'Iceberg' (not in the
 calendar, see program-2017.js, and not linked), and nine IWST papers in
-the Tue 5 and Thu 7 folders, which are linked from the IWST 2017
-program instead (see "Awards and IWST 2015-2019" below). IWST talks
-never get talk pages.
+the Tue 5 and Thu 7 folders, which are linked from their IWST 2017
+talk pages instead (see "Awards and IWST 2015-2019" below).
 
 Presenter names come from the schedule (app/data/program-2017.js) rather
 than being duplicated here.
@@ -716,19 +716,26 @@ an email address, a URL and sentences removed, missing commas added).
 
 ### IWST
 
-Each paper links to its video where one is known, otherwise to its slides on archive.esug.org. IWST talks never get talk
-pages. Session times are local times.
+Each paper has a talk page (see DECISIONS.md, 2026-12-03), with the paper, slides, SlideShare deck and video where they
+exist; IWST papers are not in the Presentation Archive search. Talk ids start with `iwst-`, then the main conference's
+day number and the paper's number on that day, the first author's surname and the title, as for other talks. A talk
+page shows the date of its IWST day and the time of its session. Session times are local times.
 
 - **2015:** two sessions on Tue 14 and Wed 15 (14:00-15:45), from the IWST entries of the conference's Google Calendar
-  (see 2015 above). Paper order, slide and video links from https://archive.esug.org/ESUG2015/IWST/Infos.txt (its video
-  for "Linked Weak Reference Arrays" is Telescope's, so that paper links its slides); authors from dblp
-  (https://dblp.org/db/conf/iwst/iwst2015.html). Proceedings: https://doi.org/10.1145/2811237.
-- **2016:** the Pier page `/Conferences/2016/IWST-Program`, with videos from the `00-Infos.txt` files in
-  https://archive.esug.org/ESUG2016/IWST/ and slides from its day folders. The sessions have no names, so they are
-  numbered. Proceedings: https://doi.org/10.1145/2991041.
+  (see 2015 above). Paper order, slide, SlideShare and video links from
+  https://archive.esug.org/ESUG2015/IWST/Infos.txt; the "Linked Weak Reference Arrays" talk is in the Telescope video,
+  whose title names both. Papers: the PDFs in https://archive.esug.org/ESUG2015/IWST/Papers/, matched by their title
+  pages. Authors from dblp (https://dblp.org/db/conf/iwst/iwst2015.html). Proceedings: https://doi.org/10.1145/2811237.
+- **2016:** the Pier page `/Conferences/2016/IWST-Program`, with videos and SlideShare decks from the `00-Infos.txt`
+  files in https://archive.esug.org/ESUG2016/IWST/ and slides from its day folders (ViennaTalk's are only a zip file, so
+  they are not linked). The paper PDFs the Pier page links are gone, so papers link to their ACM DOIs from dblp. The
+  sessions have no names, so they are numbered. Proceedings: https://doi.org/10.1145/2991041.
 - **2017:** the IWST 2017 Google Calendar embedded in the Pier page `/Conferences/2017/IWST-Program` (calendar id
   `27d319l2fgnkqiu3l5uogdlc9g`, read through its public .ics feed), with session names and chairs. Slides from the
-  Tue 5 and Thu 7 folders of https://archive.esug.org/ESUG2017/. Proceedings: https://doi.org/10.1145/3139903.
+  Tue 5 and Thu 7 folders of https://archive.esug.org/ESUG2017/; papers link to their ACM DOIs from dblp, where two are
+  published under another title ("Accurate VM Profiler for the Cog VM" as "A detailed VM profiler for the Cog VM",
+  "Verified Linear Smalltalk" as "Programming a Smalltalk VM in Coq"). Two papers are not in dblp. Proceedings:
+  https://doi.org/10.1145/3139903. The ESUG 2017 to 2019 YouTube playlists have no IWST talks.
 - **2018:** the IWST Google Calendar linked from the 2018 and 2019 esug.org conference pages (calendar id
   `1e715enbd1ni8ugls0ui9jv4jo`); session chairs' initials are written out. archive.esug.org has no IWST 2018 slides, and
   dblp has no IWST 2018 proceedings.

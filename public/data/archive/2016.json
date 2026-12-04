@@ -5,25 +5,6 @@
   "heroImage": "/images/tiles/esug2016.jpg",
   "logoImage": "/images/conference-logos/esug-2016.png",
   "dayDates": ["2016-08-22", "2016-08-23", "2016-08-24", "2016-08-25", "2016-08-26"],
-  "sideEvents": [
-    {
-      "label": "IWST 2016",
-      "links": [
-        {
-          "label": "Proceedings",
-          "url": "https://doi.org/10.1145/2991041"
-        },
-        {
-          "label": "Slides",
-          "url": "https://archive.esug.org/ESUG2016/IWST/"
-        },
-        {
-          "label": "Videos",
-          "url": "https://www.youtube.com/playlist?list=PLJ5nSnWzQXi-hDyGVkyohvKqAgGxQyloy"
-        }
-      ]
-    }
-  ],
   "program": [
     {
       "id": "day-1",
@@ -385,31 +366,31 @@
           "time": "",
           "subject": "Optimizing Parser Combinators",
           "speaker": "Jan Kurš, Jan Vraný, Mohammad Ghafari, Mircea Lungu, Oscar Nierstrasz",
-          "url": "https://www.youtube.com/watch?v=wI5g1RN4cF8"
+          "talkId": "iwst-201-kurs-optimizing-parser-combinators"
         },
         {
           "time": "",
           "subject": "CommunityExplorer: A Framework for Visualizing Collaboration Networks",
           "speaker": "Leonel Merino, Dominik Seliner, Mohammad Ghafari, Oscar Nierstrasz",
-          "url": "https://www.youtube.com/watch?v=ZrEWjp6uaiM"
+          "talkId": "iwst-202-meri-communityexplorer-framework-visualizing-collaboration-networks"
         },
         {
           "time": "",
           "subject": "smalltalkCI: A Continuous Integration Framework for Smalltalk Projects",
           "speaker": "Fabio Niephaus, Dale Henrichs, Marcel Taeumel, Tobias Pape, Tim Felgentreff, Robert Hirschfeld",
-          "url": "https://www.youtube.com/watch?v=s1Bkf5GiFjY"
+          "talkId": "iwst-203-niep-smalltalkci-continuous-integration-framework-smalltalk"
         },
         {
           "time": "",
           "subject": "ViennaTalk and Assertch: Building Lightweight Formal Methods Environments on Pharo 4",
           "speaker": "Tomohiro Oda, Keijiro Araki, Peter Larsen",
-          "url": "https://www.youtube.com/watch?v=BWwVYaznBwQ"
+          "talkId": "iwst-204-oda-viennatalk-assertch-building-lightweight-formal"
         },
         {
           "time": "",
           "subject": "When QualityAssistant Meets Pharo: Enforced Code Critiques Motivate More Valuable Rules",
           "speaker": "Yuriy Tymchuk, Mohammad Ghafari, Oscar Nierstrasz",
-          "url": "https://www.youtube.com/watch?v=XheSHWqTjmk"
+          "talkId": "iwst-205-tymc-when-qualityassistant-meets-pharo-enforced"
         },
         {
           "time": "14:00 – 15:30",
@@ -419,31 +400,31 @@
           "time": "",
           "subject": "Inferring Types by Mining Class Usage Frequency from Inline Caches",
           "speaker": "Nevena Milojković, Clément Béra, Mohammad Ghafari, Oscar Nierstrasz",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/06-02016-08-23-IWST-NevenaMilojkovic-Inferring%20Types.pdf"
+          "talkId": "iwst-206-milo-inferring-types-mining-class-usage"
         },
         {
           "time": "",
           "subject": "The Object Repository: Pulling Objects out of the Ecosystem",
           "speaker": "Boris Spasojević, Mohammad Ghafari, Oscar Nierstrasz",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/07-BorisSpasojevic-objectRepo.pdf"
+          "talkId": "iwst-207-spas-object-repository-pulling-objects-out"
         },
         {
           "time": "",
           "subject": "Dynamically Composing Collection Operations through Collection Promises",
           "speaker": "Juan Pablo Sandoval Alcocer, Marcus Denker, Alexandre Bergel, Yasett Acurana",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/08-2016-08-23-IWST-e-Denker.pdf"
+          "talkId": "iwst-208-alco-dynamically-composing-collection-operations-through"
         },
         {
           "time": "",
           "subject": "Pragmas: Literal Messages as Powerful Method Annotations",
           "speaker": "Stéphane Ducasse, Eliot Miranda, Alain Plantec",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/09-Pragmas.pdf"
+          "talkId": "iwst-209-duca-pragmas-literal-messages-powerful-method"
         },
         {
           "time": "",
           "subject": "Mocks, Proxies, and Transpilation as Development Strategies for Web Development",
           "speaker": "Noury Bouraqadi, Dave Mason",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/10-MasonBouraqadi-IWST2016.pdf"
+          "talkId": "iwst-210-bour-mocks-proxies-transpilation-development-strategies"
         }
       ]
     },
@@ -459,31 +440,31 @@
           "time": "",
           "subject": "Clustering Technique for Conceptual Clusters",
           "speaker": "Brice Govin, Nicolas Anquetil, Arnaud Monegier, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=lvweZI9Vdgc"
+          "talkId": "iwst-301-govi-clustering-technique-conceptual-clusters"
         },
         {
           "time": "",
           "subject": "Prototyping Software Product Lines Analysis with Pharo",
           "speaker": "Abdelghani Alidra, Mohamed Tahar Kimour",
-          "url": "https://www.youtube.com/watch?v=pc0aZ2nAZkk"
+          "talkId": "iwst-302-alid-prototyping-software-product-lines-analysis"
         },
         {
           "time": "",
           "subject": "Lub: a DSL for Dynamic Context Oriented Programming",
           "speaker": "Steven Costiou, Mickaël Kerboeuf, Glenn Cavarlé, Alain Plantec",
-          "url": "https://www.youtube.com/watch?v=A1LvlT0_x3I"
+          "talkId": "iwst-303-cost-lub-dsl-dynamic-context-oriented"
         },
         {
           "time": "",
           "subject": "DynaCASE Modeling Platform",
           "speaker": "Peter Uhnák, Robert Pergl",
-          "url": "https://www.youtube.com/watch?v=wLgCMa4d0cc"
+          "talkId": "iwst-304-uhna-dynacase-modeling-platform"
         },
         {
           "time": "",
           "subject": "Dynamic Round-Trip Engineering in the Context of FOMDD",
           "speaker": "Glenn Cavarlé, Alain Plantec, Steven Costiou, Vincent Ribaud",
-          "url": "https://www.youtube.com/watch?v=872b9xeA9NI"
+          "talkId": "iwst-305-cava-dynamic-round-trip-engineering-context"
         }
       ]
     },
@@ -499,30 +480,31 @@
           "time": "",
           "subject": "First Class Patterns for Object Matching",
           "speaker": "Markiyan Rizun, Gustavo Santos, Stéphane Ducasse, Camille Teruel",
-          "url": "https://www.youtube.com/watch?v=JAl1NET4Eik"
+          "talkId": "iwst-401-rizu-first-class-patterns-object-matching"
         },
         {
           "time": "",
           "subject": "Test Selection with Moose in Industry: Impact of Granularity",
           "speaker": "Vincent Blondeau, Nicolas Anquetil, Sylvain Cresson, Pascal Croisy, Stéphane Ducasse",
-          "url": "https://www.youtube.com/watch?v=Y2yEiWC9UQM"
+          "talkId": "iwst-402-blon-test-selection-moose-industry-impact"
         },
         {
           "time": "",
           "subject": "A Promising Approach for Debugging Remote Promises",
           "speaker": "Max Leske, Andrei Chiș, Oscar Nierstrasz",
-          "url": "https://www.youtube.com/watch?v=jQQqsrfRgjo"
+          "talkId": "iwst-403-lesk-promising-approach-debugging-remote-promises"
         },
         {
           "time": "",
           "subject": "Chromatic and Harmonic Scales for Intuitive Sonographic Compositions",
-          "speaker": "Vincent Lesbros"
+          "speaker": "Vincent Lesbros",
+          "talkId": "iwst-404-lesb-chromatic-harmonic-scales-intuitive-sonographic"
         },
         {
           "time": "",
           "subject": "Explicit Composition Constructs in DSLs: The Case of the Epidemiological Language Kendrick",
           "speaker": "Thi Mai Anh Bui, Nick Papoulias, Mikal Ziane, Serge Stinckwich",
-          "url": "https://www.youtube.com/watch?v=aK2wSXajRcs"
+          "talkId": "iwst-405-bui-explicit-composition-constructs-dsls-case"
         },
         {
           "time": "14:00 – 15:30",
@@ -532,27 +514,33 @@
           "time": "",
           "subject": "How to Build a High-Performance VM for Squeak/Smalltalk in Your Spare Time: An Experience Report of Using the RPython Toolchain",
           "speaker": "Tim Felgentreff, Tobias Pape, Patrick Rein, Robert Hirschfeld",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/06-iwst.pdf"
+          "talkId": "iwst-406-felg-how-build-high-performance-vm"
         },
         {
           "time": "",
           "subject": "A Low Overhead Per Object Write Barrier for Smalltalk",
           "speaker": "Clément Béra",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/07-IWST2016%20-%20LowOverhedWriteBarrierCog.pdf"
+          "talkId": "iwst-407-bera-low-overhead-per-object-write"
         },
         {
           "time": "",
           "subject": "Lowcode: Extending Smalltalk with C Types to Improve Performance",
           "speaker": "Ronie Salgado",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/08-lowcode.pdf"
+          "talkId": "iwst-408-salg-lowcode-extending-smalltalk-c-types"
         },
         {
           "time": "",
           "subject": "Power and Energy Code Profiling in Pharo",
           "speaker": "Alexandre Bergel",
-          "url": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/09-2016-EnergyProfilingPharo.pdf"
+          "talkId": "iwst-409-berg-power-energy-code-profiling-pharo"
         }
       ]
+    }
+  ],
+  "iwstLinks": [
+    {
+      "label": "Proceedings",
+      "url": "https://doi.org/10.1145/2991041"
     }
   ],
   "talks": {
@@ -1481,6 +1469,160 @@
           }
         ]
       ]
+    },
+    "iwst-201-kurs-optimizing-parser-combinators": {
+      "title": "Optimizing Parser Combinators",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991042",
+      "videoId": "wI5g1RN4cF8",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/01-2016-08-23-IWST-a-ParserCompiler-Kurs-iwst2016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/optimizing-parser-combinators/65585777"
+    },
+    "iwst-202-meri-communityexplorer-framework-visualizing-collaboration-networks": {
+      "title": "CommunityExplorer: A Framework for Visualizing Collaboration Networks",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991043",
+      "videoId": "ZrEWjp6uaiM",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/02-2016-08-23-IWST-b-CommunityExplorer.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/communityexplorer-a-framework-for-visualizing-collaboration-networks/65585826"
+    },
+    "iwst-203-niep-smalltalkci-continuous-integration-framework-smalltalk": {
+      "title": "smalltalkCI: A Continuous Integration Framework for Smalltalk Projects",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991044",
+      "videoId": "s1Bkf5GiFjY",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/03-2016-08-23-IWST-c-smalltalkCI.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/smalltalkci-a-continuous-integration-framework-for-smalltalk-projects/65585862"
+    },
+    "iwst-204-oda-viennatalk-assertch-building-lightweight-formal": {
+      "title": "ViennaTalk and Assertch: Building Lightweight Formal Methods Environments on Pharo 4",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991045",
+      "videoId": "BWwVYaznBwQ"
+    },
+    "iwst-205-tymc-when-qualityassistant-meets-pharo-enforced": {
+      "title": "When QualityAssistant Meets Pharo: Enforced Code Critiques Motivate More Valuable Rules",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991046",
+      "videoId": "XheSHWqTjmk",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/05-2016-08-23-IWST-e.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/when-qualityassistant-meets-pharo-enforced-code-critiques-motivate-more-valuable-rules/65593561"
+    },
+    "iwst-206-milo-inferring-types-mining-class-usage": {
+      "title": "Inferring Types by Mining Class Usage Frequency from Inline Caches",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991047",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/06-02016-08-23-IWST-NevenaMilojkovic-Inferring%20Types.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/inferring-types-by-mining-class-usage-frequency-from-inline-caches/65593587"
+    },
+    "iwst-207-spas-object-repository-pulling-objects-out": {
+      "title": "The Object Repository: Pulling Objects out of the Ecosystem",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991048",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/07-BorisSpasojevic-objectRepo.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/the-object-repository-pulling-objects-out-of-the-ecosystem/66335918"
+    },
+    "iwst-208-alco-dynamically-composing-collection-operations-through": {
+      "title": "Dynamically Composing Collection Operations through Collection Promises",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991049",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/08-2016-08-23-IWST-e-Denker.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/dynamically-composing-collection-operations-through-collection-promises-65593634/65593634"
+    },
+    "iwst-209-duca-pragmas-literal-messages-powerful-method": {
+      "title": "Pragmas: Literal Messages as Powerful Method Annotations",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991050",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/09-Pragmas.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/pragmas-literal-messages-as-powerful-method-annotations/66289475"
+    },
+    "iwst-210-bour-mocks-proxies-transpilation-development-strategies": {
+      "title": "Mocks, Proxies, and Transpilation as Development Strategies for Web Development",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991051",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-01%20Tue/10-MasonBouraqadi-IWST2016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/mocks-proxies-and-transpilation-as-development-strategies-for-web-development/65593665"
+    },
+    "iwst-301-govi-clustering-technique-conceptual-clusters": {
+      "title": "Clustering Technique for Conceptual Clusters",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991052",
+      "videoId": "lvweZI9Vdgc",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-02%20Wed/01-IWST-2016-ClusteringTechniquesForConceptualCluster-WONotes.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/clustering-technique-for-conceptual-clusters/65593716"
+    },
+    "iwst-302-alid-prototyping-software-product-lines-analysis": {
+      "title": "Prototyping Software Product Lines Analysis with Pharo",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991053",
+      "videoId": "pc0aZ2nAZkk",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-02%20Wed/02-iwst%20Alidra%20SPL.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/prototyping-software-product-lines-analysis-with-pharo/65593747"
+    },
+    "iwst-303-cost-lub-dsl-dynamic-context-oriented": {
+      "title": "Lub: a DSL for Dynamic Context Oriented Programming",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991054",
+      "videoId": "A1LvlT0_x3I",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-02%20Wed/03-LUB-IWST_COSTIOU.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/lub-a-dsl-for-dynamic-context-oriented-programming/65593773"
+    },
+    "iwst-304-uhna-dynacase-modeling-platform": {
+      "title": "DynaCASE Modeling Platform",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991055",
+      "videoId": "wLgCMa4d0cc",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-02%20Wed/04-OpenPonk%20-%20ESUG%202016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/openponk-formerly-dynacase-the-open-modeling-platform/65593795"
+    },
+    "iwst-305-cava-dynamic-round-trip-engineering-context": {
+      "title": "Dynamic Round-Trip Engineering in the Context of FOMDD",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991056",
+      "videoId": "872b9xeA9NI",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-02%20Wed/05-presentation-IWST-2016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/dynamic-roundtrip-engineering-in-the-context-of-fomdd/65593834"
+    },
+    "iwst-401-rizu-first-class-patterns-object-matching": {
+      "title": "First Class Patterns for Object Matching",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991057",
+      "videoId": "JAl1NET4Eik",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/01-Markiyan%20Rizun%20IWST%202016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/first-class-patterns-for-object-matching/65593875"
+    },
+    "iwst-402-blon-test-selection-moose-industry-impact": {
+      "title": "Test Selection with Moose in Industry: Impact of Granularity",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991058",
+      "videoId": "Y2yEiWC9UQM",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/02-VincentBlondeau.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/test-selection-with-moose-in-industry-impact-of-granularity/65593904"
+    },
+    "iwst-403-lesk-promising-approach-debugging-remote-promises": {
+      "title": "A Promising Approach for Debugging Remote Promises",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991059",
+      "videoId": "jQQqsrfRgjo",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/03-Leske-IWST2016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/a-promising-approach-for-debugging-remote-promises/65593945"
+    },
+    "iwst-404-lesb-chromatic-harmonic-scales-intuitive-sonographic": {
+      "title": "Chromatic and Harmonic Scales for Intuitive Sonographic Compositions",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991060"
+    },
+    "iwst-405-bui-explicit-composition-constructs-dsls-case": {
+      "title": "Explicit Composition Constructs in DSLs: The Case of the Epidemiological Language Kendrick",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991061",
+      "videoId": "aK2wSXajRcs",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/05-IWST2016.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/explicit-composition-constructs-in-dsls-the-case-of-the-epidemiological-language-kendrick/65593991"
+    },
+    "iwst-406-felg-how-build-high-performance-vm": {
+      "title": "How to Build a High-Performance VM for Squeak/Smalltalk in Your Spare Time: An Experience Report of Using the RPython Toolchain",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991062",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/06-iwst.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/how-to-build-a-highperformance-vm-for-squeaksmalltalk-in-your-spare-time-an-experience-report-of-using-the-rpython-toolchain/65594037"
+    },
+    "iwst-407-bera-low-overhead-per-object-write": {
+      "title": "A Low Overhead Per Object Write Barrier for Smalltalk",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991063",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/07-IWST2016%20-%20LowOverhedWriteBarrierCog.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/a-low-overhead-per-object-write-barrier-for-smalltalk/65594068"
+    },
+    "iwst-408-salg-lowcode-extending-smalltalk-c-types": {
+      "title": "Lowcode: Extending Smalltalk with C Types to Improve Performance",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991064",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/08-lowcode.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/lowcode-extending-smalltalk-with-c-types-to-improve-performance/65594106"
+    },
+    "iwst-409-berg-power-energy-code-profiling-pharo": {
+      "title": "Power and Energy Code Profiling in Pharo",
+      "paperUrl": "https://doi.org/10.1145/2991041.2991065",
+      "presentationUrl": "https://archive.esug.org/ESUG2016/IWST/IWST-03%20Thurs/09-2016-EnergyProfilingPharo.pdf",
+      "slideshareUrl": "https://www.slideshare.net/slideshow/power-and-energy-code-profiling-in-pharo/65594158"
     }
   },
   "awards": {

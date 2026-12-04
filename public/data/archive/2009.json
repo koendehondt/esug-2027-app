@@ -11,15 +11,6 @@
   "dayDates": ["2009-08-31", "2009-09-01", "2009-09-02", "2009-09-03", "2009-09-04"],
   "sideEvents": [
     {
-      "label": "IWST 2009",
-      "links": [
-        {
-          "label": "Program",
-          "url": "https://archive.esug.org/ESUG2009/IWST/IWSTProgram.pdf"
-        }
-      ]
-    },
-    {
       "label": "Camp Smalltalk 2009"
     }
   ],
