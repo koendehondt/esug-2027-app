@@ -31,11 +31,16 @@ import { tracked } from '@glimmer/tracking';
 // Archive's search box (app/components/presentation-search.gjs), kept here
 // for the same reason as `selectedDayIndex`: so that opening a talk from
 // the search results and coming back shows the same search, instead of an
-// empty box and the full list.
+// empty box and the full list. `showEsugPresentations` and
+// `showIwstPresentations` are the two checkboxes below that search box (the
+// main ESUG conference's talks, and the IWST papers), kept for the same
+// reason.
 export default class ProgramScheduleStateService extends Service {
   @tracked selectedDayIndex = 0;
   @tracked lastProgramRoute = null;
   @tracked lastProgramModels = [];
   @tracked archiveEntryRoute = 'index';
   @tracked presentationSearchQuery = '';
+  @tracked showEsugPresentations = true;
+  @tracked showIwstPresentations = false;
 }

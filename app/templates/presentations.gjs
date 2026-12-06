@@ -25,8 +25,19 @@ import PresentationSearch from '../components/presentation-search';
     </div>
     <h1>Presentation Archive</h1>
     <p>
-      Search every ESUG presentation from 1993 to today by title, speaker, or year. No conferences were held in 2020 and
-      2021 because of the COVID-19 pandemic. More conferences will be added here as they happen.
+      Search every ESUG presentation from 1993 to today by title, speaker, or year. Check IWST to also search the papers
+      of IWST 2009 to 2012, 2014 to 2019, 2024 and 2025. As of 2026, IWST has its own
+      <a
+        href="https://conf.researchr.org/home/iwst-2026"
+        class="talk-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >website</a>
+      with its schedule and presentations.
+    </p>
+    <p>
+      No conferences were held in 2020 and 2021 because of the COVID-19 pandemic. More conferences will be added here as
+      they happen.
     </p>
 
     <PresentationSearch @presentations={{@model}} />

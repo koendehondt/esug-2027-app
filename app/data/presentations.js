@@ -1,7 +1,7 @@
 // Flattened, searchable index of every ESUG presentation with a scheduled
-// session across the given archived conferences, for the Presentations
-// search page (app/templates/presentations.gjs) and the talk page. The
-// year records are the full per-year archive data, loaded at runtime by the
+// session, and every IWST paper, across the given archived conferences, for
+// the Presentations search page (app/templates/presentations.gjs) and the
+// talk page. The year records are the full per-year archive data, loaded at runtime by the
 // `archive` service (app/services/archive.js), which also caches the result.
 //
 // Built by walking each archived year's `program` (day -> sessions), which
@@ -59,7 +59,9 @@ function sortKey(title) {
 export function buildPresentations(archiveYears) {
   const presentations = [];
 
-  for (const { year, program, dayDates } of archiveYears) {
+  for (const entry of archiveYears) {
+    const { year, program, dayDates } = entry;
+
     program.forEach((day, dayIndex) => {
       const isoDate = dayDates[dayIndex];
 
@@ -76,25 +78,34 @@ export function buildPresentations(archiveYears) {
           year,
           date: formatDate(isoDate),
           time: session.time,
+          isIwst: false,
         });
       }
     });
+
+    presentations.push(...iwstPresentations(entry));
   }
 
-  presentations.sort((a, b) => a.sortKey.localeCompare(b.sortKey) || a.year - b.year);
+  // Same title and year: the main-program talk before the IWST paper.
+  presentations.sort(
+    (a, b) => a.sortKey.localeCompare(b.sortKey) || a.year - b.year || Number(a.isIwst) - Number(b.isIwst),
+  );
 
   return presentations;
 }
 
-// The IWST papers of a year's `iwstProgram` that have a talk page, with the
-// same fields as buildPresentations() gives a main-program talk, plus
-// `isIwst`. Used only by the talk page: IWST papers are deliberately left out
-// of the Presentations search (see DECISIONS.md).
+// The IWST papers of a year's `iwstProgram`, with the same fields as a
+// main-program talk and `isIwst: true`. As in the main program, entries
+// without a `speaker` (IWST session headings such as "Session 1A") are not
+// papers and are left out; papers without a `talkId` are kept, just without
+// a link to a talk page.
 //
 // An IWST day's position doesn't match the main program's, so its date is
 // found by the day of the month in its label ("Tue 14" -> the dayDates entry
-// ending in 14). IWST papers have no time of their own: a paper takes the
-// time of the session it is in, i.e. the latest time listed above it that day.
+// ending in 14). IWST 2014's days are labelled by room instead ("Track 1
+// (FW11)"), so its papers have no date. IWST papers have no time of their
+// own: a paper takes the time of the session it is in, i.e. the latest time
+// listed above it that day.
 function iwstPresentations({ year, iwstProgram, dayDates }) {
   const presentations = [];
 
@@ -105,10 +116,11 @@ function iwstPresentations({ year, iwstProgram, dayDates }) {
 
     for (const session of day.sessions) {
       sessionTime = session.time || sessionTime;
-      if (session.talkId) {
+      if (session.speaker) {
         presentations.push({
           talkId: session.talkId,
           title: session.subject,
+          sortKey: sortKey(session.subject),
           speaker: session.speaker,
           year,
           date: isoDate ? formatDate(isoDate) : undefined,
@@ -123,9 +135,7 @@ function iwstPresentations({ year, iwstProgram, dayDates }) {
 }
 
 // The scheduled session of a talk in one archived year: its main-program
-// presentation, or else its IWST one.
+// presentation or its IWST paper.
 export function findScheduledTalk(entry, talkId) {
-  return [...buildPresentations([entry]), ...iwstPresentations(entry)].find(
-    (presentation) => presentation.talkId === talkId,
-  );
+  return buildPresentations([entry]).find((presentation) => presentation.talkId === talkId);
 }

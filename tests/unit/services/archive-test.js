@@ -55,7 +55,7 @@ module('Unit | Service | archive', function (hooks) {
     assert.strictEqual(await this.archive.findTalkYear('no-such-talk'), null);
   });
 
-  test('it schedules an IWST paper but keeps it out of the presentations index', async function (assert) {
+  test('it schedules an IWST paper and includes it in the presentations index', async function (assert) {
     const talkId = 'iwst-201-kurs-optimizing-parser-combinators';
     const entry = await this.archive.findTalkYear(talkId);
 
@@ -63,6 +63,7 @@ module('Unit | Service | archive', function (hooks) {
     assert.deepEqual(findScheduledTalk(entry, talkId), {
       talkId,
       title: 'Optimizing Parser Combinators',
+      sortKey: 'Optimizing Parser Combinators',
       speaker: 'Jan Kurš, Jan Vraný, Mohammad Ghafari, Mircea Lungu, Oscar Nierstrasz',
       year: 2016,
       date: 'Tue, 23 Aug 2016',
@@ -71,7 +72,23 @@ module('Unit | Service | archive', function (hooks) {
     });
 
     const presentations = await this.archive.presentations();
-    assert.notOk(presentations.some((presentation) => presentation.talkId === talkId));
+    assert.ok(presentations.some((presentation) => presentation.talkId === talkId));
+  });
+
+  test('it lists an IWST paper without a talk page or a date', async function (assert) {
+    const presentations = await this.archive.presentations();
+    const paper = presentations.find(({ title }) => title === 'Reviving Smalltalk-78');
+
+    assert.deepEqual(paper, {
+      talkId: undefined,
+      title: 'Reviving Smalltalk-78',
+      sortKey: 'Reviving Smalltalk78',
+      speaker: 'Dan Ingalls, Bert Freudenberg, Ted Kaehler, Yoshiki Ohshima, Alan Kay',
+      year: 2014,
+      date: undefined,
+      time: '11:00 – 12:30',
+      isIwst: true,
+    });
   });
 
   test('it builds the presentations index across every year', async function (assert) {

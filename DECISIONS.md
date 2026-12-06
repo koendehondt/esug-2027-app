@@ -3,6 +3,20 @@
 Decisions about what the app does and does not include, and why. Newest
 entries go at the top.
 
+## 2026-12-06: IWST papers are included in the Presentation Archive search
+
+**Context:** The Presentation Archive search listed only main-conference talks (see 2026-12-03), so the 168 papers of the
+IWST programs of 2009-2012, 2014-2019, 2024 and 2025 could not be found by title or speaker.
+
+**Decision:** The search includes every IWST paper, marked "IWST <year>" instead of "ESUG <year>". Two checkboxes below
+the search box, ESUG (checked by default) and IWST (unchecked by default), pick which of the two the search lists;
+typing "iwst" in the search box does not find IWST papers. The 80 papers with a talk page (2015-2019) link to it; the
+others are listed without a link, like main-conference talks without a talk page. IWST 2014 has no date per paper, so
+those papers show only their session time.
+
+**Reason:** IWST is held alongside the ESUG conference, and its papers are presentations people look for as well. This
+replaces the part of the 2026-12-03 decision that kept IWST papers out of the search.
+
 ## 2026-12-03: IWST papers get talk pages, but stay out of the Presentation Archive search
 
 **Context:** IWST programs listed each paper with at most one link (its video or its slides), although many papers also

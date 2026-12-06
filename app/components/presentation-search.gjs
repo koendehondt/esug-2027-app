@@ -48,14 +48,39 @@ export default class PresentationSearch extends Component {
     requestAnimationFrame(() => window.scrollTo(0, scrollY));
   }
 
+  get showEsug() {
+    return this.programScheduleState.showEsugPresentations;
+  }
+
+  get showIwst() {
+    return this.programScheduleState.showIwstPresentations;
+  }
+
+  @action
+  toggleEsug(event) {
+    this.#updateProgram(() => (this.programScheduleState.showEsugPresentations = event.target.checked));
+  }
+
+  @action
+  toggleIwst(event) {
+    this.#updateProgram(() => (this.programScheduleState.showIwstPresentations = event.target.checked));
+  }
+
+  // Keeps the scroll position for the same reason as updateSearchQuery().
+  #updateProgram(update) {
+    const scrollY = window.scrollY;
+    update();
+    requestAnimationFrame(() => window.scrollTo(0, scrollY));
+  }
+
+  // The presentations of the programs checked below the search box (the
+  // main ESUG conference, IWST, or both) that match the search query.
   get results() {
     const words = normalize(this.searchQuery).split(/\s+/).filter(Boolean);
 
-    if (words.length === 0) {
-      return this.args.presentations;
-    }
-
-    return this.args.presentations.filter((presentation) => matchesQuery(presentation, words));
+    return this.args.presentations.filter(
+      (presentation) => (presentation.isIwst ? this.showIwst : this.showEsug) && matchesQuery(presentation, words),
+    );
   }
 
   get resultCountLabel() {
@@ -79,6 +104,28 @@ export default class PresentationSearch extends Component {
       </label>
     </div>
 
+    <fieldset class="presentation-search-programs">
+      <legend class="presentation-search-label">Programs</legend>
+      <label class="presentation-search-program">
+        <input
+          type="checkbox"
+          class="presentation-search-checkbox"
+          checked={{this.showEsug}}
+          {{on "change" this.toggleEsug}}
+        />
+        ESUG
+      </label>
+      <label class="presentation-search-program">
+        <input
+          type="checkbox"
+          class="presentation-search-checkbox"
+          checked={{this.showIwst}}
+          {{on "change" this.toggleIwst}}
+        />
+        IWST
+      </label>
+    </fieldset>
+
     <p class="presentation-search-count">{{this.resultCountLabel}}</p>
 
     {{#if this.results.length}}
@@ -97,12 +144,14 @@ export default class PresentationSearch extends Component {
               {{/if}}
               <span class="presentation-result-speaker">{{presentation.speaker}}</span>
               <span class="presentation-result-meta">
-                <span class="presentation-result-year">ESUG
+                <span class="presentation-result-year">{{if presentation.isIwst "IWST" "ESUG"}}
                   {{presentation.year}}</span>
                 &middot;
                 <span class="presentation-result-datetime">
-                  {{presentation.date}}
-                  &middot;
+                  {{#if presentation.date}}
+                    {{presentation.date}}
+                    &middot;
+                  {{/if}}
                   {{presentation.time}}
                 </span>
               </span>
