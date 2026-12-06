@@ -26,9 +26,16 @@ import { tracked } from '@glimmer/tracking';
 // their own `activate()` hook; the archive route reads it in `model()`
 // (before overwriting `lastProgramRoute`/`lastProgramModels` with its own
 // values) so its template can link back to the right place.
+//
+// `presentationSearchQuery` is the text typed into the Presentation
+// Archive's search box (app/components/presentation-search.gjs), kept here
+// for the same reason as `selectedDayIndex`: so that opening a talk from
+// the search results and coming back shows the same search, instead of an
+// empty box and the full list.
 export default class ProgramScheduleStateService extends Service {
   @tracked selectedDayIndex = 0;
   @tracked lastProgramRoute = null;
   @tracked lastProgramModels = [];
   @tracked archiveEntryRoute = 'index';
+  @tracked presentationSearchQuery = '';
 }

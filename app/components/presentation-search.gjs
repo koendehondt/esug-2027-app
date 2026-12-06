@@ -1,6 +1,6 @@
 import Component from '@glimmer/component';
-import { tracked } from '@glimmer/tracking';
 import { action } from '@ember/object';
+import { service } from '@ember/service';
 import { on } from '@ember/modifier';
 import { LinkTo } from '@ember/routing';
 
@@ -21,7 +21,18 @@ function matchesQuery(presentation, words) {
 }
 
 export default class PresentationSearch extends Component {
-  @tracked searchQuery = '';
+  // The query lives in the programScheduleState service rather than on
+  // this component, so it survives opening a talk from the results and
+  // coming back (this component is torn down and rebuilt on each visit).
+  @service programScheduleState;
+
+  get searchQuery() {
+    return this.programScheduleState.presentationSearchQuery;
+  }
+
+  set searchQuery(value) {
+    this.programScheduleState.presentationSearchQuery = value;
+  }
 
   @action
   updateSearchQuery(event) {
