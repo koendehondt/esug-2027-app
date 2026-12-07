@@ -327,7 +327,8 @@
             "text": "The Classification Browser is based on a general model to organize software entities, called the software classification model. Classifications can be considered enhanced categories with which classes can be grouped in arbitrary, user-defined ways. Apart from the support for organizing software entities, the Classification Browser also provides integrated support for browsing senders and implementers, and for browsing acquaintance relationships. Classes and methods can be viewed in different ways, so that the developer can choose the most appropriate way of browsing for a given browsing/development activity. The browser can be used for reverse engineering; it is able to produce UML diagrams. On top of that, the Classification Browser can be used to manage software evolution."
           }
         ]
-      ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG1999/Slides/1999-08-31-esug-classificationBrowser.pdf"
     },
     "301-berr-software-next-millennium": {
       "title": "Software in the Next Millennium",
