@@ -326,7 +326,9 @@
             "text": "The means to reuse subapplications in VisualWorks are largely insufficient. While reuse of custom-made user interface components is very important, their creation is extremely difficult, because the subject is badly documented in manuals and other publications. Outline: The important classes of the application builder framework are explained in detail. After a step-by-step illustration of how to build new components and how to specialize standard components, with mention of possible pitfalls, ApplFLab is introduced as a set of tools that support the creation/specialization of components, together with their property tools, aspect editors and palettes. Goal to achieve: The tutorial gives a thorough understanding of the internal workings of VisualWorks components and the application builder framework. It stresses the importance of the role of custom-made components to achieve reuse and introduces ApplFLab (Application Framework Laboratory) to make clear that tool support is needed to guide the component developer through the component building phases."
           }
         ]
-      ]
+      ],
+      "presentationUrl": "https://archive.esug.org/ESUG1996/Tutorials/1996-08-30-ESUG-AppleFLab-presentation.pdf",
+      "exercisesUrl": "https://archive.esug.org/ESUG1996/Tutorials/1996-08-30-ESUG-AppleFLab-exercises.pdf"
     },
     "502-nick-persist-object-oriented-database-engine": {
       "title": "PERSIST: an Object Oriented Database Engine for Smalltalk"

@@ -178,6 +178,16 @@ export default class TalkTemplate extends Component {
           {{/if}}
         {{/if}}
 
+        {{! A tutorial can come with a separate PDF of its exercises
+          (exercisesUrl, on archive.esug.org). }}
+        {{#if @model.exercisesUrl}}
+          <h2 class="talk-section-heading">Exercises</h2>
+          <p>
+            <a href={{@model.exercisesUrl}} class="talk-link" target="_blank" rel="noopener noreferrer">Download the
+              {{if (isPdf @model.exercisesUrl) "PDF exercises" "exercises"}}</a>
+          </p>
+        {{/if}}
+
         {{#if @model.videoId}}
           <h2 class="talk-section-heading">Video</h2>
           {{#if this.isNativePlatform}}

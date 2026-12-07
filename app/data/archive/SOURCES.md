@@ -8,7 +8,7 @@ What the archive does not have, as surveyed on 2026-12-03. There was no conferen
 
 - **Abstracts:** none survive for 1993-1995, 2001 and 2012; only some talks have one in 1996, 2000, 2003 and 2004.
 - **Speaker bios:** almost none before 2004; few in 2003 and 2005.
-- **Slides:** none are linked for 1993, 1994, 1996 and 1998; only a few for 1995, 1997, 1999, 2001 and 2015.
+- **Slides:** none are linked for 1993, 1994 and 1998; only a few for 1995, 1996, 1997, 1999, 2001 and 2015.
   `ESUG1998/Inter-operabable Server Smalltalk.pdf` (and its .ppt) matches no 1998 talk, so it is not linked.
 - **Videos:** none are linked before 2008, nor for 2012.
 - **Niall Ross reports:** https://archive.esug.org/ReportsFromNiallRoss/ has none for 1993-1998, 2011, 2013, 2014 and
@@ -927,7 +927,8 @@ timetable is kept as published. Not linked: `SqueakEsug2003.pdf` and `UMLX.ppt`,
 The summer schools, from /Conferences/<year> and its program page. 1993-1995 list a morning and an afternoon session per
 day, so those words are the times. From 1996 the program pages give times, and descriptions further down the page
 (linked by #anchors) become the abstracts and bios; for 2000 the descriptions are separate child pages that start with
-the speaker's bio. A few slides from https://archive.esug.org/ESUG1995/, ESUG1997/, ESUG1999/ and ESUG2000/ are linked.
+the speaker's bio. A few slides from https://archive.esug.org/ESUG1995/, ESUG1996/, ESUG1997/, ESUG1999/ and ESUG2000/ are linked;
+the 1996 ApplFLab tutorial also links its exercises (exercisesUrl).
 The 1999 Numerical Methods abstract's dead download links point to the slides and code listings in
 https://archive.esug.org/ESUG1999/NumericalMethods/. Niall Ross's reports on 1999 and 2000 are linked. There are no
 logos for these years.
