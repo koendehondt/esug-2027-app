@@ -2,19 +2,20 @@ import Component from '@glimmer/component';
 import { LinkTo } from '@ember/routing';
 import { modifier } from 'ember-modifier';
 
-// Marks the bar as stuck once the page's <h1> starts to scroll under it, so
-// the bar then shows the page title next to the back button. A heading below
-// the hero (tile pages) does so when it reaches the bar's bottom edge; a
-// heading in the hero, beside the back button (talk pages), as soon as it
-// moves up past the button. Without a heading the hero is used.
+// Marks the bar as stuck so it shows the page title next to the back button.
+// With the <h1> below the hero (tile pages), that happens once the heading
+// starts to scroll under the bar. With the <h1> in the hero, beside the back
+// button (talk pages, with speaker and date), it happens once the whole hero
+// has scrolled under the bar. Without a heading the hero is used.
 const trackHeading = modifier((bar) => {
   const update = () => {
     const hero = bar.nextElementSibling;
-    const heading = bar.parentElement.querySelector('h1') ?? hero;
-    const limit = hero.contains(heading)
-      ? bar.querySelector('.page-back').getBoundingClientRect().top
-      : bar.getBoundingClientRect().bottom;
-    const stuck = heading.getBoundingClientRect().top < limit - 1;
+    const heading = bar.parentElement.querySelector('h1');
+    const barBottom = bar.getBoundingClientRect().bottom;
+    const stuck =
+      heading && !hero.contains(heading)
+        ? heading.getBoundingClientRect().top < barBottom
+        : hero.getBoundingClientRect().bottom <= barBottom;
     bar.classList.toggle('page-bar-stuck', stuck);
   };
 
