@@ -1,5 +1,5 @@
 import { pageTitle } from 'ember-page-title';
-import { LinkTo } from '@ember/routing';
+import PageHero from '../components/page-hero';
 
 // Content from https://esug.org/videos.html. Each video has a title, an
 // optional speaker, an optional url (the video itself, linked from the title)
@@ -292,23 +292,7 @@ const unavailable = (video) => !video.url && video.links.length === 0;
   {{pageTitle "Videos"}}
 
   <article class="page">
-    <div class="page-hero">
-      <img src="/images/tiles/videos.jpg" alt="" class="page-hero-image" />
-      <LinkTo @route="index" class="page-back" aria-label="Home">
-        <span class="page-back-icon">
-          <svg
-            viewBox="0 0 24 24"
-            width="14"
-            height="14"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ><path d="M15 6l-6 6 6 6" /></svg>
-        </span>
-      </LinkTo>
-    </div>
+    <PageHero @image="/images/tiles/videos.jpg" @title="Videos" @backRoute="index" @backLabel="Home" />
     <h1>Videos</h1>
 
     <p>

@@ -1,6 +1,7 @@
 import { pageTitle } from 'ember-page-title';
 import { LinkTo } from '@ember/routing';
 import { archiveYears } from '../data/archive';
+import PageHero from '../components/page-hero';
 
 // Every ESUG conference before the ones in app/data/archive/index.js that
 // is not archived there yet. Conferences from 2005 onward (and 2003) have a
@@ -62,23 +63,12 @@ const LogoTileContent = <template>
   {{pageTitle "Past Conferences"}}
 
   <article class="page">
-    <div class="page-hero">
-      <img src="/images/tiles/past-conferences.jpg" alt="" class="page-hero-image" />
-      <LinkTo @route="index" class="page-back" aria-label="Home">
-        <span class="page-back-icon">
-          <svg
-            viewBox="0 0 24 24"
-            width="14"
-            height="14"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ><path d="M15 6l-6 6 6 6" /></svg>
-        </span>
-      </LinkTo>
-    </div>
+    <PageHero
+      @image="/images/tiles/past-conferences.jpg"
+      @title="Past Conferences"
+      @backRoute="index"
+      @backLabel="Home"
+    />
     <h1>Past Conferences</h1>
 
     <p>

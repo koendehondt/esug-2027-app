@@ -1,28 +1,18 @@
 import { pageTitle } from 'ember-page-title';
 import { LinkTo } from '@ember/routing';
 import articleYears from 'esug-2027-app/data/articles';
+import PageHero from '../components/page-hero';
 
 <template>
   {{pageTitle "Article Promotion"}}
 
   <article class="page">
-    <div class="page-hero">
-      <img src="/images/tiles/article-promotion.jpg" alt="" class="page-hero-image" />
-      <LinkTo @route="promotion" class="page-back" aria-label="Back">
-        <span class="page-back-icon">
-          <svg
-            viewBox="0 0 24 24"
-            width="14"
-            height="14"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ><path d="M15 6l-6 6 6 6" /></svg>
-        </span>
-      </LinkTo>
-    </div>
+    <PageHero
+      @image="/images/tiles/article-promotion.jpg"
+      @title="Article Promotion"
+      @backRoute="promotion"
+      @backLabel="Back"
+    />
     <h1>Article Promotion</h1>
 
     <p>

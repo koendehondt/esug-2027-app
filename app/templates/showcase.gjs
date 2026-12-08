@@ -1,8 +1,8 @@
 import { pageTitle } from 'ember-page-title';
-import { LinkTo } from '@ember/routing';
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
 import showcasePhase from 'esug-2027-app/utils/showcase-phase';
+import PageHero from '../components/page-hero';
 
 // The page changes with the demo registration phase
 // (app/utils/showcase-phase.js):
@@ -40,23 +40,12 @@ export default class ShowcaseTemplate extends Component {
     {{pageTitle "Show Us Your Project"}}
 
     <article class="page">
-      <div class="page-hero">
-        <img src="/images/tiles/showcase.jpg" alt="" class="page-hero-image" />
-        <LinkTo @route="index" class="page-back" aria-label="Home">
-          <span class="page-back-icon">
-            <svg
-              viewBox="0 0 24 24"
-              width="14"
-              height="14"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="3"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            ><path d="M15 6l-6 6 6 6" /></svg>
-          </span>
-        </LinkTo>
-      </div>
+      <PageHero
+        @image="/images/tiles/showcase.jpg"
+        @title="Show Us Your Project"
+        @backRoute="index"
+        @backLabel="Home"
+      />
       <h1>Show Us Your Project</h1>
       {{#if this.notice}}
         <p class="page-notice">{{this.notice}}</p>

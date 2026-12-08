@@ -204,9 +204,12 @@ body {
 /* Generic sub-page layout */
 
 .page {
+  --page-padding-top: 2.5rem;
+  --page-bar-padding-bottom: 0.75rem;
+
   max-width: 42rem;
   margin: 0 auto;
-  padding: 2.5rem 1.5rem 4rem;
+  padding: var(--page-padding-top) 1.5rem 4rem;
 }
 
 .page-hero {
@@ -271,6 +274,67 @@ body {
 
 .page-hero-text h1 {
   margin: 0;
+}
+
+/* Sticky back button + title (app/components/page-hero.gjs). The bar starts
+   at the top of the page, with the page's top padding and the hero's top
+   margin as its own top padding, so the back button sits exactly where it
+   used to and never moves. The tile image is pulled up beside the button
+   and scrolls away under the bar. */
+
+.page-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: calc(-1 * var(--page-padding-top)) -1.5rem 0;
+  padding: calc(var(--page-padding-top) + 20px) 1.5rem var(--page-bar-padding-bottom);
+  border-bottom: 1px solid transparent;
+
+  /* Transparent until stuck: let taps reach what is under it. */
+  pointer-events: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.page-bar .page-back {
+  pointer-events: auto;
+}
+
+.page-bar-stuck {
+  border-bottom-color: var(--esug-border);
+  background-color: rgb(245 247 250 / 92%);
+  backdrop-filter: saturate(180%) blur(16px);
+  pointer-events: auto;
+}
+
+.page-bar-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--esug-blue-dark);
+  font-size: 1.15rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transform: translateY(0.35rem);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.page-bar-stuck .page-bar-title {
+  opacity: 1;
+  transform: none;
+}
+
+.page-hero-below-bar {
+  margin-top: calc(-2.75rem - var(--page-bar-padding-bottom));
+  margin-left: 3.5rem;
 }
 
 /* Organising Committee page */

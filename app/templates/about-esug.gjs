@@ -1,27 +1,11 @@
 import { pageTitle } from 'ember-page-title';
-import { LinkTo } from '@ember/routing';
+import PageHero from '../components/page-hero';
 
 <template>
   {{pageTitle "About ESUG"}}
 
   <article class="page">
-    <div class="page-hero">
-      <img src="/images/tiles/about-esug.jpg" alt="" class="page-hero-image" />
-      <LinkTo @route="index" class="page-back" aria-label="Home">
-        <span class="page-back-icon">
-          <svg
-            viewBox="0 0 24 24"
-            width="14"
-            height="14"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ><path d="M15 6l-6 6 6 6" /></svg>
-        </span>
-      </LinkTo>
-    </div>
+    <PageHero @image="/images/tiles/about-esug.jpg" @title="About ESUG" @backRoute="index" @backLabel="Home" />
     <h1>About ESUG</h1>
 
     <h2 class="page-section-heading">Board</h2>

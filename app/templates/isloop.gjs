@@ -1,28 +1,17 @@
 import { pageTitle } from 'ember-page-title';
-import { LinkTo } from '@ember/routing';
 import currentEdition from '../data/current-edition';
+import PageHero from '../components/page-hero';
 
 <template>
   {{pageTitle "isLoop"}}
 
   <article class="page">
-    <div class="page-hero">
-      <img src="/images/tiles/isloop.jpg" alt="" class="page-hero-image" />
-      <LinkTo @route="index" class="page-back" aria-label="Home">
-        <span class="page-back-icon">
-          <svg
-            viewBox="0 0 24 24"
-            width="14"
-            height="14"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          ><path d="M15 6l-6 6 6 6" /></svg>
-        </span>
-      </LinkTo>
-    </div>
+    <PageHero
+      @image="/images/tiles/isloop.jpg"
+      @title="International School on Live Object-Oriented Programming"
+      @backRoute="index"
+      @backLabel="Home"
+    />
     <h1>International School on Live Object-Oriented Programming</h1>
 
     <p>
