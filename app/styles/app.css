@@ -312,14 +312,19 @@ body {
 }
 
 .page-bar-title {
+  /* Up to two lines, then an ellipsis. Two lines at this line height stay
+     within the back button's height, so the bar never grows. */
+  display: -webkit-box;
   flex: 1;
   min-width: 0;
   overflow: hidden;
   color: var(--esug-blue-dark);
   font-size: 1.15rem;
   font-weight: 700;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  line-height: 1.15;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
   opacity: 0;
   transform: translateY(0.35rem);
   transition:
