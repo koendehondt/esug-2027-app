@@ -3,6 +3,7 @@ import { service } from '@ember/service';
 import { pageTitle } from 'ember-page-title';
 import { LinkTo } from '@ember/routing';
 import { Capacitor } from '@capacitor/core';
+import PageHero from '../components/page-hero';
 
 const RichParagraph = <template>
   <p>
@@ -88,22 +89,12 @@ export default class TalkTemplate extends Component {
     {{pageTitle (if @model.title @model.title "Talk")}}
 
     <article class="page">
-      <div class="page-hero">
-        <LinkTo @route={{this.backRoute}} @models={{this.backModels}} class="page-back" aria-label="Back to program">
-          <span class="page-back-icon">
-            <svg
-              viewBox="0 0 24 24"
-              width="14"
-              height="14"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="3"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            ><path d="M15 6l-6 6 6 6" /></svg>
-          </span>
-        </LinkTo>
-
+      <PageHero
+        @title={{@model.title}}
+        @backRoute={{this.backRoute}}
+        @backModels={{this.backModels}}
+        @backLabel="Back to program"
+      >
         {{#if @model.title}}
           <div class="page-hero-text">
             <h1>{{@model.title}}</h1>
@@ -124,7 +115,7 @@ export default class TalkTemplate extends Component {
             {{/if}}
           </div>
         {{/if}}
-      </div>
+      </PageHero>
 
       {{#if @model.title}}
         {{#if @model.abstractParagraphs.length}}
