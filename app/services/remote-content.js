@@ -26,7 +26,8 @@ export default class RemoteContentService extends Service {
   @service store;
 
   // The ESUG 2027 conference program: public/data/program-2027.json, else
-  // app/data/program-2027-preview.js.
+  // app/data/program-2027-preview.js. examples/data/program-2027.json is an
+  // example of the file.
   @tracked program2027 = program2027Preview;
 
   // Whether program2027 came from the website rather than the app bundle.

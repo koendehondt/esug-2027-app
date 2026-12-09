@@ -1,5 +1,5 @@
 {
-  "_comment": "FAKE PROGRAM for testing remote content. The app reads this file from the website's data folder (see app/services/remote-content.js). Delete this file to fall back to the program bundled in the app (app/data/program-2027-preview.js).",
+  "_comment": "EXAMPLE (fake) program. To publish a program, copy this file to public/data/program-2027.json and push to main: the app then shows it instead of the program bundled in it (app/data/program-2027-preview.js). See app/services/remote-content.js.",
   "days": [
     {
       "id": "day-1",
