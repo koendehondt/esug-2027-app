@@ -332,6 +332,13 @@ body {
     transform 0.2s ease;
 }
 
+/* On tile pages the shrinking <h1> moves into the title's place itself, so
+   the title swaps in at once, without fading or sliding. */
+.page-bar-handoff .page-bar-title {
+  transform: none;
+  transition: none;
+}
+
 .page-bar-stuck .page-bar-title {
   opacity: 1;
   transform: none;
