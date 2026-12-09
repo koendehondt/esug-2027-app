@@ -1,6 +1,5 @@
 import { pageTitle } from 'ember-page-title';
 import ProgramSchedule from '../components/program-schedule';
-import program2027Preview from '../data/program-2027-preview';
 import currentEdition from '../data/current-edition';
 import Component from '@glimmer/component';
 import { service } from '@ember/service';
@@ -9,8 +8,12 @@ import PageHero from '../components/page-hero';
 
 // The "not published yet" notice disappears once the program is confirmed
 // (app/utils/program-is-confirmed.js).
+//
+// The schedule is the website's latest copy when the app could read it, else
+// the one bundled in the app (app/services/remote-content.js).
 export default class ProgramTemplate extends Component {
   @service clock;
+  @service remoteContent;
 
   get isConfirmed() {
     return programIsConfirmed(this.clock.now());
@@ -42,7 +45,7 @@ export default class ProgramTemplate extends Component {
         {{currentEdition.year}}
         program &mdash; pick a day to see its sessions.
       </p>
-      <ProgramSchedule @days={{program2027Preview}} />
+      <ProgramSchedule @days={{this.remoteContent.program2027}} />
     </article>
 
     {{outlet}}

@@ -1,0 +1,81 @@
+{
+  "_comment": "FAKE PROGRAM for testing remote content. The app reads this file from the website's data folder (see app/services/remote-content.js). Delete this file to fall back to the program bundled in the app (app/data/program-2027-preview.js).",
+  "days": [
+    {
+      "id": "day-1",
+      "label": "Tue 6",
+      "sessions": [
+        { "time": "9:00 – 9:30", "subject": "Welcome to ESUG 2027", "speaker": "The ESUG Board" },
+        { "time": "9:30 – 10:00", "subject": "Keynote: Fifty Years of Live Objects", "speaker": "Ada Example" },
+        { "time": "10:00 – 10:30", "subject": "Coffee Break" },
+        {
+          "time": "10:30 – 11:00",
+          "subject": "A Faster Garbage Collector for Small Images",
+          "speaker": "Bram Placeholder"
+        },
+        { "time": "11:00 – 11:30", "subject": "Refactoring with Confidence", "speaker": "Clara Sample" },
+        { "time": "11:30 – 12:00", "subject": "Smalltalk on Microcontrollers", "speaker": "Dirk Dummy" },
+        { "time": "12:00 – 14:00", "subject": "Lunch" },
+        { "time": "14:00 – 14:30", "subject": "Live Debugging in Production", "speaker": "Eva Testcase" },
+        { "time": "14:30 – 15:00", "subject": "Teaching Objects to First-Year Students", "speaker": "Frank Mockup" },
+        { "time": "15:00 – 15:30", "subject": "Moldable Tools for Data Science", "speaker": "Greta Fixture" },
+        { "time": "15:30 – 16:00", "subject": "Coffee Break" },
+        { "time": "16:00 – 16:30", "subject": "Packaging Smalltalk Applications", "speaker": "Hugo Stub" },
+        { "time": "16:30 – 17:00", "subject": "Lightning Talks" },
+        { "time": "17:00 – 19:00", "subject": "Awards competition" }
+      ]
+    },
+    {
+      "id": "day-2",
+      "label": "Wed 7",
+      "sessions": [
+        { "time": "9:00 – 9:30", "subject": "Type Feedback without Types", "speaker": "Ines Example" },
+        { "time": "9:30 – 10:00", "subject": "Building Web Apps with Seaside Today", "speaker": "Jan Placeholder" },
+        { "time": "10:00 – 10:30", "subject": "Coffee Break" },
+        { "time": "10:30 – 11:00", "subject": "Concurrency Patterns in Practice", "speaker": "Karin Sample" },
+        { "time": "11:00 – 11:30", "subject": "A New Text Editor Framework", "speaker": "Lars Dummy" },
+        { "time": "11:30 – 12:00", "subject": "Testing Legacy Systems", "speaker": "Mira Testcase" },
+        { "time": "12:00 – 14:00", "subject": "Lunch" },
+        { "time": "14:00 – 14:30", "subject": "Persistence with Object Databases", "speaker": "Nico Mockup" },
+        { "time": "14:30 – 15:00", "subject": "Graphics and Animation in the Image", "speaker": "Olga Fixture" },
+        { "time": "15:00 – 15:30", "subject": "Language Server Protocol for Smalltalk", "speaker": "Pieter Stub" },
+        { "time": "15:30 – 16:00", "subject": "Coffee Break" },
+        { "time": "16:00 – 16:30", "subject": "Workshop: Your First Pharo Package", "speaker": "Quinn Example" },
+        { "time": "16:30 – 18:30", "subject": "Show Us Your Project" }
+      ]
+    },
+    {
+      "id": "day-3",
+      "label": "Thu 8",
+      "sessions": [
+        { "time": "9:00 – 9:30", "subject": "Keynote: The Future of Live Programming", "speaker": "Rosa Placeholder" },
+        { "time": "9:30 – 10:00", "subject": "Virtual Machine Internals Explained", "speaker": "Sam Sample" },
+        { "time": "10:00 – 10:30", "subject": "Coffee Break" },
+        { "time": "10:30 – 11:00", "subject": "Reflection and Metaprogramming", "speaker": "Tina Dummy" },
+        { "time": "11:00 – 11:30", "subject": "Smalltalk in the Financial Industry", "speaker": "Uwe Testcase" },
+        { "time": "11:30 – 12:00", "subject": "Visualising Software Evolution", "speaker": "Vera Mockup" },
+        { "time": "12:00 – 14:00", "subject": "Lunch" },
+        { "time": "14:00 – 14:30", "subject": "Native User Interfaces", "speaker": "Wim Fixture" },
+        { "time": "14:30 – 15:00", "subject": "Code Completion with Machine Learning", "speaker": "Xena Stub" },
+        { "time": "15:00 – 15:30", "subject": "Version Control for Images", "speaker": "Yves Example" },
+        { "time": "15:30 – 16:00", "subject": "Coffee Break" },
+        { "time": "16:00 – 16:30", "subject": "Panel: Smalltalk in Education" },
+        { "time": "16:30 – 23:30", "subject": "Social event" }
+      ]
+    },
+    {
+      "id": "day-4",
+      "label": "Fri 9",
+      "sessions": [
+        { "time": "9:00 – 9:30", "subject": "Profiling Made Simple", "speaker": "Zoe Placeholder" },
+        { "time": "9:30 – 10:00", "subject": "Interoperability with C Libraries", "speaker": "Arne Sample" },
+        { "time": "10:00 – 10:30", "subject": "Coffee Break" },
+        { "time": "10:30 – 11:00", "subject": "Writing Documentation in the Image", "speaker": "Bea Dummy" },
+        { "time": "11:00 – 11:30", "subject": "Domain-Specific Languages with Smalltalk", "speaker": "Cas Testcase" },
+        { "time": "11:30 – 12:00", "subject": "Award Ceremony" },
+        { "time": "12:00 – 12:30", "subject": "Closing Session", "speaker": "The ESUG Board" },
+        { "time": "12:30 – 14:00", "subject": "Lunch" }
+      ]
+    }
+  ]
+}

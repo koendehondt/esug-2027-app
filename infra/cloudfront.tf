@@ -30,6 +30,23 @@ resource "aws_cloudfront_distribution" "site" {
     cache_policy_id         = "658327ea-f89d-4fab-a63d-7e88639e58f6"
   }
 
+  # The data folder holds content the native apps read from the website
+  # after they are in the stores, such as the conference program
+  # (app/services/remote-content.js). The apps run at https://localhost, so
+  # the browser in them only lets them read these files with CORS headers.
+  ordered_cache_behavior {
+    path_pattern            = "data/*"
+    allowed_methods         = ["GET", "HEAD", "OPTIONS"]
+    cached_methods          = ["GET", "HEAD"]
+    target_origin_id        = "s3-${var.project_name}"
+    viewer_protocol_policy  = "redirect-to-https"
+    compress                = true
+    # AWS-managed "CachingOptimized" policy.
+    cache_policy_id         = "658327ea-f89d-4fab-a63d-7e88639e58f6"
+    # AWS-managed "SimpleCORS" policy: Access-Control-Allow-Origin: *
+    response_headers_policy_id = "60669652-455b-4ae9-85a4-c4c02393f86c"
+  }
+
   # The Ember router uses history-mode URLs (e.g. /venue, /talk/123).
   # S3/CloudFront know nothing about client-side routes, so a hard refresh
   # or deep link on any non-root path would otherwise 403 (private bucket)

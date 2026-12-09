@@ -4,7 +4,7 @@ import { startOfDay, startOfDayAfter } from 'esug-2027-app/utils/dates';
 // Which conference day `today` is, counting from 0 for the first day
 // (currentEdition.startDate) through the last (currentEdition.endDate), or
 // null when the conference is not on. Matches the order of the day pills on
-// the Conference Program page (app/data/program-2027-preview.js).
+// the Conference Program page (app/services/remote-content.js).
 export default function conferenceDayIndex(today) {
   const start = startOfDay(currentEdition.startDate);
   if (today < start || today >= startOfDayAfter(currentEdition.endDate)) {
