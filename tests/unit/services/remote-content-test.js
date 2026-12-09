@@ -1,15 +1,13 @@
 import { module, test } from 'qunit';
 import { setupTest } from 'esug-2027-app/tests/helpers';
 import program2027Preview from 'esug-2027-app/data/program-2027-preview';
+import { stubWebsiteFile } from 'esug-2027-app/tests/helpers/remote-content';
 
 module('Unit | Service | remote-content', function (hooks) {
   setupTest(hooks);
 
-  // Makes the website answer every request with `result`: a function
-  // returning the response's content, or throwing for a failed request.
   function stubWebsite(owner, result) {
-    const store = owner.lookup('service:store');
-    store.requestManager.request = async () => ({ content: result() });
+    stubWebsiteFile(owner, 'program-2027.json', result);
     return owner.lookup('service:remote-content');
   }
 

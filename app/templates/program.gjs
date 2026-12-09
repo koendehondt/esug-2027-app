@@ -6,17 +6,18 @@ import { service } from '@ember/service';
 import programIsConfirmed from '../utils/program-is-confirmed';
 import PageHero from '../components/page-hero';
 
-// The "not published yet" notice disappears once the program is confirmed
-// (app/utils/program-is-confirmed.js).
-//
 // The schedule is the website's latest copy when the app could read it, else
 // the one bundled in the app (app/services/remote-content.js).
+//
+// The "not published yet" notice disappears once the program is confirmed
+// (app/utils/program-is-confirmed.js), or as soon as the program comes from
+// the website: publishing it there is what makes it the real one.
 export default class ProgramTemplate extends Component {
   @service clock;
   @service remoteContent;
 
   get isConfirmed() {
-    return programIsConfirmed(this.clock.now());
+    return programIsConfirmed(this.clock.now()) || this.remoteContent.program2027IsRemote;
   }
 
   <template>

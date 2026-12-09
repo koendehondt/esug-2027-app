@@ -2,6 +2,7 @@ import { module, test } from 'qunit';
 import { click, visit } from '@ember/test-helpers';
 import { setupApplicationTest } from 'esug-2027-app/tests/helpers';
 import { homeTile, setToday } from 'esug-2027-app/tests/helpers/clock';
+import { stubWebsiteFile, stubWebsiteOffline } from 'esug-2027-app/tests/helpers/remote-content';
 
 function programTile() {
   return homeTile('Conference Program');
@@ -9,6 +10,11 @@ function programTile() {
 
 module('Acceptance | program', function (hooks) {
   setupApplicationTest(hooks);
+
+  // The bundled program, unless a test publishes one on the website.
+  hooks.beforeEach(function () {
+    stubWebsiteOffline(this.owner, 'program-2027.json');
+  });
 
   test('before 1 June 2027 the tile is active and says the program is available in June', async function (assert) {
     setToday(this.owner, new Date(2027, 4, 31, 23, 59, 59, 999));
@@ -39,6 +45,30 @@ module('Acceptance | program', function (hooks) {
     await visit('/program');
 
     assert.dom('.page-notice').doesNotExist();
+  });
+
+  test("before 1 June 2027 the page shows the website's program without the notice", async function (assert) {
+    stubWebsiteFile(this.owner, 'program-2027.json', () => ({
+      days: [
+        {
+          id: 'day-1',
+          label: 'Tue 6',
+          sessions: [{ time: '9:00 – 9:30', subject: 'Remote talk', speaker: 'Someone' }],
+        },
+      ],
+    }));
+    setToday(this.owner, new Date(2027, 4, 31, 23, 59, 59, 999));
+    await visit('/program');
+
+    assert.dom('.page-notice').doesNotExist();
+    assert.dom('.program-session-subject').hasText('Remote talk');
+  });
+
+  test('before 1 June 2027 the page shows the bundled program when the website is out of reach', async function (assert) {
+    setToday(this.owner, new Date(2027, 4, 31, 23, 59, 59, 999));
+    await visit('/program');
+
+    assert.dom('.program-session-subject').hasText('To be announced');
   });
 
   module('day pills', function () {
