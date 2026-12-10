@@ -39,7 +39,7 @@ const LogoTileContent = <template>
 
     <p>
       Since 1993, the International Smalltalk Conference is organised by ESUG every year, with tutorials, workshops and
-      demonstrations on various subjects.
+      demonstrations on various subjects. There were no ESUG conferences in 2020 and 2021 due to the COVID-19 pandemic.
     </p>
 
     <p>
